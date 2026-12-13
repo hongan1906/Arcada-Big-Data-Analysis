@@ -1,0 +1,142 @@
+table Sales
+	lineageTag: f6771981-b534-44c4-b3bc-05fbfe3e982f
+
+	measure 'Profit Margin %' = DIVIDE(SUM(Sales[Profit (EUR)]), SUM(Sales[Revenue (EUR)]))
+		formatString: 0.0%
+		lineageTag: 12ba0960-e0f6-40b8-9bcc-10b7d5673534
+
+	measure Orders = COUNT(Sales[Order ID])
+		formatString: #,0
+		lineageTag: e2e9a521-c66a-4a0e-9b5c-ecd18703e981
+
+	column 'Order ID'
+		dataType: string
+		lineageTag: d0b54cd2-c769-4d2e-b2f5-e0fc12ad1b21
+		summarizeBy: none
+		sourceColumn: Order ID
+
+	column 'Order Date'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: c5504eeb-2090-4c86-af42-3890e4622dc9
+		summarizeBy: none
+		sourceColumn: Order Date
+
+		variation Variation
+			isDefault
+			relationship: fa26b6bb-d530-42f5-9b21-1ee2ca212529
+			defaultHierarchy: LocalDateTable_25d5e779-ec52-40de-9b57-1c4b5d7de375.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Customer
+		dataType: string
+		lineageTag: 41010823-5097-4dff-9c8a-2e21ebe88ab1
+		summarizeBy: none
+		sourceColumn: Customer
+
+	column 'Customer Type'
+		dataType: string
+		lineageTag: 5429b899-9613-4f8d-9bdb-b1f0648fa1e6
+		summarizeBy: none
+		sourceColumn: Customer Type
+
+	column City
+		dataType: string
+		lineageTag: a2ea3cf4-2fd4-48ff-98fc-8fbca10f79d9
+		summarizeBy: none
+		sourceColumn: City
+
+	column Country
+		dataType: string
+		lineageTag: 620a7d42-56ab-460f-9161-2a500ae09b54
+		summarizeBy: none
+		sourceColumn: Country
+
+	column 'Sales Rep'
+		dataType: string
+		lineageTag: b69066b7-0e32-43e8-bc94-a867acf037a7
+		summarizeBy: none
+		sourceColumn: Sales Rep
+
+	column Product
+		dataType: string
+		lineageTag: 23a86802-c4e6-4571-8c5a-325f4115cd91
+		summarizeBy: none
+		sourceColumn: Product
+
+	column Category
+		dataType: string
+		lineageTag: 967e5eb7-f4f3-4534-8531-73e530b7f3c6
+		summarizeBy: none
+		sourceColumn: Category
+
+	column Units
+		dataType: int64
+		formatString: 0
+		lineageTag: 0a37dfb8-e729-40b1-ad49-c2c515378d31
+		summarizeBy: sum
+		sourceColumn: Units
+
+	column 'Unit Price (EUR)'
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9e676ef5-85ae-4e6d-92ff-6a2636e0b36b
+		summarizeBy: sum
+		sourceColumn: Unit Price (EUR)
+
+	column 'Discount %'
+		dataType: double
+		formatString: 0
+		lineageTag: a1e14d3a-64fc-42df-b29d-bccfeee14f2c
+		summarizeBy: sum
+		sourceColumn: Discount %
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Unit Cost (EUR)'
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9b83e1c1-ac30-4bfb-bc94-b62499033c81
+		summarizeBy: sum
+		sourceColumn: Unit Cost (EUR)
+
+	column Returned
+		dataType: string
+		lineageTag: 3b22e0d1-90ec-4eec-bb4f-d24836513652
+		summarizeBy: none
+		sourceColumn: Returned
+
+	column 'Revenue (EUR)'
+		dataType: double
+		formatString: #,0.00
+		lineageTag: dbc279f7-26c2-4ef2-9734-0476827c4739
+		summarizeBy: sum
+		sourceColumn: Revenue (EUR)
+
+	column 'Cost (EUR)'
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e6e61666-c21d-49ff-85ad-136699c85608
+		summarizeBy: sum
+		sourceColumn: Cost (EUR)
+
+	column 'Profit (EUR)'
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7fc0fe3f-e016-4c94-acaf-9dbd6a6d3a63
+		summarizeBy: sum
+		sourceColumn: Profit (EUR)
+
+	partition Sales = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Users\test\Documents\arctic-outdoor-powerbi\data\ArcticOutdoor_Sales_CLEAN_An_Truong.xlsx"), null, true),
+				    Sales_Table = Source{[Item="Sales",Kind="Table"]}[Data],
+				    Typed = Table.TransformColumnTypes(Sales_Table,{{"Order ID", type text}, {"Order Date", type date}, {"Customer", type text}, {"Customer Type", type text}, {"City", type text}, {"Country", type text}, {"Sales Rep", type text}, {"Product", type text}, {"Category", type text}, {"Units", Int64.Type}, {"Unit Price (EUR)", type number}, {"Discount %", type number}, {"Unit Cost (EUR)", type number}, {"Returned", type text}, {"Revenue (EUR)", type number}, {"Cost (EUR)", type number}, {"Profit (EUR)", type number}})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

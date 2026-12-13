@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "pageOrder": [
+    "page1Line",
+    "page2Bar",
+    "page3Pie",
+    "page4Donut",
+    "page5Combo",
+    "page6Dashboard"
+  ],
+  "activePageName": "page6Dashboard"
+}
