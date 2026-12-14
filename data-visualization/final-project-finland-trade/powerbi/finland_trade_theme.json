@@ -1,0 +1,69 @@
+{
+ "name": "Finland trade",
+ "dataColors": [
+  "#257de0",
+  "#f47230",
+  "#00b894",
+  "#6a4ce2",
+  "#f2a600",
+  "#c2c2c2",
+  "#ec4647",
+  "#008a17"
+ ],
+ "background": "#FFFFFF",
+ "foreground": "#191919",
+ "tableAccent": "#257de0",
+ "textClasses": {
+  "title": {
+   "fontFace": "Segoe UI Semibold",
+   "fontSize": 14,
+   "color": "#191919"
+  },
+  "label": {
+   "fontFace": "Segoe UI",
+   "fontSize": 11,
+   "color": "#666666"
+  },
+  "callout": {
+   "fontFace": "Segoe UI Semibold",
+   "fontSize": 34,
+   "color": "#191919"
+  }
+ },
+ "visualStyles": {
+  "*": {
+   "*": {
+    "subTitle": [
+     {
+      "show": false
+     }
+    ],
+    "border": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#e7e7e7"
+       }
+      },
+      "radius": 8
+     }
+    ]
+   }
+  },
+  "page": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#f9f9f9"
+       }
+      },
+      "transparency": 0
+     }
+    ]
+   }
+  }
+ }
+}

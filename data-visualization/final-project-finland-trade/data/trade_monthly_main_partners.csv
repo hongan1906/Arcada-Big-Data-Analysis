@@ -1,0 +1,3961 @@
+flow,code,month,meur,country
+1,AA,201501,4245.7,All countries together
+1,AA,201502,4460.7,All countries together
+1,AA,201503,5070.0,All countries together
+1,AA,201504,4327.8,All countries together
+1,AA,201505,4225.3,All countries together
+1,AA,201506,4509.5,All countries together
+1,AA,201507,4486.5,All countries together
+1,AA,201508,4238.7,All countries together
+1,AA,201509,4649.2,All countries together
+1,AA,201510,4821.1,All countries together
+1,AA,201511,4580.3,All countries together
+1,AA,201512,4878.1,All countries together
+1,AA,201601,4019.0,All countries together
+1,AA,201602,4306.4,All countries together
+1,AA,201603,4741.1,All countries together
+1,AA,201604,4607.1,All countries together
+1,AA,201605,4549.8,All countries together
+1,AA,201606,4734.8,All countries together
+1,AA,201607,4247.0,All countries together
+1,AA,201608,4473.8,All countries together
+1,AA,201609,4673.4,All countries together
+1,AA,201610,4788.8,All countries together
+1,AA,201611,4822.0,All countries together
+1,AA,201612,5039.7,All countries together
+1,AA,201701,5171.6,All countries together
+1,AA,201702,4679.0,All countries together
+1,AA,201703,5452.7,All countries together
+1,AA,201704,4935.3,All countries together
+1,AA,201705,5401.2,All countries together
+1,AA,201706,5238.7,All countries together
+1,AA,201707,5079.1,All countries together
+1,AA,201708,5027.4,All countries together
+1,AA,201709,5271.1,All countries together
+1,AA,201710,5548.6,All countries together
+1,AA,201711,5538.0,All countries together
+1,AA,201712,5126.4,All countries together
+1,AA,201801,5446.2,All countries together
+1,AA,201802,5170.4,All countries together
+1,AA,201803,5729.6,All countries together
+1,AA,201804,5461.5,All countries together
+1,AA,201805,5620.5,All countries together
+1,AA,201806,5586.9,All countries together
+1,AA,201807,5388.8,All countries together
+1,AA,201808,5623.6,All countries together
+1,AA,201809,5338.6,All countries together
+1,AA,201810,6053.5,All countries together
+1,AA,201811,5789.8,All countries together
+1,AA,201812,5375.9,All countries together
+1,AA,201901,5325.1,All countries together
+1,AA,201902,5265.5,All countries together
+1,AA,201903,5618.9,All countries together
+1,AA,201904,5840.2,All countries together
+1,AA,201905,5839.0,All countries together
+1,AA,201906,5185.3,All countries together
+1,AA,201907,5571.4,All countries together
+1,AA,201908,5339.2,All countries together
+1,AA,201909,5548.4,All countries together
+1,AA,201910,5792.2,All countries together
+1,AA,201911,5239.1,All countries together
+1,AA,201912,5286.8,All countries together
+1,AA,202001,5223.0,All countries together
+1,AA,202002,5233.1,All countries together
+1,AA,202003,5410.5,All countries together
+1,AA,202004,4259.8,All countries together
+1,AA,202005,4371.6,All countries together
+1,AA,202006,4776.6,All countries together
+1,AA,202007,4910.5,All countries together
+1,AA,202008,4659.6,All countries together
+1,AA,202009,5376.8,All countries together
+1,AA,202010,5223.6,All countries together
+1,AA,202011,5219.3,All countries together
+1,AA,202012,5103.7,All countries together
+1,AA,202101,4787.5,All countries together
+1,AA,202102,5275.3,All countries together
+1,AA,202103,6117.9,All countries together
+1,AA,202104,5615.4,All countries together
+1,AA,202105,5536.8,All countries together
+1,AA,202106,5984.6,All countries together
+1,AA,202107,5975.4,All countries together
+1,AA,202108,5750.4,All countries together
+1,AA,202109,6525.2,All countries together
+1,AA,202110,6697.8,All countries together
+1,AA,202111,7027.9,All countries together
+1,AA,202112,7641.4,All countries together
+1,AA,202201,6834.2,All countries together
+1,AA,202202,6874.5,All countries together
+1,AA,202203,8533.3,All countries together
+1,AA,202204,7599.8,All countries together
+1,AA,202205,8268.9,All countries together
+1,AA,202206,7965.4,All countries together
+1,AA,202207,7794.7,All countries together
+1,AA,202208,8023.2,All countries together
+1,AA,202209,7561.7,All countries together
+1,AA,202210,7922.5,All countries together
+1,AA,202211,7815.9,All countries together
+1,AA,202212,7275.2,All countries together
+1,AA,202301,6654.9,All countries together
+1,AA,202302,5667.3,All countries together
+1,AA,202303,7687.8,All countries together
+1,AA,202304,6150.4,All countries together
+1,AA,202305,6811.5,All countries together
+1,AA,202306,6530.9,All countries together
+1,AA,202307,5966.4,All countries together
+1,AA,202308,6168.6,All countries together
+1,AA,202309,6104.8,All countries together
+1,AA,202310,6304.8,All countries together
+1,AA,202311,6577.8,All countries together
+1,AA,202312,6223.5,All countries together
+1,AA,202401,6062.2,All countries together
+1,AA,202402,6158.9,All countries together
+1,AA,202403,5741.1,All countries together
+1,AA,202404,6765.3,All countries together
+1,AA,202405,6342.6,All countries together
+1,AA,202406,5815.3,All countries together
+1,AA,202407,6369.1,All countries together
+1,AA,202408,6081.7,All countries together
+1,AA,202409,6316.8,All countries together
+1,AA,202410,6809.7,All countries together
+1,AA,202411,6157.5,All countries together
+1,AA,202412,6223.8,All countries together
+1,AA,202501,5939.7,All countries together
+1,AA,202502,6024.6,All countries together
+1,AA,202503,6643.6,All countries together
+1,AA,202504,6329.8,All countries together
+1,AA,202505,5954.1,All countries together
+1,AA,202506,6078.6,All countries together
+1,AA,202507,6259.4,All countries together
+1,AA,202508,6000.9,All countries together
+1,AA,202509,6858.0,All countries together
+1,AA,202510,6851.9,All countries together
+1,AA,202511,6472.5,All countries together
+1,AA,202512,6392.6,All countries together
+1,BE,201501,79.2,Belgium
+1,BE,201502,100.6,Belgium
+1,BE,201503,115.4,Belgium
+1,BE,201504,98.8,Belgium
+1,BE,201505,92.4,Belgium
+1,BE,201506,113.4,Belgium
+1,BE,201507,105.9,Belgium
+1,BE,201508,90.0,Belgium
+1,BE,201509,104.5,Belgium
+1,BE,201510,105.6,Belgium
+1,BE,201511,97.0,Belgium
+1,BE,201512,105.6,Belgium
+1,BE,201601,78.9,Belgium
+1,BE,201602,99.8,Belgium
+1,BE,201603,111.4,Belgium
+1,BE,201604,98.5,Belgium
+1,BE,201605,92.0,Belgium
+1,BE,201606,111.0,Belgium
+1,BE,201607,99.4,Belgium
+1,BE,201608,91.2,Belgium
+1,BE,201609,103.6,Belgium
+1,BE,201610,103.7,Belgium
+1,BE,201611,102.2,Belgium
+1,BE,201612,112.3,Belgium
+1,BE,201701,87.3,Belgium
+1,BE,201702,88.9,Belgium
+1,BE,201703,115.7,Belgium
+1,BE,201704,98.6,Belgium
+1,BE,201705,122.8,Belgium
+1,BE,201706,106.6,Belgium
+1,BE,201707,89.9,Belgium
+1,BE,201708,98.6,Belgium
+1,BE,201709,92.9,Belgium
+1,BE,201710,110.7,Belgium
+1,BE,201711,108.2,Belgium
+1,BE,201712,106.7,Belgium
+1,BE,201801,95.8,Belgium
+1,BE,201802,119.5,Belgium
+1,BE,201803,123.1,Belgium
+1,BE,201804,101.6,Belgium
+1,BE,201805,100.6,Belgium
+1,BE,201806,98.4,Belgium
+1,BE,201807,101.0,Belgium
+1,BE,201808,120.2,Belgium
+1,BE,201809,90.0,Belgium
+1,BE,201810,141.2,Belgium
+1,BE,201811,114.9,Belgium
+1,BE,201812,95.7,Belgium
+1,BE,201901,102.4,Belgium
+1,BE,201902,104.8,Belgium
+1,BE,201903,159.3,Belgium
+1,BE,201904,117.0,Belgium
+1,BE,201905,138.7,Belgium
+1,BE,201906,99.5,Belgium
+1,BE,201907,104.7,Belgium
+1,BE,201908,106.9,Belgium
+1,BE,201909,121.9,Belgium
+1,BE,201910,105.0,Belgium
+1,BE,201911,110.2,Belgium
+1,BE,201912,111.5,Belgium
+1,BE,202001,129.4,Belgium
+1,BE,202002,101.0,Belgium
+1,BE,202003,117.0,Belgium
+1,BE,202004,88.9,Belgium
+1,BE,202005,85.3,Belgium
+1,BE,202006,99.5,Belgium
+1,BE,202007,87.7,Belgium
+1,BE,202008,86.6,Belgium
+1,BE,202009,89.8,Belgium
+1,BE,202010,85.6,Belgium
+1,BE,202011,99.0,Belgium
+1,BE,202012,118.0,Belgium
+1,BE,202101,85.5,Belgium
+1,BE,202102,99.7,Belgium
+1,BE,202103,128.5,Belgium
+1,BE,202104,172.3,Belgium
+1,BE,202105,123.4,Belgium
+1,BE,202106,161.3,Belgium
+1,BE,202107,124.5,Belgium
+1,BE,202108,117.9,Belgium
+1,BE,202109,134.6,Belgium
+1,BE,202110,117.5,Belgium
+1,BE,202111,121.9,Belgium
+1,BE,202112,191.5,Belgium
+1,BE,202201,146.7,Belgium
+1,BE,202202,123.4,Belgium
+1,BE,202203,171.3,Belgium
+1,BE,202204,152.4,Belgium
+1,BE,202205,151.3,Belgium
+1,BE,202206,150.1,Belgium
+1,BE,202207,139.9,Belgium
+1,BE,202208,115.0,Belgium
+1,BE,202209,175.4,Belgium
+1,BE,202210,158.8,Belgium
+1,BE,202211,158.7,Belgium
+1,BE,202212,131.8,Belgium
+1,BE,202301,112.7,Belgium
+1,BE,202302,119.0,Belgium
+1,BE,202303,192.5,Belgium
+1,BE,202304,151.4,Belgium
+1,BE,202305,179.8,Belgium
+1,BE,202306,142.9,Belgium
+1,BE,202307,164.7,Belgium
+1,BE,202308,136.0,Belgium
+1,BE,202309,178.7,Belgium
+1,BE,202310,177.6,Belgium
+1,BE,202311,161.6,Belgium
+1,BE,202312,126.8,Belgium
+1,BE,202401,129.3,Belgium
+1,BE,202402,128.6,Belgium
+1,BE,202403,127.1,Belgium
+1,BE,202404,173.0,Belgium
+1,BE,202405,176.2,Belgium
+1,BE,202406,155.6,Belgium
+1,BE,202407,173.9,Belgium
+1,BE,202408,130.8,Belgium
+1,BE,202409,145.1,Belgium
+1,BE,202410,176.7,Belgium
+1,BE,202411,141.8,Belgium
+1,BE,202412,136.3,Belgium
+1,BE,202501,144.5,Belgium
+1,BE,202502,123.4,Belgium
+1,BE,202503,147.2,Belgium
+1,BE,202504,120.4,Belgium
+1,BE,202505,144.8,Belgium
+1,BE,202506,136.2,Belgium
+1,BE,202507,147.4,Belgium
+1,BE,202508,163.0,Belgium
+1,BE,202509,167.3,Belgium
+1,BE,202510,133.9,Belgium
+1,BE,202511,152.4,Belgium
+1,BE,202512,139.4,Belgium
+1,CN,201501,299.6,China
+1,CN,201502,336.7,China
+1,CN,201503,368.1,China
+1,CN,201504,267.5,China
+1,CN,201505,287.5,China
+1,CN,201506,316.4,China
+1,CN,201507,360.5,China
+1,CN,201508,350.2,China
+1,CN,201509,380.6,China
+1,CN,201510,351.4,China
+1,CN,201511,326.3,China
+1,CN,201512,358.6,China
+1,CN,201601,334.3,China
+1,CN,201602,322.1,China
+1,CN,201603,354.1,China
+1,CN,201604,266.0,China
+1,CN,201605,311.4,China
+1,CN,201606,320.9,China
+1,CN,201607,329.1,China
+1,CN,201608,388.6,China
+1,CN,201609,362.9,China
+1,CN,201610,362.6,China
+1,CN,201611,367.7,China
+1,CN,201612,347.4,China
+1,CN,201701,371.2,China
+1,CN,201702,330.6,China
+1,CN,201703,409.7,China
+1,CN,201704,337.6,China
+1,CN,201705,387.6,China
+1,CN,201706,351.7,China
+1,CN,201707,368.1,China
+1,CN,201708,443.1,China
+1,CN,201709,425.5,China
+1,CN,201710,390.0,China
+1,CN,201711,421.7,China
+1,CN,201712,375.2,China
+1,CN,201801,404.6,China
+1,CN,201802,336.7,China
+1,CN,201803,357.8,China
+1,CN,201804,333.2,China
+1,CN,201805,359.7,China
+1,CN,201806,370.8,China
+1,CN,201807,395.7,China
+1,CN,201808,439.3,China
+1,CN,201809,392.4,China
+1,CN,201810,449.1,China
+1,CN,201811,446.7,China
+1,CN,201812,357.8,China
+1,CN,201901,402.7,China
+1,CN,201902,348.1,China
+1,CN,201903,387.4,China
+1,CN,201904,361.1,China
+1,CN,201905,379.4,China
+1,CN,201906,387.2,China
+1,CN,201907,472.5,China
+1,CN,201908,463.6,China
+1,CN,201909,449.0,China
+1,CN,201910,465.8,China
+1,CN,201911,410.2,China
+1,CN,201912,395.9,China
+1,CN,202001,433.8,China
+1,CN,202002,356.0,China
+1,CN,202003,400.1,China
+1,CN,202004,385.5,China
+1,CN,202005,433.9,China
+1,CN,202006,526.3,China
+1,CN,202007,483.2,China
+1,CN,202008,505.0,China
+1,CN,202009,486.8,China
+1,CN,202010,451.9,China
+1,CN,202011,482.6,China
+1,CN,202012,456.8,China
+1,CN,202101,427.9,China
+1,CN,202102,395.6,China
+1,CN,202103,531.6,China
+1,CN,202104,471.4,China
+1,CN,202105,487.1,China
+1,CN,202106,476.4,China
+1,CN,202107,468.7,China
+1,CN,202108,581.5,China
+1,CN,202109,645.3,China
+1,CN,202110,605.4,China
+1,CN,202111,653.4,China
+1,CN,202112,855.7,China
+1,CN,202201,637.0,China
+1,CN,202202,608.5,China
+1,CN,202203,644.2,China
+1,CN,202204,695.7,China
+1,CN,202205,738.5,China
+1,CN,202206,677.5,China
+1,CN,202207,769.5,China
+1,CN,202208,798.3,China
+1,CN,202209,843.0,China
+1,CN,202210,743.5,China
+1,CN,202211,693.2,China
+1,CN,202212,617.4,China
+1,CN,202301,648.5,China
+1,CN,202302,452.9,China
+1,CN,202303,687.4,China
+1,CN,202304,484.0,China
+1,CN,202305,634.5,China
+1,CN,202306,565.0,China
+1,CN,202307,638.7,China
+1,CN,202308,572.5,China
+1,CN,202309,545.1,China
+1,CN,202310,604.7,China
+1,CN,202311,637.8,China
+1,CN,202312,703.3,China
+1,CN,202401,552.7,China
+1,CN,202402,562.4,China
+1,CN,202403,429.9,China
+1,CN,202404,797.7,China
+1,CN,202405,658.2,China
+1,CN,202406,568.2,China
+1,CN,202407,576.1,China
+1,CN,202408,700.5,China
+1,CN,202409,694.6,China
+1,CN,202410,728.6,China
+1,CN,202411,668.6,China
+1,CN,202412,529.5,China
+1,CN,202501,577.6,China
+1,CN,202502,516.2,China
+1,CN,202503,636.2,China
+1,CN,202504,582.3,China
+1,CN,202505,568.4,China
+1,CN,202506,594.4,China
+1,CN,202507,589.6,China
+1,CN,202508,561.1,China
+1,CN,202509,645.1,China
+1,CN,202510,628.9,China
+1,CN,202511,652.0,China
+1,CN,202512,570.1,China
+1,DE,201501,617.2,Germany
+1,DE,201502,653.6,Germany
+1,DE,201503,764.4,Germany
+1,DE,201504,687.1,Germany
+1,DE,201505,654.8,Germany
+1,DE,201506,729.6,Germany
+1,DE,201507,708.4,Germany
+1,DE,201508,655.0,Germany
+1,DE,201509,724.3,Germany
+1,DE,201510,719.8,Germany
+1,DE,201511,704.1,Germany
+1,DE,201512,666.5,Germany
+1,DE,201601,556.4,Germany
+1,DE,201602,718.1,Germany
+1,DE,201603,692.3,Germany
+1,DE,201604,675.0,Germany
+1,DE,201605,705.2,Germany
+1,DE,201606,703.8,Germany
+1,DE,201607,608.9,Germany
+1,DE,201608,662.5,Germany
+1,DE,201609,722.1,Germany
+1,DE,201610,702.5,Germany
+1,DE,201611,746.4,Germany
+1,DE,201612,681.9,Germany
+1,DE,201701,644.1,Germany
+1,DE,201702,716.0,Germany
+1,DE,201703,822.4,Germany
+1,DE,201704,706.1,Germany
+1,DE,201705,846.9,Germany
+1,DE,201706,805.1,Germany
+1,DE,201707,745.8,Germany
+1,DE,201708,808.4,Germany
+1,DE,201709,885.8,Germany
+1,DE,201710,926.7,Germany
+1,DE,201711,907.7,Germany
+1,DE,201712,832.1,Germany
+1,DE,201801,809.9,Germany
+1,DE,201802,854.4,Germany
+1,DE,201803,969.9,Germany
+1,DE,201804,906.3,Germany
+1,DE,201805,913.6,Germany
+1,DE,201806,992.5,Germany
+1,DE,201807,799.4,Germany
+1,DE,201808,805.7,Germany
+1,DE,201809,775.3,Germany
+1,DE,201810,919.4,Germany
+1,DE,201811,871.2,Germany
+1,DE,201812,759.0,Germany
+1,DE,201901,791.9,Germany
+1,DE,201902,795.9,Germany
+1,DE,201903,882.2,Germany
+1,DE,201904,896.5,Germany
+1,DE,201905,949.1,Germany
+1,DE,201906,880.1,Germany
+1,DE,201907,861.8,Germany
+1,DE,201908,795.6,Germany
+1,DE,201909,965.9,Germany
+1,DE,201910,938.9,Germany
+1,DE,201911,800.8,Germany
+1,DE,201912,811.7,Germany
+1,DE,202001,753.0,Germany
+1,DE,202002,821.1,Germany
+1,DE,202003,933.7,Germany
+1,DE,202004,623.7,Germany
+1,DE,202005,654.2,Germany
+1,DE,202006,758.5,Germany
+1,DE,202007,723.3,Germany
+1,DE,202008,744.0,Germany
+1,DE,202009,881.0,Germany
+1,DE,202010,870.1,Germany
+1,DE,202011,859.4,Germany
+1,DE,202012,798.9,Germany
+1,DE,202101,675.9,Germany
+1,DE,202102,822.1,Germany
+1,DE,202103,953.3,Germany
+1,DE,202104,907.5,Germany
+1,DE,202105,858.2,Germany
+1,DE,202106,1028.6,Germany
+1,DE,202107,834.2,Germany
+1,DE,202108,795.2,Germany
+1,DE,202109,956.4,Germany
+1,DE,202110,968.5,Germany
+1,DE,202111,1046.0,Germany
+1,DE,202112,1012.2,Germany
+1,DE,202201,855.9,Germany
+1,DE,202202,951.7,Germany
+1,DE,202203,1168.9,Germany
+1,DE,202204,1030.2,Germany
+1,DE,202205,1100.9,Germany
+1,DE,202206,1041.8,Germany
+1,DE,202207,892.5,Germany
+1,DE,202208,988.1,Germany
+1,DE,202209,1013.0,Germany
+1,DE,202210,960.4,Germany
+1,DE,202211,1019.9,Germany
+1,DE,202212,902.8,Germany
+1,DE,202301,807.1,Germany
+1,DE,202302,812.4,Germany
+1,DE,202303,1177.4,Germany
+1,DE,202304,935.8,Germany
+1,DE,202305,1008.5,Germany
+1,DE,202306,947.2,Germany
+1,DE,202307,758.5,Germany
+1,DE,202308,892.7,Germany
+1,DE,202309,896.4,Germany
+1,DE,202310,898.3,Germany
+1,DE,202311,937.1,Germany
+1,DE,202312,787.6,Germany
+1,DE,202401,854.3,Germany
+1,DE,202402,919.8,Germany
+1,DE,202403,785.0,Germany
+1,DE,202404,962.3,Germany
+1,DE,202405,884.2,Germany
+1,DE,202406,806.8,Germany
+1,DE,202407,913.1,Germany
+1,DE,202408,878.3,Germany
+1,DE,202409,941.1,Germany
+1,DE,202410,921.2,Germany
+1,DE,202411,821.9,Germany
+1,DE,202412,749.5,Germany
+1,DE,202501,756.5,Germany
+1,DE,202502,844.0,Germany
+1,DE,202503,963.1,Germany
+1,DE,202504,898.9,Germany
+1,DE,202505,855.0,Germany
+1,DE,202506,837.0,Germany
+1,DE,202507,841.5,Germany
+1,DE,202508,859.8,Germany
+1,DE,202509,993.8,Germany
+1,DE,202510,893.3,Germany
+1,DE,202511,822.3,Germany
+1,DE,202512,826.0,Germany
+1,DK,201501,155.9,Denmark
+1,DK,201502,174.4,Denmark
+1,DK,201503,179.2,Denmark
+1,DK,201504,158.8,Denmark
+1,DK,201505,135.0,Denmark
+1,DK,201506,131.2,Denmark
+1,DK,201507,112.4,Denmark
+1,DK,201508,152.6,Denmark
+1,DK,201509,134.3,Denmark
+1,DK,201510,147.6,Denmark
+1,DK,201511,128.1,Denmark
+1,DK,201512,132.1,Denmark
+1,DK,201601,153.4,Denmark
+1,DK,201602,143.0,Denmark
+1,DK,201603,123.3,Denmark
+1,DK,201604,134.9,Denmark
+1,DK,201605,146.3,Denmark
+1,DK,201606,148.9,Denmark
+1,DK,201607,116.6,Denmark
+1,DK,201608,113.4,Denmark
+1,DK,201609,127.3,Denmark
+1,DK,201610,117.8,Denmark
+1,DK,201611,121.0,Denmark
+1,DK,201612,152.7,Denmark
+1,DK,201701,123.5,Denmark
+1,DK,201702,113.4,Denmark
+1,DK,201703,131.7,Denmark
+1,DK,201704,137.9,Denmark
+1,DK,201705,135.1,Denmark
+1,DK,201706,170.4,Denmark
+1,DK,201707,123.2,Denmark
+1,DK,201708,159.2,Denmark
+1,DK,201709,144.7,Denmark
+1,DK,201710,122.7,Denmark
+1,DK,201711,126.4,Denmark
+1,DK,201712,151.3,Denmark
+1,DK,201801,112.2,Denmark
+1,DK,201802,106.1,Denmark
+1,DK,201803,129.9,Denmark
+1,DK,201804,160.6,Denmark
+1,DK,201805,130.7,Denmark
+1,DK,201806,136.6,Denmark
+1,DK,201807,114.8,Denmark
+1,DK,201808,129.2,Denmark
+1,DK,201809,111.7,Denmark
+1,DK,201810,185.2,Denmark
+1,DK,201811,156.9,Denmark
+1,DK,201812,114.0,Denmark
+1,DK,201901,120.9,Denmark
+1,DK,201902,153.8,Denmark
+1,DK,201903,110.8,Denmark
+1,DK,201904,165.3,Denmark
+1,DK,201905,147.6,Denmark
+1,DK,201906,131.4,Denmark
+1,DK,201907,133.8,Denmark
+1,DK,201908,143.5,Denmark
+1,DK,201909,117.0,Denmark
+1,DK,201910,119.2,Denmark
+1,DK,201911,124.8,Denmark
+1,DK,201912,114.6,Denmark
+1,DK,202001,115.5,Denmark
+1,DK,202002,116.8,Denmark
+1,DK,202003,141.2,Denmark
+1,DK,202004,120.7,Denmark
+1,DK,202005,114.5,Denmark
+1,DK,202006,152.6,Denmark
+1,DK,202007,118.0,Denmark
+1,DK,202008,124.9,Denmark
+1,DK,202009,122.3,Denmark
+1,DK,202010,119.0,Denmark
+1,DK,202011,139.7,Denmark
+1,DK,202012,140.0,Denmark
+1,DK,202101,104.4,Denmark
+1,DK,202102,120.7,Denmark
+1,DK,202103,198.6,Denmark
+1,DK,202104,147.5,Denmark
+1,DK,202105,134.2,Denmark
+1,DK,202106,168.0,Denmark
+1,DK,202107,129.0,Denmark
+1,DK,202108,117.0,Denmark
+1,DK,202109,140.3,Denmark
+1,DK,202110,136.7,Denmark
+1,DK,202111,184.3,Denmark
+1,DK,202112,136.8,Denmark
+1,DK,202201,129.7,Denmark
+1,DK,202202,144.5,Denmark
+1,DK,202203,249.7,Denmark
+1,DK,202204,140.5,Denmark
+1,DK,202205,150.0,Denmark
+1,DK,202206,153.0,Denmark
+1,DK,202207,128.2,Denmark
+1,DK,202208,137.1,Denmark
+1,DK,202209,166.8,Denmark
+1,DK,202210,150.4,Denmark
+1,DK,202211,162.5,Denmark
+1,DK,202212,145.5,Denmark
+1,DK,202301,151.1,Denmark
+1,DK,202302,137.9,Denmark
+1,DK,202303,192.6,Denmark
+1,DK,202304,152.7,Denmark
+1,DK,202305,188.0,Denmark
+1,DK,202306,160.3,Denmark
+1,DK,202307,126.5,Denmark
+1,DK,202308,136.0,Denmark
+1,DK,202309,134.9,Denmark
+1,DK,202310,135.8,Denmark
+1,DK,202311,128.4,Denmark
+1,DK,202312,128.3,Denmark
+1,DK,202401,176.4,Denmark
+1,DK,202402,129.7,Denmark
+1,DK,202403,129.5,Denmark
+1,DK,202404,194.6,Denmark
+1,DK,202405,184.3,Denmark
+1,DK,202406,151.4,Denmark
+1,DK,202407,147.4,Denmark
+1,DK,202408,137.5,Denmark
+1,DK,202409,202.3,Denmark
+1,DK,202410,153.4,Denmark
+1,DK,202411,155.3,Denmark
+1,DK,202412,146.6,Denmark
+1,DK,202501,159.7,Denmark
+1,DK,202502,145.0,Denmark
+1,DK,202503,179.9,Denmark
+1,DK,202504,147.8,Denmark
+1,DK,202505,195.0,Denmark
+1,DK,202506,190.6,Denmark
+1,DK,202507,135.2,Denmark
+1,DK,202508,201.3,Denmark
+1,DK,202509,171.6,Denmark
+1,DK,202510,202.4,Denmark
+1,DK,202511,161.7,Denmark
+1,DK,202512,183.4,Denmark
+1,EE,201501,107.2,Estonia
+1,EE,201502,112.2,Estonia
+1,EE,201503,138.7,Estonia
+1,EE,201504,134.9,Estonia
+1,EE,201505,130.2,Estonia
+1,EE,201506,130.4,Estonia
+1,EE,201507,125.3,Estonia
+1,EE,201508,127.1,Estonia
+1,EE,201509,143.2,Estonia
+1,EE,201510,135.4,Estonia
+1,EE,201511,137.2,Estonia
+1,EE,201512,130.6,Estonia
+1,EE,201601,109.8,Estonia
+1,EE,201602,127.5,Estonia
+1,EE,201603,141.8,Estonia
+1,EE,201604,140.9,Estonia
+1,EE,201605,145.0,Estonia
+1,EE,201606,137.7,Estonia
+1,EE,201607,120.3,Estonia
+1,EE,201608,145.0,Estonia
+1,EE,201609,145.8,Estonia
+1,EE,201610,147.3,Estonia
+1,EE,201611,161.6,Estonia
+1,EE,201612,136.7,Estonia
+1,EE,201701,120.8,Estonia
+1,EE,201702,131.3,Estonia
+1,EE,201703,162.2,Estonia
+1,EE,201704,146.4,Estonia
+1,EE,201705,161.1,Estonia
+1,EE,201706,158.4,Estonia
+1,EE,201707,142.0,Estonia
+1,EE,201708,163.0,Estonia
+1,EE,201709,158.5,Estonia
+1,EE,201710,174.9,Estonia
+1,EE,201711,169.7,Estonia
+1,EE,201712,139.2,Estonia
+1,EE,201801,145.6,Estonia
+1,EE,201802,164.8,Estonia
+1,EE,201803,165.7,Estonia
+1,EE,201804,179.1,Estonia
+1,EE,201805,177.9,Estonia
+1,EE,201806,166.5,Estonia
+1,EE,201807,154.6,Estonia
+1,EE,201808,178.1,Estonia
+1,EE,201809,167.4,Estonia
+1,EE,201810,180.9,Estonia
+1,EE,201811,182.4,Estonia
+1,EE,201812,144.6,Estonia
+1,EE,201901,163.9,Estonia
+1,EE,201902,156.0,Estonia
+1,EE,201903,176.3,Estonia
+1,EE,201904,176.8,Estonia
+1,EE,201905,184.6,Estonia
+1,EE,201906,163.6,Estonia
+1,EE,201907,162.8,Estonia
+1,EE,201908,163.8,Estonia
+1,EE,201909,181.9,Estonia
+1,EE,201910,191.2,Estonia
+1,EE,201911,165.8,Estonia
+1,EE,201912,154.9,Estonia
+1,EE,202001,173.4,Estonia
+1,EE,202002,166.6,Estonia
+1,EE,202003,204.4,Estonia
+1,EE,202004,170.2,Estonia
+1,EE,202005,164.3,Estonia
+1,EE,202006,157.9,Estonia
+1,EE,202007,156.6,Estonia
+1,EE,202008,146.8,Estonia
+1,EE,202009,190.1,Estonia
+1,EE,202010,189.7,Estonia
+1,EE,202011,170.8,Estonia
+1,EE,202012,174.8,Estonia
+1,EE,202101,153.7,Estonia
+1,EE,202102,168.4,Estonia
+1,EE,202103,202.9,Estonia
+1,EE,202104,178.4,Estonia
+1,EE,202105,180.9,Estonia
+1,EE,202106,188.2,Estonia
+1,EE,202107,179.0,Estonia
+1,EE,202108,187.4,Estonia
+1,EE,202109,221.6,Estonia
+1,EE,202110,243.7,Estonia
+1,EE,202111,276.0,Estonia
+1,EE,202112,237.2,Estonia
+1,EE,202201,297.4,Estonia
+1,EE,202202,254.2,Estonia
+1,EE,202203,223.1,Estonia
+1,EE,202204,226.2,Estonia
+1,EE,202205,284.5,Estonia
+1,EE,202206,298.3,Estonia
+1,EE,202207,262.5,Estonia
+1,EE,202208,328.7,Estonia
+1,EE,202209,354.3,Estonia
+1,EE,202210,321.1,Estonia
+1,EE,202211,340.6,Estonia
+1,EE,202212,316.3,Estonia
+1,EE,202301,289.9,Estonia
+1,EE,202302,282.2,Estonia
+1,EE,202303,309.5,Estonia
+1,EE,202304,217.2,Estonia
+1,EE,202305,225.7,Estonia
+1,EE,202306,231.5,Estonia
+1,EE,202307,164.9,Estonia
+1,EE,202308,222.6,Estonia
+1,EE,202309,203.1,Estonia
+1,EE,202310,206.4,Estonia
+1,EE,202311,210.9,Estonia
+1,EE,202312,173.1,Estonia
+1,EE,202401,197.9,Estonia
+1,EE,202402,183.1,Estonia
+1,EE,202403,178.6,Estonia
+1,EE,202404,224.5,Estonia
+1,EE,202405,199.1,Estonia
+1,EE,202406,186.1,Estonia
+1,EE,202407,177.6,Estonia
+1,EE,202408,187.0,Estonia
+1,EE,202409,208.8,Estonia
+1,EE,202410,218.6,Estonia
+1,EE,202411,196.7,Estonia
+1,EE,202412,207.2,Estonia
+1,EE,202501,235.9,Estonia
+1,EE,202502,223.1,Estonia
+1,EE,202503,247.5,Estonia
+1,EE,202504,225.5,Estonia
+1,EE,202505,204.5,Estonia
+1,EE,202506,195.2,Estonia
+1,EE,202507,178.1,Estonia
+1,EE,202508,207.0,Estonia
+1,EE,202509,223.8,Estonia
+1,EE,202510,209.1,Estonia
+1,EE,202511,201.8,Estonia
+1,EE,202512,186.5,Estonia
+1,FR,201501,123.5,France
+1,FR,201502,134.6,France
+1,FR,201503,143.1,France
+1,FR,201504,151.1,France
+1,FR,201505,132.9,France
+1,FR,201506,141.6,France
+1,FR,201507,134.6,France
+1,FR,201508,121.7,France
+1,FR,201509,139.2,France
+1,FR,201510,278.9,France
+1,FR,201511,137.8,France
+1,FR,201512,425.2,France
+1,FR,201601,109.0,France
+1,FR,201602,164.8,France
+1,FR,201603,286.6,France
+1,FR,201604,282.0,France
+1,FR,201605,172.2,France
+1,FR,201606,260.9,France
+1,FR,201607,133.1,France
+1,FR,201608,119.0,France
+1,FR,201609,271.8,France
+1,FR,201610,146.1,France
+1,FR,201611,138.6,France
+1,FR,201612,148.4,France
+1,FR,201701,131.1,France
+1,FR,201702,134.6,France
+1,FR,201703,167.2,France
+1,FR,201704,285.4,France
+1,FR,201705,144.8,France
+1,FR,201706,416.2,France
+1,FR,201707,144.3,France
+1,FR,201708,131.2,France
+1,FR,201709,298.6,France
+1,FR,201710,164.0,France
+1,FR,201711,167.4,France
+1,FR,201712,148.5,France
+1,FR,201801,168.6,France
+1,FR,201802,163.0,France
+1,FR,201803,188.6,France
+1,FR,201804,169.2,France
+1,FR,201805,141.2,France
+1,FR,201806,152.2,France
+1,FR,201807,151.5,France
+1,FR,201808,131.9,France
+1,FR,201809,150.0,France
+1,FR,201810,175.4,France
+1,FR,201811,146.8,France
+1,FR,201812,263.8,France
+1,FR,201901,141.3,France
+1,FR,201902,305.1,France
+1,FR,201903,165.9,France
+1,FR,201904,316.6,France
+1,FR,201905,163.2,France
+1,FR,201906,140.3,France
+1,FR,201907,144.9,France
+1,FR,201908,122.1,France
+1,FR,201909,177.2,France
+1,FR,201910,180.4,France
+1,FR,201911,150.4,France
+1,FR,201912,137.5,France
+1,FR,202001,133.4,France
+1,FR,202002,311.9,France
+1,FR,202003,151.3,France
+1,FR,202004,117.6,France
+1,FR,202005,106.8,France
+1,FR,202006,128.8,France
+1,FR,202007,131.7,France
+1,FR,202008,120.8,France
+1,FR,202009,296.3,France
+1,FR,202010,145.8,France
+1,FR,202011,135.4,France
+1,FR,202012,140.8,France
+1,FR,202101,130.9,France
+1,FR,202102,141.1,France
+1,FR,202103,160.3,France
+1,FR,202104,150.2,France
+1,FR,202105,148.6,France
+1,FR,202106,152.9,France
+1,FR,202107,140.4,France
+1,FR,202108,130.4,France
+1,FR,202109,146.9,France
+1,FR,202110,163.1,France
+1,FR,202111,163.1,France
+1,FR,202112,186.9,France
+1,FR,202201,155.1,France
+1,FR,202202,143.2,France
+1,FR,202203,178.9,France
+1,FR,202204,152.4,France
+1,FR,202205,189.9,France
+1,FR,202206,167.3,France
+1,FR,202207,150.6,France
+1,FR,202208,169.0,France
+1,FR,202209,166.4,France
+1,FR,202210,190.8,France
+1,FR,202211,166.0,France
+1,FR,202212,172.4,France
+1,FR,202301,158.4,France
+1,FR,202302,139.0,France
+1,FR,202303,212.4,France
+1,FR,202304,165.3,France
+1,FR,202305,206.7,France
+1,FR,202306,187.2,France
+1,FR,202307,156.2,France
+1,FR,202308,162.7,France
+1,FR,202309,156.4,France
+1,FR,202310,185.7,France
+1,FR,202311,166.2,France
+1,FR,202312,133.1,France
+1,FR,202401,171.6,France
+1,FR,202402,165.7,France
+1,FR,202403,153.9,France
+1,FR,202404,180.4,France
+1,FR,202405,167.5,France
+1,FR,202406,162.8,France
+1,FR,202407,171.3,France
+1,FR,202408,158.0,France
+1,FR,202409,154.1,France
+1,FR,202410,175.1,France
+1,FR,202411,159.8,France
+1,FR,202412,367.7,France
+1,FR,202501,163.3,France
+1,FR,202502,164.3,France
+1,FR,202503,170.9,France
+1,FR,202504,171.9,France
+1,FR,202505,182.3,France
+1,FR,202506,150.0,France
+1,FR,202507,166.7,France
+1,FR,202508,144.9,France
+1,FR,202509,175.3,France
+1,FR,202510,192.7,France
+1,FR,202511,163.0,France
+1,FR,202512,153.7,France
+1,GB,201501,123.2,United Kingdom
+1,GB,201502,136.6,United Kingdom
+1,GB,201503,150.5,United Kingdom
+1,GB,201504,151.6,United Kingdom
+1,GB,201505,119.2,United Kingdom
+1,GB,201506,156.9,United Kingdom
+1,GB,201507,131.4,United Kingdom
+1,GB,201508,131.1,United Kingdom
+1,GB,201509,147.5,United Kingdom
+1,GB,201510,150.3,United Kingdom
+1,GB,201511,177.1,United Kingdom
+1,GB,201512,153.7,United Kingdom
+1,GB,201601,121.8,United Kingdom
+1,GB,201602,141.4,United Kingdom
+1,GB,201603,145.2,United Kingdom
+1,GB,201604,143.3,United Kingdom
+1,GB,201605,150.8,United Kingdom
+1,GB,201606,139.0,United Kingdom
+1,GB,201607,133.5,United Kingdom
+1,GB,201608,124.6,United Kingdom
+1,GB,201609,142.1,United Kingdom
+1,GB,201610,132.7,United Kingdom
+1,GB,201611,147.2,United Kingdom
+1,GB,201612,130.1,United Kingdom
+1,GB,201701,125.4,United Kingdom
+1,GB,201702,130.5,United Kingdom
+1,GB,201703,159.9,United Kingdom
+1,GB,201704,140.8,United Kingdom
+1,GB,201705,151.8,United Kingdom
+1,GB,201706,152.5,United Kingdom
+1,GB,201707,128.3,United Kingdom
+1,GB,201708,152.8,United Kingdom
+1,GB,201709,162.4,United Kingdom
+1,GB,201710,207.9,United Kingdom
+1,GB,201711,163.9,United Kingdom
+1,GB,201712,159.4,United Kingdom
+1,GB,201801,142.7,United Kingdom
+1,GB,201802,142.5,United Kingdom
+1,GB,201803,153.9,United Kingdom
+1,GB,201804,146.8,United Kingdom
+1,GB,201805,154.0,United Kingdom
+1,GB,201806,147.4,United Kingdom
+1,GB,201807,160.6,United Kingdom
+1,GB,201808,156.5,United Kingdom
+1,GB,201809,128.9,United Kingdom
+1,GB,201810,165.3,United Kingdom
+1,GB,201811,149.8,United Kingdom
+1,GB,201812,136.8,United Kingdom
+1,GB,201901,155.2,United Kingdom
+1,GB,201902,139.2,United Kingdom
+1,GB,201903,153.0,United Kingdom
+1,GB,201904,132.9,United Kingdom
+1,GB,201905,163.8,United Kingdom
+1,GB,201906,122.0,United Kingdom
+1,GB,201907,146.7,United Kingdom
+1,GB,201908,135.6,United Kingdom
+1,GB,201909,135.3,United Kingdom
+1,GB,201910,161.3,United Kingdom
+1,GB,201911,138.2,United Kingdom
+1,GB,201912,140.9,United Kingdom
+1,GB,202001,160.9,United Kingdom
+1,GB,202002,138.1,United Kingdom
+1,GB,202003,157.6,United Kingdom
+1,GB,202004,107.4,United Kingdom
+1,GB,202005,110.0,United Kingdom
+1,GB,202006,129.0,United Kingdom
+1,GB,202007,194.8,United Kingdom
+1,GB,202008,108.9,United Kingdom
+1,GB,202009,131.0,United Kingdom
+1,GB,202010,146.2,United Kingdom
+1,GB,202011,139.7,United Kingdom
+1,GB,202012,127.1,United Kingdom
+1,GB,202101,76.5,United Kingdom
+1,GB,202102,100.3,United Kingdom
+1,GB,202103,126.1,United Kingdom
+1,GB,202104,111.2,United Kingdom
+1,GB,202105,112.8,United Kingdom
+1,GB,202106,108.2,United Kingdom
+1,GB,202107,119.6,United Kingdom
+1,GB,202108,107.8,United Kingdom
+1,GB,202109,111.0,United Kingdom
+1,GB,202110,134.1,United Kingdom
+1,GB,202111,135.3,United Kingdom
+1,GB,202112,132.1,United Kingdom
+1,GB,202201,126.4,United Kingdom
+1,GB,202202,126.8,United Kingdom
+1,GB,202203,162.9,United Kingdom
+1,GB,202204,319.3,United Kingdom
+1,GB,202205,182.7,United Kingdom
+1,GB,202206,301.9,United Kingdom
+1,GB,202207,193.3,United Kingdom
+1,GB,202208,126.4,United Kingdom
+1,GB,202209,115.6,United Kingdom
+1,GB,202210,184.3,United Kingdom
+1,GB,202211,195.1,United Kingdom
+1,GB,202212,161.8,United Kingdom
+1,GB,202301,165.0,United Kingdom
+1,GB,202302,188.2,United Kingdom
+1,GB,202303,166.3,United Kingdom
+1,GB,202304,176.7,United Kingdom
+1,GB,202305,201.0,United Kingdom
+1,GB,202306,159.7,United Kingdom
+1,GB,202307,153.4,United Kingdom
+1,GB,202308,117.4,United Kingdom
+1,GB,202309,164.8,United Kingdom
+1,GB,202310,104.0,United Kingdom
+1,GB,202311,114.6,United Kingdom
+1,GB,202312,159.1,United Kingdom
+1,GB,202401,151.5,United Kingdom
+1,GB,202402,246.8,United Kingdom
+1,GB,202403,169.9,United Kingdom
+1,GB,202404,192.7,United Kingdom
+1,GB,202405,123.6,United Kingdom
+1,GB,202406,162.6,United Kingdom
+1,GB,202407,134.9,United Kingdom
+1,GB,202408,112.8,United Kingdom
+1,GB,202409,171.4,United Kingdom
+1,GB,202410,198.9,United Kingdom
+1,GB,202411,204.1,United Kingdom
+1,GB,202412,97.8,United Kingdom
+1,GB,202501,105.2,United Kingdom
+1,GB,202502,156.0,United Kingdom
+1,GB,202503,117.1,United Kingdom
+1,GB,202504,105.6,United Kingdom
+1,GB,202505,97.3,United Kingdom
+1,GB,202506,112.3,United Kingdom
+1,GB,202507,106.7,United Kingdom
+1,GB,202508,97.4,United Kingdom
+1,GB,202509,92.5,United Kingdom
+1,GB,202510,191.7,United Kingdom
+1,GB,202511,128.3,United Kingdom
+1,GB,202512,105.1,United Kingdom
+1,IT,201501,95.8,Italy
+1,IT,201502,111.7,Italy
+1,IT,201503,135.5,Italy
+1,IT,201504,134.4,Italy
+1,IT,201505,121.2,Italy
+1,IT,201506,128.2,Italy
+1,IT,201507,129.7,Italy
+1,IT,201508,105.0,Italy
+1,IT,201509,123.4,Italy
+1,IT,201510,127.5,Italy
+1,IT,201511,119.2,Italy
+1,IT,201512,128.0,Italy
+1,IT,201601,104.7,Italy
+1,IT,201602,123.1,Italy
+1,IT,201603,136.4,Italy
+1,IT,201604,139.7,Italy
+1,IT,201605,136.5,Italy
+1,IT,201606,137.7,Italy
+1,IT,201607,130.7,Italy
+1,IT,201608,114.2,Italy
+1,IT,201609,121.2,Italy
+1,IT,201610,131.6,Italy
+1,IT,201611,136.4,Italy
+1,IT,201612,194.8,Italy
+1,IT,201701,110.3,Italy
+1,IT,201702,132.4,Italy
+1,IT,201703,175.1,Italy
+1,IT,201704,131.8,Italy
+1,IT,201705,151.9,Italy
+1,IT,201706,144.1,Italy
+1,IT,201707,140.4,Italy
+1,IT,201708,129.6,Italy
+1,IT,201709,125.0,Italy
+1,IT,201710,146.2,Italy
+1,IT,201711,148.0,Italy
+1,IT,201712,132.1,Italy
+1,IT,201801,131.1,Italy
+1,IT,201802,141.2,Italy
+1,IT,201803,154.0,Italy
+1,IT,201804,148.9,Italy
+1,IT,201805,162.7,Italy
+1,IT,201806,155.5,Italy
+1,IT,201807,146.6,Italy
+1,IT,201808,130.5,Italy
+1,IT,201809,140.6,Italy
+1,IT,201810,166.9,Italy
+1,IT,201811,150.1,Italy
+1,IT,201812,144.0,Italy
+1,IT,201901,131.2,Italy
+1,IT,201902,145.5,Italy
+1,IT,201903,161.9,Italy
+1,IT,201904,156.8,Italy
+1,IT,201905,169.8,Italy
+1,IT,201906,150.3,Italy
+1,IT,201907,161.2,Italy
+1,IT,201908,124.3,Italy
+1,IT,201909,144.9,Italy
+1,IT,201910,168.4,Italy
+1,IT,201911,141.6,Italy
+1,IT,201912,143.5,Italy
+1,IT,202001,137.0,Italy
+1,IT,202002,146.9,Italy
+1,IT,202003,161.6,Italy
+1,IT,202004,122.2,Italy
+1,IT,202005,142.9,Italy
+1,IT,202006,150.0,Italy
+1,IT,202007,150.0,Italy
+1,IT,202008,127.5,Italy
+1,IT,202009,139.3,Italy
+1,IT,202010,143.1,Italy
+1,IT,202011,148.8,Italy
+1,IT,202012,146.5,Italy
+1,IT,202101,118.4,Italy
+1,IT,202102,148.5,Italy
+1,IT,202103,181.4,Italy
+1,IT,202104,166.7,Italy
+1,IT,202105,172.9,Italy
+1,IT,202106,177.1,Italy
+1,IT,202107,168.2,Italy
+1,IT,202108,145.4,Italy
+1,IT,202109,180.1,Italy
+1,IT,202110,182.5,Italy
+1,IT,202111,189.9,Italy
+1,IT,202112,187.9,Italy
+1,IT,202201,152.5,Italy
+1,IT,202202,173.4,Italy
+1,IT,202203,240.3,Italy
+1,IT,202204,190.0,Italy
+1,IT,202205,211.5,Italy
+1,IT,202206,205.3,Italy
+1,IT,202207,196.9,Italy
+1,IT,202208,174.5,Italy
+1,IT,202209,194.5,Italy
+1,IT,202210,216.3,Italy
+1,IT,202211,213.7,Italy
+1,IT,202212,197.0,Italy
+1,IT,202301,168.4,Italy
+1,IT,202302,173.6,Italy
+1,IT,202303,252.9,Italy
+1,IT,202304,189.0,Italy
+1,IT,202305,213.8,Italy
+1,IT,202306,204.0,Italy
+1,IT,202307,175.9,Italy
+1,IT,202308,167.0,Italy
+1,IT,202309,180.0,Italy
+1,IT,202310,211.7,Italy
+1,IT,202311,190.2,Italy
+1,IT,202312,170.0,Italy
+1,IT,202401,159.1,Italy
+1,IT,202402,184.6,Italy
+1,IT,202403,174.9,Italy
+1,IT,202404,195.3,Italy
+1,IT,202405,201.1,Italy
+1,IT,202406,179.5,Italy
+1,IT,202407,189.7,Italy
+1,IT,202408,168.2,Italy
+1,IT,202409,176.6,Italy
+1,IT,202410,220.6,Italy
+1,IT,202411,181.6,Italy
+1,IT,202412,183.9,Italy
+1,IT,202501,159.3,Italy
+1,IT,202502,181.9,Italy
+1,IT,202503,191.8,Italy
+1,IT,202504,191.6,Italy
+1,IT,202505,198.7,Italy
+1,IT,202506,191.8,Italy
+1,IT,202507,191.9,Italy
+1,IT,202508,153.3,Italy
+1,IT,202509,187.0,Italy
+1,IT,202510,213.1,Italy
+1,IT,202511,190.2,Italy
+1,IT,202512,201.9,Italy
+1,NL,201501,299.2,Netherlands
+1,NL,201502,343.1,Netherlands
+1,NL,201503,358.6,Netherlands
+1,NL,201504,287.3,Netherlands
+1,NL,201505,311.6,Netherlands
+1,NL,201506,297.5,Netherlands
+1,NL,201507,280.4,Netherlands
+1,NL,201508,259.4,Netherlands
+1,NL,201509,242.1,Netherlands
+1,NL,201510,231.3,Netherlands
+1,NL,201511,346.3,Netherlands
+1,NL,201512,280.4,Netherlands
+1,NL,201601,243.0,Netherlands
+1,NL,201602,231.8,Netherlands
+1,NL,201603,311.0,Netherlands
+1,NL,201604,273.2,Netherlands
+1,NL,201605,262.1,Netherlands
+1,NL,201606,280.5,Netherlands
+1,NL,201607,273.8,Netherlands
+1,NL,201608,289.7,Netherlands
+1,NL,201609,270.6,Netherlands
+1,NL,201610,291.2,Netherlands
+1,NL,201611,331.0,Netherlands
+1,NL,201612,292.5,Netherlands
+1,NL,201701,283.9,Netherlands
+1,NL,201702,317.7,Netherlands
+1,NL,201703,297.3,Netherlands
+1,NL,201704,271.9,Netherlands
+1,NL,201705,311.3,Netherlands
+1,NL,201706,254.3,Netherlands
+1,NL,201707,292.8,Netherlands
+1,NL,201708,294.6,Netherlands
+1,NL,201709,271.5,Netherlands
+1,NL,201710,305.7,Netherlands
+1,NL,201711,310.2,Netherlands
+1,NL,201712,298.7,Netherlands
+1,NL,201801,267.1,Netherlands
+1,NL,201802,277.2,Netherlands
+1,NL,201803,287.6,Netherlands
+1,NL,201804,300.5,Netherlands
+1,NL,201805,333.7,Netherlands
+1,NL,201806,343.5,Netherlands
+1,NL,201807,275.0,Netherlands
+1,NL,201808,313.2,Netherlands
+1,NL,201809,297.8,Netherlands
+1,NL,201810,328.1,Netherlands
+1,NL,201811,305.3,Netherlands
+1,NL,201812,312.6,Netherlands
+1,NL,201901,267.3,Netherlands
+1,NL,201902,274.3,Netherlands
+1,NL,201903,285.2,Netherlands
+1,NL,201904,308.4,Netherlands
+1,NL,201905,352.0,Netherlands
+1,NL,201906,279.7,Netherlands
+1,NL,201907,256.0,Netherlands
+1,NL,201908,285.2,Netherlands
+1,NL,201909,271.0,Netherlands
+1,NL,201910,301.6,Netherlands
+1,NL,201911,246.1,Netherlands
+1,NL,201912,266.1,Netherlands
+1,NL,202001,268.0,Netherlands
+1,NL,202002,272.7,Netherlands
+1,NL,202003,312.0,Netherlands
+1,NL,202004,249.9,Netherlands
+1,NL,202005,252.2,Netherlands
+1,NL,202006,235.3,Netherlands
+1,NL,202007,230.0,Netherlands
+1,NL,202008,232.4,Netherlands
+1,NL,202009,275.0,Netherlands
+1,NL,202010,277.3,Netherlands
+1,NL,202011,263.3,Netherlands
+1,NL,202012,247.1,Netherlands
+1,NL,202101,287.0,Netherlands
+1,NL,202102,256.1,Netherlands
+1,NL,202103,329.0,Netherlands
+1,NL,202104,298.3,Netherlands
+1,NL,202105,301.2,Netherlands
+1,NL,202106,334.1,Netherlands
+1,NL,202107,333.8,Netherlands
+1,NL,202108,362.8,Netherlands
+1,NL,202109,330.7,Netherlands
+1,NL,202110,340.4,Netherlands
+1,NL,202111,337.0,Netherlands
+1,NL,202112,379.2,Netherlands
+1,NL,202201,354.0,Netherlands
+1,NL,202202,356.8,Netherlands
+1,NL,202203,541.3,Netherlands
+1,NL,202204,492.3,Netherlands
+1,NL,202205,473.2,Netherlands
+1,NL,202206,360.8,Netherlands
+1,NL,202207,398.6,Netherlands
+1,NL,202208,393.7,Netherlands
+1,NL,202209,337.3,Netherlands
+1,NL,202210,405.0,Netherlands
+1,NL,202211,398.6,Netherlands
+1,NL,202212,428.5,Netherlands
+1,NL,202301,332.7,Netherlands
+1,NL,202302,295.1,Netherlands
+1,NL,202303,404.9,Netherlands
+1,NL,202304,311.3,Netherlands
+1,NL,202305,349.1,Netherlands
+1,NL,202306,352.9,Netherlands
+1,NL,202307,315.2,Netherlands
+1,NL,202308,300.2,Netherlands
+1,NL,202309,354.7,Netherlands
+1,NL,202310,350.7,Netherlands
+1,NL,202311,361.5,Netherlands
+1,NL,202312,335.3,Netherlands
+1,NL,202401,332.3,Netherlands
+1,NL,202402,329.2,Netherlands
+1,NL,202403,286.9,Netherlands
+1,NL,202404,391.3,Netherlands
+1,NL,202405,368.6,Netherlands
+1,NL,202406,312.2,Netherlands
+1,NL,202407,361.9,Netherlands
+1,NL,202408,369.7,Netherlands
+1,NL,202409,333.6,Netherlands
+1,NL,202410,318.3,Netherlands
+1,NL,202411,345.4,Netherlands
+1,NL,202412,316.2,Netherlands
+1,NL,202501,334.8,Netherlands
+1,NL,202502,375.5,Netherlands
+1,NL,202503,356.7,Netherlands
+1,NL,202504,345.5,Netherlands
+1,NL,202505,313.3,Netherlands
+1,NL,202506,314.9,Netherlands
+1,NL,202507,345.0,Netherlands
+1,NL,202508,322.6,Netherlands
+1,NL,202509,338.1,Netherlands
+1,NL,202510,361.8,Netherlands
+1,NL,202511,318.6,Netherlands
+1,NL,202512,352.8,Netherlands
+1,NO,201501,92.7,Norway
+1,NO,201502,163.1,Norway
+1,NO,201503,67.5,Norway
+1,NO,201504,69.0,Norway
+1,NO,201505,101.1,Norway
+1,NO,201506,81.4,Norway
+1,NO,201507,59.2,Norway
+1,NO,201508,61.4,Norway
+1,NO,201509,62.3,Norway
+1,NO,201510,112.1,Norway
+1,NO,201511,61.2,Norway
+1,NO,201512,89.4,Norway
+1,NO,201601,106.6,Norway
+1,NO,201602,61.5,Norway
+1,NO,201603,91.1,Norway
+1,NO,201604,69.4,Norway
+1,NO,201605,97.3,Norway
+1,NO,201606,110.7,Norway
+1,NO,201607,84.8,Norway
+1,NO,201608,63.6,Norway
+1,NO,201609,62.2,Norway
+1,NO,201610,163.6,Norway
+1,NO,201611,103.2,Norway
+1,NO,201612,80.4,Norway
+1,NO,201701,123.2,Norway
+1,NO,201702,114.6,Norway
+1,NO,201703,127.7,Norway
+1,NO,201704,139.6,Norway
+1,NO,201705,156.4,Norway
+1,NO,201706,96.8,Norway
+1,NO,201707,97.5,Norway
+1,NO,201708,74.0,Norway
+1,NO,201709,150.5,Norway
+1,NO,201710,127.8,Norway
+1,NO,201711,176.2,Norway
+1,NO,201712,108.9,Norway
+1,NO,201801,155.4,Norway
+1,NO,201802,118.6,Norway
+1,NO,201803,220.6,Norway
+1,NO,201804,78.1,Norway
+1,NO,201805,119.4,Norway
+1,NO,201806,128.8,Norway
+1,NO,201807,154.7,Norway
+1,NO,201808,164.7,Norway
+1,NO,201809,181.6,Norway
+1,NO,201810,253.3,Norway
+1,NO,201811,102.3,Norway
+1,NO,201812,219.9,Norway
+1,NO,201901,153.3,Norway
+1,NO,201902,94.8,Norway
+1,NO,201903,119.1,Norway
+1,NO,201904,123.2,Norway
+1,NO,201905,157.0,Norway
+1,NO,201906,162.7,Norway
+1,NO,201907,104.1,Norway
+1,NO,201908,109.1,Norway
+1,NO,201909,146.5,Norway
+1,NO,201910,69.7,Norway
+1,NO,201911,123.1,Norway
+1,NO,201912,117.5,Norway
+1,NO,202001,149.1,Norway
+1,NO,202002,159.9,Norway
+1,NO,202003,140.8,Norway
+1,NO,202004,62.3,Norway
+1,NO,202005,119.2,Norway
+1,NO,202006,96.2,Norway
+1,NO,202007,122.2,Norway
+1,NO,202008,118.3,Norway
+1,NO,202009,79.8,Norway
+1,NO,202010,124.2,Norway
+1,NO,202011,129.7,Norway
+1,NO,202012,131.1,Norway
+1,NO,202101,63.7,Norway
+1,NO,202102,124.6,Norway
+1,NO,202103,123.1,Norway
+1,NO,202104,72.1,Norway
+1,NO,202105,80.3,Norway
+1,NO,202106,117.2,Norway
+1,NO,202107,249.5,Norway
+1,NO,202108,135.2,Norway
+1,NO,202109,190.2,Norway
+1,NO,202110,186.6,Norway
+1,NO,202111,156.7,Norway
+1,NO,202112,197.7,Norway
+1,NO,202201,235.6,Norway
+1,NO,202202,350.3,Norway
+1,NO,202203,660.3,Norway
+1,NO,202204,579.2,Norway
+1,NO,202205,777.1,Norway
+1,NO,202206,743.5,Norway
+1,NO,202207,498.3,Norway
+1,NO,202208,761.6,Norway
+1,NO,202209,390.3,Norway
+1,NO,202210,518.3,Norway
+1,NO,202211,447.5,Norway
+1,NO,202212,437.5,Norway
+1,NO,202301,490.1,Norway
+1,NO,202302,396.4,Norway
+1,NO,202303,531.4,Norway
+1,NO,202304,434.8,Norway
+1,NO,202305,494.9,Norway
+1,NO,202306,510.9,Norway
+1,NO,202307,436.3,Norway
+1,NO,202308,480.7,Norway
+1,NO,202309,469.6,Norway
+1,NO,202310,496.1,Norway
+1,NO,202311,618.3,Norway
+1,NO,202312,578.1,Norway
+1,NO,202401,516.8,Norway
+1,NO,202402,468.7,Norway
+1,NO,202403,620.1,Norway
+1,NO,202404,244.5,Norway
+1,NO,202405,213.4,Norway
+1,NO,202406,500.9,Norway
+1,NO,202407,501.6,Norway
+1,NO,202408,499.8,Norway
+1,NO,202409,347.0,Norway
+1,NO,202410,526.4,Norway
+1,NO,202411,472.7,Norway
+1,NO,202412,630.0,Norway
+1,NO,202501,606.2,Norway
+1,NO,202502,410.9,Norway
+1,NO,202503,461.3,Norway
+1,NO,202504,551.2,Norway
+1,NO,202505,363.2,Norway
+1,NO,202506,382.0,Norway
+1,NO,202507,469.7,Norway
+1,NO,202508,463.7,Norway
+1,NO,202509,457.8,Norway
+1,NO,202510,340.5,Norway
+1,NO,202511,378.4,Norway
+1,NO,202512,412.8,Norway
+1,PL,201501,113.8,Poland
+1,PL,201502,100.2,Poland
+1,PL,201503,136.1,Poland
+1,PL,201504,109.7,Poland
+1,PL,201505,122.4,Poland
+1,PL,201506,115.3,Poland
+1,PL,201507,103.9,Poland
+1,PL,201508,95.8,Poland
+1,PL,201509,120.5,Poland
+1,PL,201510,122.9,Poland
+1,PL,201511,123.8,Poland
+1,PL,201512,148.5,Poland
+1,PL,201601,117.2,Poland
+1,PL,201602,138.5,Poland
+1,PL,201603,125.5,Poland
+1,PL,201604,139.2,Poland
+1,PL,201605,136.2,Poland
+1,PL,201606,128.3,Poland
+1,PL,201607,140.1,Poland
+1,PL,201608,135.0,Poland
+1,PL,201609,143.5,Poland
+1,PL,201610,133.0,Poland
+1,PL,201611,132.0,Poland
+1,PL,201612,155.2,Poland
+1,PL,201701,147.6,Poland
+1,PL,201702,128.7,Poland
+1,PL,201703,144.4,Poland
+1,PL,201704,136.5,Poland
+1,PL,201705,174.6,Poland
+1,PL,201706,173.1,Poland
+1,PL,201707,147.9,Poland
+1,PL,201708,151.4,Poland
+1,PL,201709,151.3,Poland
+1,PL,201710,156.7,Poland
+1,PL,201711,159.6,Poland
+1,PL,201712,160.0,Poland
+1,PL,201801,174.4,Poland
+1,PL,201802,159.0,Poland
+1,PL,201803,179.2,Poland
+1,PL,201804,168.6,Poland
+1,PL,201805,167.9,Poland
+1,PL,201806,180.4,Poland
+1,PL,201807,166.2,Poland
+1,PL,201808,159.7,Poland
+1,PL,201809,160.3,Poland
+1,PL,201810,186.8,Poland
+1,PL,201811,177.5,Poland
+1,PL,201812,183.1,Poland
+1,PL,201901,175.8,Poland
+1,PL,201902,159.8,Poland
+1,PL,201903,172.1,Poland
+1,PL,201904,187.1,Poland
+1,PL,201905,174.1,Poland
+1,PL,201906,158.7,Poland
+1,PL,201907,170.2,Poland
+1,PL,201908,148.7,Poland
+1,PL,201909,158.5,Poland
+1,PL,201910,173.6,Poland
+1,PL,201911,176.4,Poland
+1,PL,201912,170.0,Poland
+1,PL,202001,169.3,Poland
+1,PL,202002,188.2,Poland
+1,PL,202003,180.7,Poland
+1,PL,202004,140.0,Poland
+1,PL,202005,151.1,Poland
+1,PL,202006,156.5,Poland
+1,PL,202007,159.5,Poland
+1,PL,202008,147.8,Poland
+1,PL,202009,171.5,Poland
+1,PL,202010,160.7,Poland
+1,PL,202011,173.8,Poland
+1,PL,202012,187.8,Poland
+1,PL,202101,158.0,Poland
+1,PL,202102,196.7,Poland
+1,PL,202103,215.7,Poland
+1,PL,202104,187.5,Poland
+1,PL,202105,194.1,Poland
+1,PL,202106,200.9,Poland
+1,PL,202107,192.8,Poland
+1,PL,202108,183.7,Poland
+1,PL,202109,196.5,Poland
+1,PL,202110,235.9,Poland
+1,PL,202111,217.4,Poland
+1,PL,202112,269.6,Poland
+1,PL,202201,202.4,Poland
+1,PL,202202,215.9,Poland
+1,PL,202203,272.8,Poland
+1,PL,202204,262.2,Poland
+1,PL,202205,269.5,Poland
+1,PL,202206,299.1,Poland
+1,PL,202207,233.7,Poland
+1,PL,202208,233.2,Poland
+1,PL,202209,238.9,Poland
+1,PL,202210,273.6,Poland
+1,PL,202211,272.4,Poland
+1,PL,202212,240.3,Poland
+1,PL,202301,278.9,Poland
+1,PL,202302,226.5,Poland
+1,PL,202303,270.2,Poland
+1,PL,202304,234.7,Poland
+1,PL,202305,253.0,Poland
+1,PL,202306,229.3,Poland
+1,PL,202307,216.4,Poland
+1,PL,202308,244.2,Poland
+1,PL,202309,210.3,Poland
+1,PL,202310,221.9,Poland
+1,PL,202311,224.2,Poland
+1,PL,202312,213.0,Poland
+1,PL,202401,214.1,Poland
+1,PL,202402,205.6,Poland
+1,PL,202403,218.3,Poland
+1,PL,202404,238.2,Poland
+1,PL,202405,249.1,Poland
+1,PL,202406,230.5,Poland
+1,PL,202407,211.0,Poland
+1,PL,202408,222.1,Poland
+1,PL,202409,233.5,Poland
+1,PL,202410,254.7,Poland
+1,PL,202411,239.0,Poland
+1,PL,202412,230.4,Poland
+1,PL,202501,256.1,Poland
+1,PL,202502,227.9,Poland
+1,PL,202503,259.8,Poland
+1,PL,202504,243.4,Poland
+1,PL,202505,254.1,Poland
+1,PL,202506,244.4,Poland
+1,PL,202507,260.5,Poland
+1,PL,202508,235.3,Poland
+1,PL,202509,237.3,Poland
+1,PL,202510,247.9,Poland
+1,PL,202511,244.4,Poland
+1,PL,202512,275.1,Poland
+1,RU,201501,567.2,Russia
+1,RU,201502,523.0,Russia
+1,RU,201503,670.7,Russia
+1,RU,201504,405.9,Russia
+1,RU,201505,326.1,Russia
+1,RU,201506,479.3,Russia
+1,RU,201507,553.6,Russia
+1,RU,201508,504.9,Russia
+1,RU,201509,520.2,Russia
+1,RU,201510,537.7,Russia
+1,RU,201511,407.2,Russia
+1,RU,201512,484.9,Russia
+1,RU,201601,390.3,Russia
+1,RU,201602,375.1,Russia
+1,RU,201603,436.3,Russia
+1,RU,201604,532.6,Russia
+1,RU,201605,517.0,Russia
+1,RU,201606,490.2,Russia
+1,RU,201607,508.8,Russia
+1,RU,201608,526.7,Russia
+1,RU,201609,517.3,Russia
+1,RU,201610,546.2,Russia
+1,RU,201611,591.2,Russia
+1,RU,201612,713.7,Russia
+1,RU,201701,1055.4,Russia
+1,RU,201702,676.7,Russia
+1,RU,201703,711.2,Russia
+1,RU,201704,707.7,Russia
+1,RU,201705,672.2,Russia
+1,RU,201706,573.7,Russia
+1,RU,201707,661.3,Russia
+1,RU,201708,622.1,Russia
+1,RU,201709,591.4,Russia
+1,RU,201710,691.7,Russia
+1,RU,201711,635.9,Russia
+1,RU,201712,653.0,Russia
+1,RU,201801,859.9,Russia
+1,RU,201802,731.4,Russia
+1,RU,201803,793.2,Russia
+1,RU,201804,750.4,Russia
+1,RU,201805,765.0,Russia
+1,RU,201806,704.1,Russia
+1,RU,201807,828.9,Russia
+1,RU,201808,834.1,Russia
+1,RU,201809,750.7,Russia
+1,RU,201810,712.1,Russia
+1,RU,201811,763.1,Russia
+1,RU,201812,741.4,Russia
+1,RU,201901,735.8,Russia
+1,RU,201902,750.3,Russia
+1,RU,201903,766.2,Russia
+1,RU,201904,840.6,Russia
+1,RU,201905,787.5,Russia
+1,RU,201906,649.0,Russia
+1,RU,201907,792.9,Russia
+1,RU,201908,786.3,Russia
+1,RU,201909,659.4,Russia
+1,RU,201910,715.9,Russia
+1,RU,201911,655.1,Russia
+1,RU,201912,832.9,Russia
+1,RU,202001,656.8,Russia
+1,RU,202002,670.6,Russia
+1,RU,202003,475.5,Russia
+1,RU,202004,373.0,Russia
+1,RU,202005,423.1,Russia
+1,RU,202006,324.9,Russia
+1,RU,202007,510.0,Russia
+1,RU,202008,427.7,Russia
+1,RU,202009,555.2,Russia
+1,RU,202010,497.3,Russia
+1,RU,202011,431.1,Russia
+1,RU,202012,547.2,Russia
+1,RU,202101,647.0,Russia
+1,RU,202102,690.9,Russia
+1,RU,202103,616.0,Russia
+1,RU,202104,514.4,Russia
+1,RU,202105,401.5,Russia
+1,RU,202106,580.9,Russia
+1,RU,202107,611.5,Russia
+1,RU,202108,729.3,Russia
+1,RU,202109,756.4,Russia
+1,RU,202110,949.8,Russia
+1,RU,202111,1004.2,Russia
+1,RU,202112,1117.8,Russia
+1,RU,202201,1076.2,Russia
+1,RU,202202,1040.3,Russia
+1,RU,202203,1062.2,Russia
+1,RU,202204,532.5,Russia
+1,RU,202205,463.0,Russia
+1,RU,202206,317.1,Russia
+1,RU,202207,393.6,Russia
+1,RU,202208,292.1,Russia
+1,RU,202209,258.1,Russia
+1,RU,202210,286.4,Russia
+1,RU,202211,276.1,Russia
+1,RU,202212,183.7,Russia
+1,RU,202301,175.9,Russia
+1,RU,202302,118.2,Russia
+1,RU,202303,107.0,Russia
+1,RU,202304,91.6,Russia
+1,RU,202305,36.0,Russia
+1,RU,202306,56.4,Russia
+1,RU,202307,127.7,Russia
+1,RU,202308,132.7,Russia
+1,RU,202309,86.7,Russia
+1,RU,202310,108.1,Russia
+1,RU,202311,107.6,Russia
+1,RU,202312,94.1,Russia
+1,RU,202401,94.0,Russia
+1,RU,202402,75.6,Russia
+1,RU,202403,67.2,Russia
+1,RU,202404,84.4,Russia
+1,RU,202405,59.1,Russia
+1,RU,202406,41.8,Russia
+1,RU,202407,128.5,Russia
+1,RU,202408,66.1,Russia
+1,RU,202409,78.5,Russia
+1,RU,202410,68.8,Russia
+1,RU,202411,47.9,Russia
+1,RU,202412,65.3,Russia
+1,RU,202501,47.0,Russia
+1,RU,202502,66.0,Russia
+1,RU,202503,93.5,Russia
+1,RU,202504,71.9,Russia
+1,RU,202505,34.6,Russia
+1,RU,202506,45.0,Russia
+1,RU,202507,103.6,Russia
+1,RU,202508,72.0,Russia
+1,RU,202509,87.7,Russia
+1,RU,202510,74.7,Russia
+1,RU,202511,91.1,Russia
+1,RU,202512,86.9,Russia
+1,SE,201501,474.9,Sweden
+1,SE,201502,476.3,Sweden
+1,SE,201503,568.1,Sweden
+1,SE,201504,547.9,Sweden
+1,SE,201505,512.9,Sweden
+1,SE,201506,549.3,Sweden
+1,SE,201507,475.3,Sweden
+1,SE,201508,487.4,Sweden
+1,SE,201509,522.1,Sweden
+1,SE,201510,532.0,Sweden
+1,SE,201511,538.2,Sweden
+1,SE,201512,504.7,Sweden
+1,SE,201601,470.4,Sweden
+1,SE,201602,477.2,Sweden
+1,SE,201603,502.1,Sweden
+1,SE,201604,501.2,Sweden
+1,SE,201605,525.3,Sweden
+1,SE,201606,567.7,Sweden
+1,SE,201607,471.8,Sweden
+1,SE,201608,486.5,Sweden
+1,SE,201609,553.0,Sweden
+1,SE,201610,539.3,Sweden
+1,SE,201611,503.4,Sweden
+1,SE,201612,557.4,Sweden
+1,SE,201701,579.2,Sweden
+1,SE,201702,522.9,Sweden
+1,SE,201703,625.5,Sweden
+1,SE,201704,525.5,Sweden
+1,SE,201705,590.9,Sweden
+1,SE,201706,571.3,Sweden
+1,SE,201707,512.4,Sweden
+1,SE,201708,555.1,Sweden
+1,SE,201709,586.2,Sweden
+1,SE,201710,640.8,Sweden
+1,SE,201711,598.4,Sweden
+1,SE,201712,568.9,Sweden
+1,SE,201801,572.8,Sweden
+1,SE,201802,548.2,Sweden
+1,SE,201803,612.4,Sweden
+1,SE,201804,563.9,Sweden
+1,SE,201805,608.0,Sweden
+1,SE,201806,622.9,Sweden
+1,SE,201807,579.3,Sweden
+1,SE,201808,595.3,Sweden
+1,SE,201809,589.1,Sweden
+1,SE,201810,715.7,Sweden
+1,SE,201811,647.9,Sweden
+1,SE,201812,567.8,Sweden
+1,SE,201901,633.0,Sweden
+1,SE,201902,569.5,Sweden
+1,SE,201903,629.8,Sweden
+1,SE,201904,595.3,Sweden
+1,SE,201905,619.9,Sweden
+1,SE,201906,564.1,Sweden
+1,SE,201907,591.2,Sweden
+1,SE,201908,649.1,Sweden
+1,SE,201909,665.2,Sweden
+1,SE,201910,654.6,Sweden
+1,SE,201911,597.3,Sweden
+1,SE,201912,569.5,Sweden
+1,SE,202001,576.7,Sweden
+1,SE,202002,583.2,Sweden
+1,SE,202003,571.6,Sweden
+1,SE,202004,465.9,Sweden
+1,SE,202005,484.9,Sweden
+1,SE,202006,534.2,Sweden
+1,SE,202007,516.2,Sweden
+1,SE,202008,510.9,Sweden
+1,SE,202009,600.7,Sweden
+1,SE,202010,605.3,Sweden
+1,SE,202011,568.9,Sweden
+1,SE,202012,549.0,Sweden
+1,SE,202101,550.7,Sweden
+1,SE,202102,605.6,Sweden
+1,SE,202103,663.0,Sweden
+1,SE,202104,622.5,Sweden
+1,SE,202105,668.0,Sweden
+1,SE,202106,682.8,Sweden
+1,SE,202107,722.2,Sweden
+1,SE,202108,689.8,Sweden
+1,SE,202109,782.8,Sweden
+1,SE,202110,712.6,Sweden
+1,SE,202111,790.6,Sweden
+1,SE,202112,934.7,Sweden
+1,SE,202201,825.0,Sweden
+1,SE,202202,749.3,Sweden
+1,SE,202203,927.4,Sweden
+1,SE,202204,815.5,Sweden
+1,SE,202205,967.5,Sweden
+1,SE,202206,1089.5,Sweden
+1,SE,202207,1090.4,Sweden
+1,SE,202208,1166.2,Sweden
+1,SE,202209,1017.6,Sweden
+1,SE,202210,964.9,Sweden
+1,SE,202211,1104.5,Sweden
+1,SE,202212,921.2,Sweden
+1,SE,202301,790.7,Sweden
+1,SE,202302,767.2,Sweden
+1,SE,202303,829.8,Sweden
+1,SE,202304,671.9,Sweden
+1,SE,202305,688.8,Sweden
+1,SE,202306,672.3,Sweden
+1,SE,202307,647.1,Sweden
+1,SE,202308,696.2,Sweden
+1,SE,202309,751.6,Sweden
+1,SE,202310,754.3,Sweden
+1,SE,202311,768.4,Sweden
+1,SE,202312,719.3,Sweden
+1,SE,202401,754.6,Sweden
+1,SE,202402,695.3,Sweden
+1,SE,202403,836.1,Sweden
+1,SE,202404,824.1,Sweden
+1,SE,202405,813.2,Sweden
+1,SE,202406,639.2,Sweden
+1,SE,202407,674.7,Sweden
+1,SE,202408,681.0,Sweden
+1,SE,202409,643.7,Sweden
+1,SE,202410,718.0,Sweden
+1,SE,202411,709.1,Sweden
+1,SE,202412,665.8,Sweden
+1,SE,202501,753.8,Sweden
+1,SE,202502,783.1,Sweden
+1,SE,202503,725.7,Sweden
+1,SE,202504,738.8,Sweden
+1,SE,202505,714.2,Sweden
+1,SE,202506,702.1,Sweden
+1,SE,202507,654.1,Sweden
+1,SE,202508,717.7,Sweden
+1,SE,202509,760.6,Sweden
+1,SE,202510,768.6,Sweden
+1,SE,202511,714.4,Sweden
+1,SE,202512,710.4,Sweden
+1,US,201501,168.7,United States
+1,US,201502,146.0,United States
+1,US,201503,162.9,United States
+1,US,201504,162.6,United States
+1,US,201505,185.7,United States
+1,US,201506,172.5,United States
+1,US,201507,147.3,United States
+1,US,201508,131.7,United States
+1,US,201509,174.4,United States
+1,US,201510,246.1,United States
+1,US,201511,157.8,United States
+1,US,201512,175.2,United States
+1,US,201601,154.9,United States
+1,US,201602,167.6,United States
+1,US,201603,202.5,United States
+1,US,201604,173.6,United States
+1,US,201605,180.6,United States
+1,US,201606,184.0,United States
+1,US,201607,135.8,United States
+1,US,201608,162.7,United States
+1,US,201609,144.1,United States
+1,US,201610,176.8,United States
+1,US,201611,184.7,United States
+1,US,201612,246.5,United States
+1,US,201701,210.1,United States
+1,US,201702,166.8,United States
+1,US,201703,178.7,United States
+1,US,201704,142.4,United States
+1,US,201705,168.8,United States
+1,US,201706,152.5,United States
+1,US,201707,133.5,United States
+1,US,201708,150.8,United States
+1,US,201709,156.0,United States
+1,US,201710,177.9,United States
+1,US,201711,164.4,United States
+1,US,201712,153.9,United States
+1,US,201801,147.2,United States
+1,US,201802,152.6,United States
+1,US,201803,192.7,United States
+1,US,201804,174.0,United States
+1,US,201805,178.0,United States
+1,US,201806,174.3,United States
+1,US,201807,194.4,United States
+1,US,201808,198.4,United States
+1,US,201809,208.9,United States
+1,US,201810,192.1,United States
+1,US,201811,192.6,United States
+1,US,201812,202.4,United States
+1,US,201901,146.5,United States
+1,US,201902,156.0,United States
+1,US,201903,175.0,United States
+1,US,201904,215.6,United States
+1,US,201905,204.5,United States
+1,US,201906,212.9,United States
+1,US,201907,175.6,United States
+1,US,201908,208.5,United States
+1,US,201909,214.7,United States
+1,US,201910,201.6,United States
+1,US,201911,189.9,United States
+1,US,201912,151.8,United States
+1,US,202001,170.4,United States
+1,US,202002,138.4,United States
+1,US,202003,195.6,United States
+1,US,202004,156.2,United States
+1,US,202005,131.4,United States
+1,US,202006,226.5,United States
+1,US,202007,166.9,United States
+1,US,202008,151.5,United States
+1,US,202009,172.1,United States
+1,US,202010,195.7,United States
+1,US,202011,183.1,United States
+1,US,202012,180.2,United States
+1,US,202101,181.7,United States
+1,US,202102,140.7,United States
+1,US,202103,177.3,United States
+1,US,202104,178.5,United States
+1,US,202105,206.1,United States
+1,US,202106,203.2,United States
+1,US,202107,232.9,United States
+1,US,202108,179.9,United States
+1,US,202109,219.3,United States
+1,US,202110,236.6,United States
+1,US,202111,199.5,United States
+1,US,202112,186.4,United States
+1,US,202201,157.9,United States
+1,US,202202,198.5,United States
+1,US,202203,247.0,United States
+1,US,202204,275.9,United States
+1,US,202205,305.6,United States
+1,US,202206,329.5,United States
+1,US,202207,368.9,United States
+1,US,202208,411.2,United States
+1,US,202209,379.8,United States
+1,US,202210,477.1,United States
+1,US,202211,443.8,United States
+1,US,202212,582.0,United States
+1,US,202301,358.0,United States
+1,US,202302,228.0,United States
+1,US,202303,351.7,United States
+1,US,202304,350.1,United States
+1,US,202305,446.9,United States
+1,US,202306,424.3,United States
+1,US,202307,268.2,United States
+1,US,202308,372.8,United States
+1,US,202309,355.3,United States
+1,US,202310,304.5,United States
+1,US,202311,384.6,United States
+1,US,202312,325.9,United States
+1,US,202401,346.2,United States
+1,US,202402,332.3,United States
+1,US,202403,267.0,United States
+1,US,202404,339.3,United States
+1,US,202405,227.9,United States
+1,US,202406,303.3,United States
+1,US,202407,413.6,United States
+1,US,202408,304.1,United States
+1,US,202409,361.0,United States
+1,US,202410,348.0,United States
+1,US,202411,227.0,United States
+1,US,202412,290.8,United States
+1,US,202501,227.3,United States
+1,US,202502,260.4,United States
+1,US,202503,348.8,United States
+1,US,202504,344.0,United States
+1,US,202505,399.2,United States
+1,US,202506,431.6,United States
+1,US,202507,463.7,United States
+1,US,202508,255.9,United States
+1,US,202509,382.6,United States
+1,US,202510,432.4,United States
+1,US,202511,261.9,United States
+1,US,202512,326.9,United States
+2,AA,201501,3942.6,All countries together
+2,AA,201502,4180.5,All countries together
+2,AA,201503,4874.0,All countries together
+2,AA,201504,4802.8,All countries together
+2,AA,201505,4618.2,All countries together
+2,AA,201506,4686.6,All countries together
+2,AA,201507,4482.9,All countries together
+2,AA,201508,4012.7,All countries together
+2,AA,201509,4556.3,All countries together
+2,AA,201510,4767.4,All countries together
+2,AA,201511,4340.2,All countries together
+2,AA,201512,4615.9,All countries together
+2,AA,201601,3582.2,All countries together
+2,AA,201602,4117.5,All countries together
+2,AA,201603,4448.9,All countries together
+2,AA,201604,4321.6,All countries together
+2,AA,201605,4364.9,All countries together
+2,AA,201606,4965.8,All countries together
+2,AA,201607,3913.1,All countries together
+2,AA,201608,3992.9,All countries together
+2,AA,201609,4570.3,All countries together
+2,AA,201610,4532.9,All countries together
+2,AA,201611,4565.5,All countries together
+2,AA,201612,4502.5,All countries together
+2,AA,201701,4632.7,All countries together
+2,AA,201702,4376.1,All countries together
+2,AA,201703,5456.9,All countries together
+2,AA,201704,4563.2,All countries together
+2,AA,201705,5604.7,All countries together
+2,AA,201706,5137.1,All countries together
+2,AA,201707,4746.1,All countries together
+2,AA,201708,4768.6,All countries together
+2,AA,201709,5011.3,All countries together
+2,AA,201710,5338.1,All countries together
+2,AA,201711,5300.0,All countries together
+2,AA,201712,4776.4,All countries together
+2,AA,201801,5214.0,All countries together
+2,AA,201802,4807.4,All countries together
+2,AA,201803,5410.7,All countries together
+2,AA,201804,5609.9,All countries together
+2,AA,201805,5367.7,All countries together
+2,AA,201806,5430.6,All countries together
+2,AA,201807,5004.3,All countries together
+2,AA,201808,5101.1,All countries together
+2,AA,201809,5200.4,All countries together
+2,AA,201810,5811.2,All countries together
+2,AA,201811,5776.5,All countries together
+2,AA,201812,4948.3,All countries together
+2,AA,201901,5838.3,All countries together
+2,AA,201902,5144.0,All countries together
+2,AA,201903,5493.5,All countries together
+2,AA,201904,5504.9,All countries together
+2,AA,201905,5817.8,All countries together
+2,AA,201906,5265.5,All countries together
+2,AA,201907,5073.3,All countries together
+2,AA,201908,5075.3,All countries together
+2,AA,201909,5305.8,All countries together
+2,AA,201910,5756.6,All countries together
+2,AA,201911,5124.8,All countries together
+2,AA,201912,5654.0,All countries together
+2,AA,202001,4907.2,All countries together
+2,AA,202002,4454.4,All countries together
+2,AA,202003,5070.5,All countries together
+2,AA,202004,4449.1,All countries together
+2,AA,202005,4048.3,All countries together
+2,AA,202006,4522.6,All countries together
+2,AA,202007,4443.8,All countries together
+2,AA,202008,4405.9,All countries together
+2,AA,202009,4931.7,All countries together
+2,AA,202010,5138.3,All countries together
+2,AA,202011,4978.1,All countries together
+2,AA,202012,6090.1,All countries together
+2,AA,202101,4423.0,All countries together
+2,AA,202102,4825.2,All countries together
+2,AA,202103,5817.3,All countries together
+2,AA,202104,5350.4,All countries together
+2,AA,202105,5305.4,All countries together
+2,AA,202106,5700.6,All countries together
+2,AA,202107,5547.1,All countries together
+2,AA,202108,5160.5,All countries together
+2,AA,202109,6621.5,All countries together
+2,AA,202110,6123.7,All countries together
+2,AA,202111,6623.2,All countries together
+2,AA,202112,7410.3,All countries together
+2,AA,202201,5772.4,All countries together
+2,AA,202202,5744.8,All countries together
+2,AA,202203,7009.9,All countries together
+2,AA,202204,6641.1,All countries together
+2,AA,202205,7053.3,All countries together
+2,AA,202206,7239.4,All countries together
+2,AA,202207,6640.0,All countries together
+2,AA,202208,6729.5,All countries together
+2,AA,202209,7232.5,All countries together
+2,AA,202210,6922.4,All countries together
+2,AA,202211,8093.1,All countries together
+2,AA,202212,6806.3,All countries together
+2,AA,202301,6305.3,All countries together
+2,AA,202302,5012.4,All countries together
+2,AA,202303,7741.3,All countries together
+2,AA,202304,6376.6,All countries together
+2,AA,202305,6619.8,All countries together
+2,AA,202306,6260.9,All countries together
+2,AA,202307,5352.3,All countries together
+2,AA,202308,6111.8,All countries together
+2,AA,202309,6394.5,All countries together
+2,AA,202310,6277.7,All countries together
+2,AA,202311,8205.6,All countries together
+2,AA,202312,5704.0,All countries together
+2,AA,202401,5775.9,All countries together
+2,AA,202402,5414.2,All countries together
+2,AA,202403,4743.1,All countries together
+2,AA,202404,6291.7,All countries together
+2,AA,202405,6304.9,All countries together
+2,AA,202406,6743.6,All countries together
+2,AA,202407,6240.8,All countries together
+2,AA,202408,5611.2,All countries together
+2,AA,202409,6509.8,All countries together
+2,AA,202410,6331.7,All countries together
+2,AA,202411,6152.6,All countries together
+2,AA,202412,6006.4,All countries together
+2,AA,202501,5658.4,All countries together
+2,AA,202502,5759.7,All countries together
+2,AA,202503,6465.4,All countries together
+2,AA,202504,5995.0,All countries together
+2,AA,202505,5950.3,All countries together
+2,AA,202506,6467.3,All countries together
+2,AA,202507,7549.1,All countries together
+2,AA,202508,5191.7,All countries together
+2,AA,202509,6294.2,All countries together
+2,AA,202510,6904.0,All countries together
+2,AA,202511,5988.7,All countries together
+2,AA,202512,6055.3,All countries together
+2,BE,201501,142.2,Belgium
+2,BE,201502,127.8,Belgium
+2,BE,201503,148.7,Belgium
+2,BE,201504,114.7,Belgium
+2,BE,201505,112.5,Belgium
+2,BE,201506,127.1,Belgium
+2,BE,201507,124.3,Belgium
+2,BE,201508,115.1,Belgium
+2,BE,201509,127.5,Belgium
+2,BE,201510,134.6,Belgium
+2,BE,201511,122.6,Belgium
+2,BE,201512,126.0,Belgium
+2,BE,201601,137.9,Belgium
+2,BE,201602,135.1,Belgium
+2,BE,201603,132.9,Belgium
+2,BE,201604,149.4,Belgium
+2,BE,201605,133.0,Belgium
+2,BE,201606,143.6,Belgium
+2,BE,201607,123.3,Belgium
+2,BE,201608,122.7,Belgium
+2,BE,201609,143.6,Belgium
+2,BE,201610,178.7,Belgium
+2,BE,201611,147.1,Belgium
+2,BE,201612,181.5,Belgium
+2,BE,201701,156.0,Belgium
+2,BE,201702,160.9,Belgium
+2,BE,201703,201.6,Belgium
+2,BE,201704,167.5,Belgium
+2,BE,201705,172.9,Belgium
+2,BE,201706,167.4,Belgium
+2,BE,201707,147.8,Belgium
+2,BE,201708,141.8,Belgium
+2,BE,201709,140.2,Belgium
+2,BE,201710,180.9,Belgium
+2,BE,201711,170.2,Belgium
+2,BE,201712,162.5,Belgium
+2,BE,201801,155.6,Belgium
+2,BE,201802,161.1,Belgium
+2,BE,201803,150.0,Belgium
+2,BE,201804,170.2,Belgium
+2,BE,201805,157.1,Belgium
+2,BE,201806,172.9,Belgium
+2,BE,201807,166.4,Belgium
+2,BE,201808,155.8,Belgium
+2,BE,201809,149.0,Belgium
+2,BE,201810,171.3,Belgium
+2,BE,201811,171.5,Belgium
+2,BE,201812,156.2,Belgium
+2,BE,201901,190.6,Belgium
+2,BE,201902,199.5,Belgium
+2,BE,201903,183.9,Belgium
+2,BE,201904,180.6,Belgium
+2,BE,201905,203.4,Belgium
+2,BE,201906,168.6,Belgium
+2,BE,201907,148.6,Belgium
+2,BE,201908,155.0,Belgium
+2,BE,201909,155.9,Belgium
+2,BE,201910,213.0,Belgium
+2,BE,201911,175.7,Belgium
+2,BE,201912,145.6,Belgium
+2,BE,202001,163.7,Belgium
+2,BE,202002,140.4,Belgium
+2,BE,202003,179.0,Belgium
+2,BE,202004,129.5,Belgium
+2,BE,202005,114.2,Belgium
+2,BE,202006,114.7,Belgium
+2,BE,202007,109.4,Belgium
+2,BE,202008,132.0,Belgium
+2,BE,202009,143.9,Belgium
+2,BE,202010,161.4,Belgium
+2,BE,202011,156.1,Belgium
+2,BE,202012,144.9,Belgium
+2,BE,202101,172.9,Belgium
+2,BE,202102,189.9,Belgium
+2,BE,202103,161.7,Belgium
+2,BE,202104,166.3,Belgium
+2,BE,202105,189.5,Belgium
+2,BE,202106,135.2,Belgium
+2,BE,202107,176.4,Belgium
+2,BE,202108,185.7,Belgium
+2,BE,202109,193.5,Belgium
+2,BE,202110,253.5,Belgium
+2,BE,202111,251.6,Belgium
+2,BE,202112,233.1,Belgium
+2,BE,202201,187.2,Belgium
+2,BE,202202,202.7,Belgium
+2,BE,202203,232.1,Belgium
+2,BE,202204,287.5,Belgium
+2,BE,202205,253.2,Belgium
+2,BE,202206,240.6,Belgium
+2,BE,202207,254.0,Belgium
+2,BE,202208,236.2,Belgium
+2,BE,202209,234.6,Belgium
+2,BE,202210,232.0,Belgium
+2,BE,202211,255.9,Belgium
+2,BE,202212,256.8,Belgium
+2,BE,202301,250.5,Belgium
+2,BE,202302,170.0,Belgium
+2,BE,202303,220.7,Belgium
+2,BE,202304,209.3,Belgium
+2,BE,202305,171.6,Belgium
+2,BE,202306,206.9,Belgium
+2,BE,202307,175.9,Belgium
+2,BE,202308,241.9,Belgium
+2,BE,202309,218.4,Belgium
+2,BE,202310,178.8,Belgium
+2,BE,202311,205.2,Belgium
+2,BE,202312,249.8,Belgium
+2,BE,202401,197.6,Belgium
+2,BE,202402,238.7,Belgium
+2,BE,202403,197.2,Belgium
+2,BE,202404,196.3,Belgium
+2,BE,202405,144.0,Belgium
+2,BE,202406,171.4,Belgium
+2,BE,202407,235.7,Belgium
+2,BE,202408,198.8,Belgium
+2,BE,202409,226.5,Belgium
+2,BE,202410,217.7,Belgium
+2,BE,202411,298.4,Belgium
+2,BE,202412,204.4,Belgium
+2,BE,202501,247.2,Belgium
+2,BE,202502,181.6,Belgium
+2,BE,202503,255.0,Belgium
+2,BE,202504,202.7,Belgium
+2,BE,202505,223.0,Belgium
+2,BE,202506,238.6,Belgium
+2,BE,202507,172.7,Belgium
+2,BE,202508,187.0,Belgium
+2,BE,202509,229.9,Belgium
+2,BE,202510,213.6,Belgium
+2,BE,202511,232.4,Belgium
+2,BE,202512,228.0,Belgium
+2,CN,201501,161.8,China
+2,CN,201502,159.0,China
+2,CN,201503,262.5,China
+2,CN,201504,304.3,China
+2,CN,201505,175.1,China
+2,CN,201506,254.9,China
+2,CN,201507,243.0,China
+2,CN,201508,156.8,China
+2,CN,201509,204.8,China
+2,CN,201510,178.9,China
+2,CN,201511,210.2,China
+2,CN,201512,222.3,China
+2,CN,201601,164.8,China
+2,CN,201602,198.2,China
+2,CN,201603,218.2,China
+2,CN,201604,245.5,China
+2,CN,201605,219.8,China
+2,CN,201606,227.6,China
+2,CN,201607,228.2,China
+2,CN,201608,198.1,China
+2,CN,201609,219.7,China
+2,CN,201610,243.9,China
+2,CN,201611,230.8,China
+2,CN,201612,285.5,China
+2,CN,201701,288.2,China
+2,CN,201702,238.6,China
+2,CN,201703,303.7,China
+2,CN,201704,287.3,China
+2,CN,201705,253.3,China
+2,CN,201706,296.2,China
+2,CN,201707,285.0,China
+2,CN,201708,252.3,China
+2,CN,201709,294.8,China
+2,CN,201710,320.9,China
+2,CN,201711,303.6,China
+2,CN,201712,273.7,China
+2,CN,201801,298.4,China
+2,CN,201802,257.8,China
+2,CN,201803,298.6,China
+2,CN,201804,274.4,China
+2,CN,201805,300.5,China
+2,CN,201806,282.5,China
+2,CN,201807,320.1,China
+2,CN,201808,292.4,China
+2,CN,201809,336.9,China
+2,CN,201810,306.3,China
+2,CN,201811,333.7,China
+2,CN,201812,232.7,China
+2,CN,201901,264.0,China
+2,CN,201902,240.9,China
+2,CN,201903,303.5,China
+2,CN,201904,333.1,China
+2,CN,201905,299.1,China
+2,CN,201906,322.5,China
+2,CN,201907,307.5,China
+2,CN,201908,293.7,China
+2,CN,201909,278.3,China
+2,CN,201910,332.6,China
+2,CN,201911,245.4,China
+2,CN,201912,273.9,China
+2,CN,202001,286.8,China
+2,CN,202002,206.2,China
+2,CN,202003,207.3,China
+2,CN,202004,282.3,China
+2,CN,202005,239.0,China
+2,CN,202006,245.9,China
+2,CN,202007,240.8,China
+2,CN,202008,218.4,China
+2,CN,202009,269.4,China
+2,CN,202010,254.6,China
+2,CN,202011,299.6,China
+2,CN,202012,289.6,China
+2,CN,202101,229.9,China
+2,CN,202102,308.5,China
+2,CN,202103,313.4,China
+2,CN,202104,349.9,China
+2,CN,202105,354.4,China
+2,CN,202106,279.9,China
+2,CN,202107,284.2,China
+2,CN,202108,266.5,China
+2,CN,202109,329.3,China
+2,CN,202110,316.4,China
+2,CN,202111,269.7,China
+2,CN,202112,323.1,China
+2,CN,202201,256.1,China
+2,CN,202202,278.7,China
+2,CN,202203,376.5,China
+2,CN,202204,336.7,China
+2,CN,202205,318.3,China
+2,CN,202206,279.5,China
+2,CN,202207,336.7,China
+2,CN,202208,347.8,China
+2,CN,202209,337.9,China
+2,CN,202210,373.2,China
+2,CN,202211,371.3,China
+2,CN,202212,426.0,China
+2,CN,202301,338.6,China
+2,CN,202302,208.9,China
+2,CN,202303,441.4,China
+2,CN,202304,339.1,China
+2,CN,202305,292.2,China
+2,CN,202306,260.8,China
+2,CN,202307,285.7,China
+2,CN,202308,267.6,China
+2,CN,202309,283.6,China
+2,CN,202310,266.6,China
+2,CN,202311,297.6,China
+2,CN,202312,280.0,China
+2,CN,202401,296.0,China
+2,CN,202402,237.9,China
+2,CN,202403,156.2,China
+2,CN,202404,284.7,China
+2,CN,202405,359.3,China
+2,CN,202406,353.3,China
+2,CN,202407,295.2,China
+2,CN,202408,308.0,China
+2,CN,202409,247.0,China
+2,CN,202410,285.1,China
+2,CN,202411,371.0,China
+2,CN,202412,307.9,China
+2,CN,202501,294.7,China
+2,CN,202502,294.3,China
+2,CN,202503,368.8,China
+2,CN,202504,252.0,China
+2,CN,202505,226.6,China
+2,CN,202506,230.0,China
+2,CN,202507,286.3,China
+2,CN,202508,215.9,China
+2,CN,202509,280.4,China
+2,CN,202510,322.0,China
+2,CN,202511,288.6,China
+2,CN,202512,294.4,China
+2,DE,201501,507.8,Germany
+2,DE,201502,550.8,Germany
+2,DE,201503,614.2,Germany
+2,DE,201504,616.0,Germany
+2,DE,201505,1014.0,Germany
+2,DE,201506,601.7,Germany
+2,DE,201507,613.5,Germany
+2,DE,201508,505.6,Germany
+2,DE,201509,652.4,Germany
+2,DE,201510,656.2,Germany
+2,DE,201511,597.7,Germany
+2,DE,201512,570.8,Germany
+2,DE,201601,490.1,Germany
+2,DE,201602,580.5,Germany
+2,DE,201603,578.9,Germany
+2,DE,201604,513.0,Germany
+2,DE,201605,536.1,Germany
+2,DE,201606,1024.3,Germany
+2,DE,201607,452.7,Germany
+2,DE,201608,445.8,Germany
+2,DE,201609,567.0,Germany
+2,DE,201610,594.5,Germany
+2,DE,201611,566.4,Germany
+2,DE,201612,465.2,Germany
+2,DE,201701,510.4,Germany
+2,DE,201702,528.3,Germany
+2,DE,201703,635.7,Germany
+2,DE,201704,588.2,Germany
+2,DE,201705,1139.5,Germany
+2,DE,201706,644.9,Germany
+2,DE,201707,696.8,Germany
+2,DE,201708,741.8,Germany
+2,DE,201709,765.5,Germany
+2,DE,201710,817.8,Germany
+2,DE,201711,796.7,Germany
+2,DE,201712,611.1,Germany
+2,DE,201801,715.3,Germany
+2,DE,201802,723.6,Germany
+2,DE,201803,855.3,Germany
+2,DE,201804,1326.4,Germany
+2,DE,201805,798.8,Germany
+2,DE,201806,838.4,Germany
+2,DE,201807,715.2,Germany
+2,DE,201808,564.0,Germany
+2,DE,201809,783.2,Germany
+2,DE,201810,819.3,Germany
+2,DE,201811,836.7,Germany
+2,DE,201812,654.4,Germany
+2,DE,201901,1243.7,Germany
+2,DE,201902,723.9,Germany
+2,DE,201903,801.3,Germany
+2,DE,201904,824.2,Germany
+2,DE,201905,884.8,Germany
+2,DE,201906,711.5,Germany
+2,DE,201907,767.3,Germany
+2,DE,201908,626.1,Germany
+2,DE,201909,806.7,Germany
+2,DE,201910,852.4,Germany
+2,DE,201911,711.0,Germany
+2,DE,201912,524.5,Germany
+2,DE,202001,630.3,Germany
+2,DE,202002,645.7,Germany
+2,DE,202003,766.8,Germany
+2,DE,202004,523.3,Germany
+2,DE,202005,436.4,Germany
+2,DE,202006,594.2,Germany
+2,DE,202007,664.9,Germany
+2,DE,202008,603.0,Germany
+2,DE,202009,763.9,Germany
+2,DE,202010,801.1,Germany
+2,DE,202011,778.8,Germany
+2,DE,202012,718.9,Germany
+2,DE,202101,569.9,Germany
+2,DE,202102,710.5,Germany
+2,DE,202103,822.4,Germany
+2,DE,202104,702.2,Germany
+2,DE,202105,623.8,Germany
+2,DE,202106,817.6,Germany
+2,DE,202107,788.7,Germany
+2,DE,202108,603.0,Germany
+2,DE,202109,807.2,Germany
+2,DE,202110,882.2,Germany
+2,DE,202111,973.1,Germany
+2,DE,202112,853.2,Germany
+2,DE,202201,683.5,Germany
+2,DE,202202,715.5,Germany
+2,DE,202203,947.8,Germany
+2,DE,202204,829.5,Germany
+2,DE,202205,888.1,Germany
+2,DE,202206,886.9,Germany
+2,DE,202207,767.9,Germany
+2,DE,202208,812.1,Germany
+2,DE,202209,815.1,Germany
+2,DE,202210,763.5,Germany
+2,DE,202211,805.3,Germany
+2,DE,202212,604.6,Germany
+2,DE,202301,624.8,Germany
+2,DE,202302,533.1,Germany
+2,DE,202303,922.6,Germany
+2,DE,202304,751.1,Germany
+2,DE,202305,678.5,Germany
+2,DE,202306,640.1,Germany
+2,DE,202307,582.4,Germany
+2,DE,202308,664.6,Germany
+2,DE,202309,645.2,Germany
+2,DE,202310,652.1,Germany
+2,DE,202311,782.5,Germany
+2,DE,202312,568.4,Germany
+2,DE,202401,635.1,Germany
+2,DE,202402,599.5,Germany
+2,DE,202403,523.0,Germany
+2,DE,202404,643.2,Germany
+2,DE,202405,651.8,Germany
+2,DE,202406,1352.0,Germany
+2,DE,202407,583.1,Germany
+2,DE,202408,620.6,Germany
+2,DE,202409,688.9,Germany
+2,DE,202410,675.0,Germany
+2,DE,202411,625.7,Germany
+2,DE,202412,526.0,Germany
+2,DE,202501,528.1,Germany
+2,DE,202502,577.9,Germany
+2,DE,202503,674.0,Germany
+2,DE,202504,610.6,Germany
+2,DE,202505,598.5,Germany
+2,DE,202506,567.4,Germany
+2,DE,202507,663.6,Germany
+2,DE,202508,600.2,Germany
+2,DE,202509,679.7,Germany
+2,DE,202510,728.7,Germany
+2,DE,202511,632.9,Germany
+2,DE,202512,506.7,Germany
+2,DK,201501,86.6,Denmark
+2,DK,201502,84.7,Denmark
+2,DK,201503,87.9,Denmark
+2,DK,201504,85.2,Denmark
+2,DK,201505,74.9,Denmark
+2,DK,201506,78.1,Denmark
+2,DK,201507,61.3,Denmark
+2,DK,201508,65.3,Denmark
+2,DK,201509,78.3,Denmark
+2,DK,201510,94.3,Denmark
+2,DK,201511,78.0,Denmark
+2,DK,201512,71.6,Denmark
+2,DK,201601,64.9,Denmark
+2,DK,201602,75.6,Denmark
+2,DK,201603,79.1,Denmark
+2,DK,201604,75.0,Denmark
+2,DK,201605,68.4,Denmark
+2,DK,201606,80.0,Denmark
+2,DK,201607,57.5,Denmark
+2,DK,201608,71.8,Denmark
+2,DK,201609,82.8,Denmark
+2,DK,201610,75.4,Denmark
+2,DK,201611,88.9,Denmark
+2,DK,201612,83.1,Denmark
+2,DK,201701,79.5,Denmark
+2,DK,201702,93.6,Denmark
+2,DK,201703,91.1,Denmark
+2,DK,201704,83.0,Denmark
+2,DK,201705,84.9,Denmark
+2,DK,201706,83.0,Denmark
+2,DK,201707,72.3,Denmark
+2,DK,201708,90.5,Denmark
+2,DK,201709,86.4,Denmark
+2,DK,201710,95.0,Denmark
+2,DK,201711,92.5,Denmark
+2,DK,201712,96.9,Denmark
+2,DK,201801,112.3,Denmark
+2,DK,201802,106.2,Denmark
+2,DK,201803,87.3,Denmark
+2,DK,201804,87.9,Denmark
+2,DK,201805,79.5,Denmark
+2,DK,201806,86.6,Denmark
+2,DK,201807,62.4,Denmark
+2,DK,201808,152.9,Denmark
+2,DK,201809,89.7,Denmark
+2,DK,201810,93.8,Denmark
+2,DK,201811,102.3,Denmark
+2,DK,201812,81.7,Denmark
+2,DK,201901,94.7,Denmark
+2,DK,201902,79.8,Denmark
+2,DK,201903,76.9,Denmark
+2,DK,201904,82.3,Denmark
+2,DK,201905,111.1,Denmark
+2,DK,201906,84.3,Denmark
+2,DK,201907,72.4,Denmark
+2,DK,201908,84.7,Denmark
+2,DK,201909,88.5,Denmark
+2,DK,201910,89.2,Denmark
+2,DK,201911,78.5,Denmark
+2,DK,201912,76.0,Denmark
+2,DK,202001,93.5,Denmark
+2,DK,202002,68.6,Denmark
+2,DK,202003,83.7,Denmark
+2,DK,202004,74.1,Denmark
+2,DK,202005,69.3,Denmark
+2,DK,202006,87.0,Denmark
+2,DK,202007,60.7,Denmark
+2,DK,202008,77.8,Denmark
+2,DK,202009,81.3,Denmark
+2,DK,202010,100.9,Denmark
+2,DK,202011,89.2,Denmark
+2,DK,202012,98.4,Denmark
+2,DK,202101,82.3,Denmark
+2,DK,202102,94.5,Denmark
+2,DK,202103,95.4,Denmark
+2,DK,202104,91.9,Denmark
+2,DK,202105,85.2,Denmark
+2,DK,202106,110.0,Denmark
+2,DK,202107,92.8,Denmark
+2,DK,202108,91.6,Denmark
+2,DK,202109,139.5,Denmark
+2,DK,202110,123.1,Denmark
+2,DK,202111,123.7,Denmark
+2,DK,202112,109.1,Denmark
+2,DK,202201,127.1,Denmark
+2,DK,202202,99.3,Denmark
+2,DK,202203,126.9,Denmark
+2,DK,202204,124.8,Denmark
+2,DK,202205,121.2,Denmark
+2,DK,202206,116.2,Denmark
+2,DK,202207,109.6,Denmark
+2,DK,202208,125.4,Denmark
+2,DK,202209,128.0,Denmark
+2,DK,202210,126.4,Denmark
+2,DK,202211,142.7,Denmark
+2,DK,202212,106.0,Denmark
+2,DK,202301,105.6,Denmark
+2,DK,202302,96.2,Denmark
+2,DK,202303,131.3,Denmark
+2,DK,202304,95.6,Denmark
+2,DK,202305,96.8,Denmark
+2,DK,202306,99.1,Denmark
+2,DK,202307,71.3,Denmark
+2,DK,202308,97.1,Denmark
+2,DK,202309,100.4,Denmark
+2,DK,202310,109.7,Denmark
+2,DK,202311,104.7,Denmark
+2,DK,202312,105.3,Denmark
+2,DK,202401,106.2,Denmark
+2,DK,202402,97.5,Denmark
+2,DK,202403,97.0,Denmark
+2,DK,202404,120.9,Denmark
+2,DK,202405,103.0,Denmark
+2,DK,202406,100.1,Denmark
+2,DK,202407,86.6,Denmark
+2,DK,202408,97.4,Denmark
+2,DK,202409,113.1,Denmark
+2,DK,202410,107.1,Denmark
+2,DK,202411,109.7,Denmark
+2,DK,202412,102.3,Denmark
+2,DK,202501,95.6,Denmark
+2,DK,202502,96.1,Denmark
+2,DK,202503,116.2,Denmark
+2,DK,202504,118.2,Denmark
+2,DK,202505,99.9,Denmark
+2,DK,202506,104.2,Denmark
+2,DK,202507,83.2,Denmark
+2,DK,202508,94.2,Denmark
+2,DK,202509,100.6,Denmark
+2,DK,202510,109.4,Denmark
+2,DK,202511,99.0,Denmark
+2,DK,202512,117.1,Denmark
+2,EE,201501,121.9,Estonia
+2,EE,201502,125.7,Estonia
+2,EE,201503,141.9,Estonia
+2,EE,201504,134.0,Estonia
+2,EE,201505,135.6,Estonia
+2,EE,201506,142.5,Estonia
+2,EE,201507,123.2,Estonia
+2,EE,201508,119.1,Estonia
+2,EE,201509,130.1,Estonia
+2,EE,201510,142.7,Estonia
+2,EE,201511,137.7,Estonia
+2,EE,201512,124.4,Estonia
+2,EE,201601,113.0,Estonia
+2,EE,201602,122.0,Estonia
+2,EE,201603,149.3,Estonia
+2,EE,201604,138.6,Estonia
+2,EE,201605,131.8,Estonia
+2,EE,201606,131.2,Estonia
+2,EE,201607,115.0,Estonia
+2,EE,201608,116.0,Estonia
+2,EE,201609,130.1,Estonia
+2,EE,201610,118.4,Estonia
+2,EE,201611,119.1,Estonia
+2,EE,201612,110.5,Estonia
+2,EE,201701,346.9,Estonia
+2,EE,201702,116.8,Estonia
+2,EE,201703,156.5,Estonia
+2,EE,201704,123.9,Estonia
+2,EE,201705,143.4,Estonia
+2,EE,201706,132.0,Estonia
+2,EE,201707,127.1,Estonia
+2,EE,201708,125.7,Estonia
+2,EE,201709,127.1,Estonia
+2,EE,201710,133.7,Estonia
+2,EE,201711,135.8,Estonia
+2,EE,201712,130.4,Estonia
+2,EE,201801,135.6,Estonia
+2,EE,201802,132.5,Estonia
+2,EE,201803,139.9,Estonia
+2,EE,201804,161.0,Estonia
+2,EE,201805,160.2,Estonia
+2,EE,201806,158.2,Estonia
+2,EE,201807,131.6,Estonia
+2,EE,201808,139.2,Estonia
+2,EE,201809,141.8,Estonia
+2,EE,201810,171.6,Estonia
+2,EE,201811,156.7,Estonia
+2,EE,201812,132.8,Estonia
+2,EE,201901,133.7,Estonia
+2,EE,201902,131.0,Estonia
+2,EE,201903,156.8,Estonia
+2,EE,201904,139.4,Estonia
+2,EE,201905,158.4,Estonia
+2,EE,201906,149.1,Estonia
+2,EE,201907,151.6,Estonia
+2,EE,201908,146.4,Estonia
+2,EE,201909,149.7,Estonia
+2,EE,201910,165.9,Estonia
+2,EE,201911,139.7,Estonia
+2,EE,201912,132.5,Estonia
+2,EE,202001,135.6,Estonia
+2,EE,202002,137.5,Estonia
+2,EE,202003,145.8,Estonia
+2,EE,202004,143.0,Estonia
+2,EE,202005,143.1,Estonia
+2,EE,202006,139.5,Estonia
+2,EE,202007,143.3,Estonia
+2,EE,202008,131.4,Estonia
+2,EE,202009,141.4,Estonia
+2,EE,202010,158.9,Estonia
+2,EE,202011,168.0,Estonia
+2,EE,202012,141.5,Estonia
+2,EE,202101,135.8,Estonia
+2,EE,202102,155.7,Estonia
+2,EE,202103,187.6,Estonia
+2,EE,202104,173.0,Estonia
+2,EE,202105,169.1,Estonia
+2,EE,202106,189.0,Estonia
+2,EE,202107,189.3,Estonia
+2,EE,202108,203.2,Estonia
+2,EE,202109,269.2,Estonia
+2,EE,202110,242.6,Estonia
+2,EE,202111,244.1,Estonia
+2,EE,202112,246.2,Estonia
+2,EE,202201,213.9,Estonia
+2,EE,202202,208.8,Estonia
+2,EE,202203,294.4,Estonia
+2,EE,202204,320.9,Estonia
+2,EE,202205,278.3,Estonia
+2,EE,202206,302.9,Estonia
+2,EE,202207,267.8,Estonia
+2,EE,202208,314.9,Estonia
+2,EE,202209,306.3,Estonia
+2,EE,202210,248.0,Estonia
+2,EE,202211,272.7,Estonia
+2,EE,202212,530.7,Estonia
+2,EE,202301,216.4,Estonia
+2,EE,202302,213.1,Estonia
+2,EE,202303,237.2,Estonia
+2,EE,202304,253.0,Estonia
+2,EE,202305,264.3,Estonia
+2,EE,202306,255.2,Estonia
+2,EE,202307,204.1,Estonia
+2,EE,202308,255.5,Estonia
+2,EE,202309,248.3,Estonia
+2,EE,202310,237.7,Estonia
+2,EE,202311,224.9,Estonia
+2,EE,202312,203.0,Estonia
+2,EE,202401,187.7,Estonia
+2,EE,202402,164.9,Estonia
+2,EE,202403,168.6,Estonia
+2,EE,202404,220.7,Estonia
+2,EE,202405,248.9,Estonia
+2,EE,202406,233.1,Estonia
+2,EE,202407,196.6,Estonia
+2,EE,202408,240.4,Estonia
+2,EE,202409,215.4,Estonia
+2,EE,202410,238.2,Estonia
+2,EE,202411,198.8,Estonia
+2,EE,202412,205.2,Estonia
+2,EE,202501,180.5,Estonia
+2,EE,202502,172.0,Estonia
+2,EE,202503,191.0,Estonia
+2,EE,202504,195.8,Estonia
+2,EE,202505,208.8,Estonia
+2,EE,202506,176.5,Estonia
+2,EE,202507,234.6,Estonia
+2,EE,202508,171.5,Estonia
+2,EE,202509,221.4,Estonia
+2,EE,202510,247.4,Estonia
+2,EE,202511,210.6,Estonia
+2,EE,202512,203.5,Estonia
+2,FR,201501,132.5,France
+2,FR,201502,125.9,France
+2,FR,201503,146.5,France
+2,FR,201504,126.9,France
+2,FR,201505,112.6,France
+2,FR,201506,130.3,France
+2,FR,201507,114.8,France
+2,FR,201508,105.5,France
+2,FR,201509,121.1,France
+2,FR,201510,134.1,France
+2,FR,201511,127.7,France
+2,FR,201512,122.9,France
+2,FR,201601,114.0,France
+2,FR,201602,136.3,France
+2,FR,201603,143.9,France
+2,FR,201604,132.8,France
+2,FR,201605,147.9,France
+2,FR,201606,144.6,France
+2,FR,201607,106.0,France
+2,FR,201608,131.5,France
+2,FR,201609,129.7,France
+2,FR,201610,145.3,France
+2,FR,201611,129.9,France
+2,FR,201612,125.6,France
+2,FR,201701,128.7,France
+2,FR,201702,121.4,France
+2,FR,201703,176.3,France
+2,FR,201704,122.1,France
+2,FR,201705,142.5,France
+2,FR,201706,224.4,France
+2,FR,201707,132.7,France
+2,FR,201708,124.1,France
+2,FR,201709,195.8,France
+2,FR,201710,158.0,France
+2,FR,201711,162.6,France
+2,FR,201712,135.0,France
+2,FR,201801,136.6,France
+2,FR,201802,134.9,France
+2,FR,201803,162.8,France
+2,FR,201804,146.9,France
+2,FR,201805,163.2,France
+2,FR,201806,149.3,France
+2,FR,201807,132.2,France
+2,FR,201808,132.9,France
+2,FR,201809,152.4,France
+2,FR,201810,175.9,France
+2,FR,201811,166.3,France
+2,FR,201812,137.0,France
+2,FR,201901,152.6,France
+2,FR,201902,165.0,France
+2,FR,201903,156.4,France
+2,FR,201904,185.7,France
+2,FR,201905,193.8,France
+2,FR,201906,169.7,France
+2,FR,201907,130.7,France
+2,FR,201908,126.1,France
+2,FR,201909,155.3,France
+2,FR,201910,172.0,France
+2,FR,201911,158.3,France
+2,FR,201912,154.6,France
+2,FR,202001,156.6,France
+2,FR,202002,138.5,France
+2,FR,202003,167.3,France
+2,FR,202004,122.7,France
+2,FR,202005,152.4,France
+2,FR,202006,149.5,France
+2,FR,202007,135.6,France
+2,FR,202008,135.3,France
+2,FR,202009,180.7,France
+2,FR,202010,159.5,France
+2,FR,202011,163.3,France
+2,FR,202012,160.0,France
+2,FR,202101,133.1,France
+2,FR,202102,165.3,France
+2,FR,202103,173.3,France
+2,FR,202104,188.9,France
+2,FR,202105,173.0,France
+2,FR,202106,163.4,France
+2,FR,202107,156.8,France
+2,FR,202108,162.6,France
+2,FR,202109,186.9,France
+2,FR,202110,190.8,France
+2,FR,202111,188.2,France
+2,FR,202112,197.2,France
+2,FR,202201,203.4,France
+2,FR,202202,196.2,France
+2,FR,202203,220.4,France
+2,FR,202204,211.0,France
+2,FR,202205,217.7,France
+2,FR,202206,234.8,France
+2,FR,202207,195.4,France
+2,FR,202208,178.5,France
+2,FR,202209,231.0,France
+2,FR,202210,214.4,France
+2,FR,202211,211.9,France
+2,FR,202212,213.3,France
+2,FR,202301,223.8,France
+2,FR,202302,164.3,France
+2,FR,202303,334.7,France
+2,FR,202304,195.2,France
+2,FR,202305,234.8,France
+2,FR,202306,210.8,France
+2,FR,202307,170.3,France
+2,FR,202308,189.8,France
+2,FR,202309,238.3,France
+2,FR,202310,205.6,France
+2,FR,202311,181.7,France
+2,FR,202312,175.6,France
+2,FR,202401,186.3,France
+2,FR,202402,190.3,France
+2,FR,202403,178.0,France
+2,FR,202404,217.5,France
+2,FR,202405,213.3,France
+2,FR,202406,222.3,France
+2,FR,202407,176.5,France
+2,FR,202408,156.7,France
+2,FR,202409,191.4,France
+2,FR,202410,203.3,France
+2,FR,202411,186.7,France
+2,FR,202412,186.8,France
+2,FR,202501,175.7,France
+2,FR,202502,179.9,France
+2,FR,202503,232.2,France
+2,FR,202504,191.6,France
+2,FR,202505,169.1,France
+2,FR,202506,198.1,France
+2,FR,202507,172.0,France
+2,FR,202508,147.1,France
+2,FR,202509,213.1,France
+2,FR,202510,197.5,France
+2,FR,202511,247.1,France
+2,FR,202512,198.8,France
+2,GB,201501,219.9,United Kingdom
+2,GB,201502,206.9,United Kingdom
+2,GB,201503,310.6,United Kingdom
+2,GB,201504,234.5,United Kingdom
+2,GB,201505,179.5,United Kingdom
+2,GB,201506,225.3,United Kingdom
+2,GB,201507,235.2,United Kingdom
+2,GB,201508,199.1,United Kingdom
+2,GB,201509,244.1,United Kingdom
+2,GB,201510,260.4,United Kingdom
+2,GB,201511,257.1,United Kingdom
+2,GB,201512,203.4,United Kingdom
+2,GB,201601,176.3,United Kingdom
+2,GB,201602,216.4,United Kingdom
+2,GB,201603,196.6,United Kingdom
+2,GB,201604,209.1,United Kingdom
+2,GB,201605,218.8,United Kingdom
+2,GB,201606,202.8,United Kingdom
+2,GB,201607,200.8,United Kingdom
+2,GB,201608,255.7,United Kingdom
+2,GB,201609,229.0,United Kingdom
+2,GB,201610,190.1,United Kingdom
+2,GB,201611,205.5,United Kingdom
+2,GB,201612,190.7,United Kingdom
+2,GB,201701,195.0,United Kingdom
+2,GB,201702,221.9,United Kingdom
+2,GB,201703,217.9,United Kingdom
+2,GB,201704,224.5,United Kingdom
+2,GB,201705,216.4,United Kingdom
+2,GB,201706,229.9,United Kingdom
+2,GB,201707,215.1,United Kingdom
+2,GB,201708,237.1,United Kingdom
+2,GB,201709,212.5,United Kingdom
+2,GB,201710,251.6,United Kingdom
+2,GB,201711,235.9,United Kingdom
+2,GB,201712,229.5,United Kingdom
+2,GB,201801,250.3,United Kingdom
+2,GB,201802,222.7,United Kingdom
+2,GB,201803,206.1,United Kingdom
+2,GB,201804,208.2,United Kingdom
+2,GB,201805,249.8,United Kingdom
+2,GB,201806,259.2,United Kingdom
+2,GB,201807,216.2,United Kingdom
+2,GB,201808,236.6,United Kingdom
+2,GB,201809,223.1,United Kingdom
+2,GB,201810,264.1,United Kingdom
+2,GB,201811,302.2,United Kingdom
+2,GB,201812,208.5,United Kingdom
+2,GB,201901,237.2,United Kingdom
+2,GB,201902,226.2,United Kingdom
+2,GB,201903,252.1,United Kingdom
+2,GB,201904,213.0,United Kingdom
+2,GB,201905,212.5,United Kingdom
+2,GB,201906,238.6,United Kingdom
+2,GB,201907,191.8,United Kingdom
+2,GB,201908,192.0,United Kingdom
+2,GB,201909,254.2,United Kingdom
+2,GB,201910,292.2,United Kingdom
+2,GB,201911,213.5,United Kingdom
+2,GB,201912,159.6,United Kingdom
+2,GB,202001,224.5,United Kingdom
+2,GB,202002,153.4,United Kingdom
+2,GB,202003,198.2,United Kingdom
+2,GB,202004,127.9,United Kingdom
+2,GB,202005,155.8,United Kingdom
+2,GB,202006,152.2,United Kingdom
+2,GB,202007,166.9,United Kingdom
+2,GB,202008,164.8,United Kingdom
+2,GB,202009,242.3,United Kingdom
+2,GB,202010,212.2,United Kingdom
+2,GB,202011,218.5,United Kingdom
+2,GB,202012,234.7,United Kingdom
+2,GB,202101,176.9,United Kingdom
+2,GB,202102,160.1,United Kingdom
+2,GB,202103,195.4,United Kingdom
+2,GB,202104,178.4,United Kingdom
+2,GB,202105,194.6,United Kingdom
+2,GB,202106,228.6,United Kingdom
+2,GB,202107,201.1,United Kingdom
+2,GB,202108,237.3,United Kingdom
+2,GB,202109,282.8,United Kingdom
+2,GB,202110,263.3,United Kingdom
+2,GB,202111,243.8,United Kingdom
+2,GB,202112,197.5,United Kingdom
+2,GB,202201,195.7,United Kingdom
+2,GB,202202,179.3,United Kingdom
+2,GB,202203,230.4,United Kingdom
+2,GB,202204,192.4,United Kingdom
+2,GB,202205,380.2,United Kingdom
+2,GB,202206,264.4,United Kingdom
+2,GB,202207,273.8,United Kingdom
+2,GB,202208,215.7,United Kingdom
+2,GB,202209,292.9,United Kingdom
+2,GB,202210,229.2,United Kingdom
+2,GB,202211,309.3,United Kingdom
+2,GB,202212,166.8,United Kingdom
+2,GB,202301,168.2,United Kingdom
+2,GB,202302,185.2,United Kingdom
+2,GB,202303,248.2,United Kingdom
+2,GB,202304,176.5,United Kingdom
+2,GB,202305,230.3,United Kingdom
+2,GB,202306,276.3,United Kingdom
+2,GB,202307,165.2,United Kingdom
+2,GB,202308,276.6,United Kingdom
+2,GB,202309,183.0,United Kingdom
+2,GB,202310,234.8,United Kingdom
+2,GB,202311,207.4,United Kingdom
+2,GB,202312,213.9,United Kingdom
+2,GB,202401,251.9,United Kingdom
+2,GB,202402,171.1,United Kingdom
+2,GB,202403,147.0,United Kingdom
+2,GB,202404,213.2,United Kingdom
+2,GB,202405,203.3,United Kingdom
+2,GB,202406,176.4,United Kingdom
+2,GB,202407,226.3,United Kingdom
+2,GB,202408,172.2,United Kingdom
+2,GB,202409,285.8,United Kingdom
+2,GB,202410,169.7,United Kingdom
+2,GB,202411,178.4,United Kingdom
+2,GB,202412,136.3,United Kingdom
+2,GB,202501,177.1,United Kingdom
+2,GB,202502,175.5,United Kingdom
+2,GB,202503,246.1,United Kingdom
+2,GB,202504,184.5,United Kingdom
+2,GB,202505,222.2,United Kingdom
+2,GB,202506,252.3,United Kingdom
+2,GB,202507,239.7,United Kingdom
+2,GB,202508,203.8,United Kingdom
+2,GB,202509,211.3,United Kingdom
+2,GB,202510,191.0,United Kingdom
+2,GB,202511,245.3,United Kingdom
+2,GB,202512,270.8,United Kingdom
+2,IT,201501,114.4,Italy
+2,IT,201502,115.6,Italy
+2,IT,201503,117.1,Italy
+2,IT,201504,125.5,Italy
+2,IT,201505,93.1,Italy
+2,IT,201506,115.0,Italy
+2,IT,201507,104.6,Italy
+2,IT,201508,85.8,Italy
+2,IT,201509,95.5,Italy
+2,IT,201510,103.1,Italy
+2,IT,201511,102.5,Italy
+2,IT,201512,92.1,Italy
+2,IT,201601,98.2,Italy
+2,IT,201602,112.9,Italy
+2,IT,201603,131.7,Italy
+2,IT,201604,110.8,Italy
+2,IT,201605,111.3,Italy
+2,IT,201606,107.2,Italy
+2,IT,201607,88.0,Italy
+2,IT,201608,107.7,Italy
+2,IT,201609,103.0,Italy
+2,IT,201610,106.2,Italy
+2,IT,201611,107.3,Italy
+2,IT,201612,98.5,Italy
+2,IT,201701,123.3,Italy
+2,IT,201702,121.3,Italy
+2,IT,201703,154.5,Italy
+2,IT,201704,106.6,Italy
+2,IT,201705,128.1,Italy
+2,IT,201706,124.7,Italy
+2,IT,201707,94.7,Italy
+2,IT,201708,84.7,Italy
+2,IT,201709,121.1,Italy
+2,IT,201710,155.5,Italy
+2,IT,201711,111.8,Italy
+2,IT,201712,96.5,Italy
+2,IT,201801,125.4,Italy
+2,IT,201802,111.9,Italy
+2,IT,201803,139.6,Italy
+2,IT,201804,114.0,Italy
+2,IT,201805,139.8,Italy
+2,IT,201806,121.1,Italy
+2,IT,201807,114.5,Italy
+2,IT,201808,116.9,Italy
+2,IT,201809,120.0,Italy
+2,IT,201810,130.1,Italy
+2,IT,201811,132.7,Italy
+2,IT,201812,110.9,Italy
+2,IT,201901,134.3,Italy
+2,IT,201902,112.6,Italy
+2,IT,201903,123.1,Italy
+2,IT,201904,101.3,Italy
+2,IT,201905,129.0,Italy
+2,IT,201906,128.6,Italy
+2,IT,201907,113.9,Italy
+2,IT,201908,104.6,Italy
+2,IT,201909,113.9,Italy
+2,IT,201910,142.7,Italy
+2,IT,201911,115.8,Italy
+2,IT,201912,1029.0,Italy
+2,IT,202001,131.7,Italy
+2,IT,202002,111.0,Italy
+2,IT,202003,106.3,Italy
+2,IT,202004,107.3,Italy
+2,IT,202005,116.9,Italy
+2,IT,202006,110.0,Italy
+2,IT,202007,108.3,Italy
+2,IT,202008,81.4,Italy
+2,IT,202009,139.8,Italy
+2,IT,202010,153.9,Italy
+2,IT,202011,131.4,Italy
+2,IT,202012,132.1,Italy
+2,IT,202101,120.9,Italy
+2,IT,202102,157.1,Italy
+2,IT,202103,161.5,Italy
+2,IT,202104,159.0,Italy
+2,IT,202105,189.3,Italy
+2,IT,202106,189.3,Italy
+2,IT,202107,159.4,Italy
+2,IT,202108,139.0,Italy
+2,IT,202109,182.3,Italy
+2,IT,202110,159.2,Italy
+2,IT,202111,176.0,Italy
+2,IT,202112,1148.6,Italy
+2,IT,202201,170.5,Italy
+2,IT,202202,180.7,Italy
+2,IT,202203,257.7,Italy
+2,IT,202204,228.3,Italy
+2,IT,202205,217.7,Italy
+2,IT,202206,214.9,Italy
+2,IT,202207,176.7,Italy
+2,IT,202208,159.7,Italy
+2,IT,202209,193.0,Italy
+2,IT,202210,215.7,Italy
+2,IT,202211,214.3,Italy
+2,IT,202212,178.1,Italy
+2,IT,202301,205.5,Italy
+2,IT,202302,144.6,Italy
+2,IT,202303,255.5,Italy
+2,IT,202304,181.3,Italy
+2,IT,202305,193.7,Italy
+2,IT,202306,184.7,Italy
+2,IT,202307,146.6,Italy
+2,IT,202308,141.6,Italy
+2,IT,202309,175.9,Italy
+2,IT,202310,172.7,Italy
+2,IT,202311,182.5,Italy
+2,IT,202312,151.2,Italy
+2,IT,202401,160.6,Italy
+2,IT,202402,144.7,Italy
+2,IT,202403,127.4,Italy
+2,IT,202404,190.4,Italy
+2,IT,202405,176.3,Italy
+2,IT,202406,168.3,Italy
+2,IT,202407,160.4,Italy
+2,IT,202408,124.9,Italy
+2,IT,202409,186.1,Italy
+2,IT,202410,167.0,Italy
+2,IT,202411,158.6,Italy
+2,IT,202412,154.8,Italy
+2,IT,202501,201.7,Italy
+2,IT,202502,159.1,Italy
+2,IT,202503,188.7,Italy
+2,IT,202504,209.0,Italy
+2,IT,202505,184.1,Italy
+2,IT,202506,170.5,Italy
+2,IT,202507,145.5,Italy
+2,IT,202508,118.6,Italy
+2,IT,202509,168.0,Italy
+2,IT,202510,186.0,Italy
+2,IT,202511,181.7,Italy
+2,IT,202512,148.1,Italy
+2,NL,201501,301.1,Netherlands
+2,NL,201502,293.0,Netherlands
+2,NL,201503,316.9,Netherlands
+2,NL,201504,337.1,Netherlands
+2,NL,201505,293.2,Netherlands
+2,NL,201506,289.1,Netherlands
+2,NL,201507,290.8,Netherlands
+2,NL,201508,269.2,Netherlands
+2,NL,201509,301.5,Netherlands
+2,NL,201510,268.3,Netherlands
+2,NL,201511,285.3,Netherlands
+2,NL,201512,311.2,Netherlands
+2,NL,201601,239.7,Netherlands
+2,NL,201602,272.9,Netherlands
+2,NL,201603,314.4,Netherlands
+2,NL,201604,264.7,Netherlands
+2,NL,201605,275.2,Netherlands
+2,NL,201606,286.3,Netherlands
+2,NL,201607,285.6,Netherlands
+2,NL,201608,241.3,Netherlands
+2,NL,201609,267.5,Netherlands
+2,NL,201610,328.9,Netherlands
+2,NL,201611,368.7,Netherlands
+2,NL,201612,339.5,Netherlands
+2,NL,201701,370.5,Netherlands
+2,NL,201702,348.7,Netherlands
+2,NL,201703,415.4,Netherlands
+2,NL,201704,277.4,Netherlands
+2,NL,201705,349.5,Netherlands
+2,NL,201706,332.2,Netherlands
+2,NL,201707,419.4,Netherlands
+2,NL,201708,328.7,Netherlands
+2,NL,201709,298.6,Netherlands
+2,NL,201710,300.0,Netherlands
+2,NL,201711,366.3,Netherlands
+2,NL,201712,319.2,Netherlands
+2,NL,201801,367.6,Netherlands
+2,NL,201802,286.1,Netherlands
+2,NL,201803,413.6,Netherlands
+2,NL,201804,289.1,Netherlands
+2,NL,201805,368.7,Netherlands
+2,NL,201806,344.1,Netherlands
+2,NL,201807,356.6,Netherlands
+2,NL,201808,372.4,Netherlands
+2,NL,201809,340.7,Netherlands
+2,NL,201810,442.6,Netherlands
+2,NL,201811,387.6,Netherlands
+2,NL,201812,339.2,Netherlands
+2,NL,201901,358.3,Netherlands
+2,NL,201902,366.4,Netherlands
+2,NL,201903,396.3,Netherlands
+2,NL,201904,324.1,Netherlands
+2,NL,201905,384.0,Netherlands
+2,NL,201906,314.4,Netherlands
+2,NL,201907,303.5,Netherlands
+2,NL,201908,332.5,Netherlands
+2,NL,201909,285.3,Netherlands
+2,NL,201910,313.9,Netherlands
+2,NL,201911,309.2,Netherlands
+2,NL,201912,291.3,Netherlands
+2,NL,202001,375.6,Netherlands
+2,NL,202002,344.0,Netherlands
+2,NL,202003,323.2,Netherlands
+2,NL,202004,314.9,Netherlands
+2,NL,202005,295.1,Netherlands
+2,NL,202006,281.3,Netherlands
+2,NL,202007,317.1,Netherlands
+2,NL,202008,296.6,Netherlands
+2,NL,202009,297.5,Netherlands
+2,NL,202010,330.9,Netherlands
+2,NL,202011,301.5,Netherlands
+2,NL,202012,392.7,Netherlands
+2,NL,202101,314.0,Netherlands
+2,NL,202102,286.4,Netherlands
+2,NL,202103,370.0,Netherlands
+2,NL,202104,323.6,Netherlands
+2,NL,202105,291.6,Netherlands
+2,NL,202106,326.5,Netherlands
+2,NL,202107,359.7,Netherlands
+2,NL,202108,376.4,Netherlands
+2,NL,202109,396.7,Netherlands
+2,NL,202110,376.9,Netherlands
+2,NL,202111,447.7,Netherlands
+2,NL,202112,474.2,Netherlands
+2,NL,202201,433.5,Netherlands
+2,NL,202202,432.0,Netherlands
+2,NL,202203,533.6,Netherlands
+2,NL,202204,539.4,Netherlands
+2,NL,202205,549.5,Netherlands
+2,NL,202206,508.8,Netherlands
+2,NL,202207,504.3,Netherlands
+2,NL,202208,517.0,Netherlands
+2,NL,202209,550.5,Netherlands
+2,NL,202210,413.5,Netherlands
+2,NL,202211,457.7,Netherlands
+2,NL,202212,591.0,Netherlands
+2,NL,202301,491.6,Netherlands
+2,NL,202302,419.8,Netherlands
+2,NL,202303,753.3,Netherlands
+2,NL,202304,560.0,Netherlands
+2,NL,202305,614.7,Netherlands
+2,NL,202306,470.2,Netherlands
+2,NL,202307,442.3,Netherlands
+2,NL,202308,473.7,Netherlands
+2,NL,202309,483.4,Netherlands
+2,NL,202310,510.3,Netherlands
+2,NL,202311,547.1,Netherlands
+2,NL,202312,500.9,Netherlands
+2,NL,202401,424.9,Netherlands
+2,NL,202402,432.9,Netherlands
+2,NL,202403,514.3,Netherlands
+2,NL,202404,460.9,Netherlands
+2,NL,202405,486.6,Netherlands
+2,NL,202406,517.0,Netherlands
+2,NL,202407,528.7,Netherlands
+2,NL,202408,426.6,Netherlands
+2,NL,202409,536.9,Netherlands
+2,NL,202410,519.9,Netherlands
+2,NL,202411,399.7,Netherlands
+2,NL,202412,428.6,Netherlands
+2,NL,202501,516.0,Netherlands
+2,NL,202502,478.9,Netherlands
+2,NL,202503,483.5,Netherlands
+2,NL,202504,508.3,Netherlands
+2,NL,202505,531.1,Netherlands
+2,NL,202506,518.2,Netherlands
+2,NL,202507,449.0,Netherlands
+2,NL,202508,458.2,Netherlands
+2,NL,202509,490.4,Netherlands
+2,NL,202510,508.6,Netherlands
+2,NL,202511,346.9,Netherlands
+2,NL,202512,424.8,Netherlands
+2,NO,201501,134.9,Norway
+2,NO,201502,115.4,Norway
+2,NO,201503,149.7,Norway
+2,NO,201504,136.7,Norway
+2,NO,201505,125.9,Norway
+2,NO,201506,150.3,Norway
+2,NO,201507,92.9,Norway
+2,NO,201508,123.3,Norway
+2,NO,201509,144.9,Norway
+2,NO,201510,155.6,Norway
+2,NO,201511,122.0,Norway
+2,NO,201512,113.0,Norway
+2,NO,201601,116.8,Norway
+2,NO,201602,129.8,Norway
+2,NO,201603,127.4,Norway
+2,NO,201604,132.7,Norway
+2,NO,201605,125.8,Norway
+2,NO,201606,137.3,Norway
+2,NO,201607,95.5,Norway
+2,NO,201608,110.8,Norway
+2,NO,201609,150.2,Norway
+2,NO,201610,144.8,Norway
+2,NO,201611,137.8,Norway
+2,NO,201612,135.9,Norway
+2,NO,201701,128.4,Norway
+2,NO,201702,128.6,Norway
+2,NO,201703,149.8,Norway
+2,NO,201704,132.8,Norway
+2,NO,201705,143.4,Norway
+2,NO,201706,140.7,Norway
+2,NO,201707,101.0,Norway
+2,NO,201708,143.3,Norway
+2,NO,201709,132.4,Norway
+2,NO,201710,149.6,Norway
+2,NO,201711,139.8,Norway
+2,NO,201712,103.8,Norway
+2,NO,201801,129.3,Norway
+2,NO,201802,143.5,Norway
+2,NO,201803,126.8,Norway
+2,NO,201804,140.5,Norway
+2,NO,201805,150.3,Norway
+2,NO,201806,163.8,Norway
+2,NO,201807,106.1,Norway
+2,NO,201808,147.7,Norway
+2,NO,201809,137.8,Norway
+2,NO,201810,160.5,Norway
+2,NO,201811,163.0,Norway
+2,NO,201812,126.6,Norway
+2,NO,201901,150.2,Norway
+2,NO,201902,135.4,Norway
+2,NO,201903,157.5,Norway
+2,NO,201904,164.9,Norway
+2,NO,201905,158.4,Norway
+2,NO,201906,146.0,Norway
+2,NO,201907,109.3,Norway
+2,NO,201908,123.0,Norway
+2,NO,201909,161.3,Norway
+2,NO,201910,168.0,Norway
+2,NO,201911,136.4,Norway
+2,NO,201912,104.5,Norway
+2,NO,202001,137.0,Norway
+2,NO,202002,129.7,Norway
+2,NO,202003,151.4,Norway
+2,NO,202004,117.7,Norway
+2,NO,202005,124.6,Norway
+2,NO,202006,149.1,Norway
+2,NO,202007,106.5,Norway
+2,NO,202008,105.8,Norway
+2,NO,202009,127.9,Norway
+2,NO,202010,148.2,Norway
+2,NO,202011,133.1,Norway
+2,NO,202012,117.4,Norway
+2,NO,202101,122.0,Norway
+2,NO,202102,117.9,Norway
+2,NO,202103,139.5,Norway
+2,NO,202104,139.1,Norway
+2,NO,202105,157.4,Norway
+2,NO,202106,165.6,Norway
+2,NO,202107,117.8,Norway
+2,NO,202108,128.3,Norway
+2,NO,202109,156.2,Norway
+2,NO,202110,167.3,Norway
+2,NO,202111,199.2,Norway
+2,NO,202112,136.2,Norway
+2,NO,202201,162.7,Norway
+2,NO,202202,155.7,Norway
+2,NO,202203,198.3,Norway
+2,NO,202204,178.1,Norway
+2,NO,202205,199.3,Norway
+2,NO,202206,185.6,Norway
+2,NO,202207,161.8,Norway
+2,NO,202208,199.9,Norway
+2,NO,202209,232.2,Norway
+2,NO,202210,216.4,Norway
+2,NO,202211,198.4,Norway
+2,NO,202212,197.7,Norway
+2,NO,202301,198.7,Norway
+2,NO,202302,164.9,Norway
+2,NO,202303,214.0,Norway
+2,NO,202304,155.0,Norway
+2,NO,202305,179.3,Norway
+2,NO,202306,198.4,Norway
+2,NO,202307,140.3,Norway
+2,NO,202308,192.9,Norway
+2,NO,202309,212.1,Norway
+2,NO,202310,214.1,Norway
+2,NO,202311,216.7,Norway
+2,NO,202312,179.0,Norway
+2,NO,202401,183.9,Norway
+2,NO,202402,167.4,Norway
+2,NO,202403,153.2,Norway
+2,NO,202404,229.0,Norway
+2,NO,202405,206.3,Norway
+2,NO,202406,212.4,Norway
+2,NO,202407,175.9,Norway
+2,NO,202408,180.1,Norway
+2,NO,202409,205.4,Norway
+2,NO,202410,226.3,Norway
+2,NO,202411,212.6,Norway
+2,NO,202412,199.8,Norway
+2,NO,202501,209.9,Norway
+2,NO,202502,180.3,Norway
+2,NO,202503,238.4,Norway
+2,NO,202504,189.2,Norway
+2,NO,202505,177.4,Norway
+2,NO,202506,219.6,Norway
+2,NO,202507,160.8,Norway
+2,NO,202508,193.7,Norway
+2,NO,202509,220.8,Norway
+2,NO,202510,239.0,Norway
+2,NO,202511,242.6,Norway
+2,NO,202512,192.6,Norway
+2,PL,201501,105.8,Poland
+2,PL,201502,109.8,Poland
+2,PL,201503,130.6,Poland
+2,PL,201504,123.2,Poland
+2,PL,201505,113.2,Poland
+2,PL,201506,119.1,Poland
+2,PL,201507,129.0,Poland
+2,PL,201508,112.2,Poland
+2,PL,201509,129.6,Poland
+2,PL,201510,119.2,Poland
+2,PL,201511,116.5,Poland
+2,PL,201512,107.3,Poland
+2,PL,201601,108.4,Poland
+2,PL,201602,105.5,Poland
+2,PL,201603,119.6,Poland
+2,PL,201604,134.2,Poland
+2,PL,201605,124.6,Poland
+2,PL,201606,125.8,Poland
+2,PL,201607,115.4,Poland
+2,PL,201608,107.5,Poland
+2,PL,201609,118.8,Poland
+2,PL,201610,117.3,Poland
+2,PL,201611,123.8,Poland
+2,PL,201612,107.5,Poland
+2,PL,201701,128.6,Poland
+2,PL,201702,127.3,Poland
+2,PL,201703,169.5,Poland
+2,PL,201704,118.0,Poland
+2,PL,201705,147.1,Poland
+2,PL,201706,133.8,Poland
+2,PL,201707,128.2,Poland
+2,PL,201708,126.0,Poland
+2,PL,201709,131.0,Poland
+2,PL,201710,132.3,Poland
+2,PL,201711,138.3,Poland
+2,PL,201712,113.4,Poland
+2,PL,201801,123.1,Poland
+2,PL,201802,130.2,Poland
+2,PL,201803,142.2,Poland
+2,PL,201804,149.3,Poland
+2,PL,201805,144.9,Poland
+2,PL,201806,158.4,Poland
+2,PL,201807,165.0,Poland
+2,PL,201808,147.4,Poland
+2,PL,201809,131.0,Poland
+2,PL,201810,152.6,Poland
+2,PL,201811,146.0,Poland
+2,PL,201812,126.3,Poland
+2,PL,201901,145.9,Poland
+2,PL,201902,136.6,Poland
+2,PL,201903,157.1,Poland
+2,PL,201904,150.3,Poland
+2,PL,201905,177.5,Poland
+2,PL,201906,166.0,Poland
+2,PL,201907,136.5,Poland
+2,PL,201908,152.0,Poland
+2,PL,201909,143.5,Poland
+2,PL,201910,151.8,Poland
+2,PL,201911,132.9,Poland
+2,PL,201912,117.6,Poland
+2,PL,202001,140.5,Poland
+2,PL,202002,126.5,Poland
+2,PL,202003,153.1,Poland
+2,PL,202004,129.4,Poland
+2,PL,202005,126.2,Poland
+2,PL,202006,131.2,Poland
+2,PL,202007,138.9,Poland
+2,PL,202008,120.1,Poland
+2,PL,202009,143.8,Poland
+2,PL,202010,140.7,Poland
+2,PL,202011,140.0,Poland
+2,PL,202012,130.6,Poland
+2,PL,202101,128.9,Poland
+2,PL,202102,141.8,Poland
+2,PL,202103,164.1,Poland
+2,PL,202104,148.7,Poland
+2,PL,202105,168.5,Poland
+2,PL,202106,176.8,Poland
+2,PL,202107,169.7,Poland
+2,PL,202108,159.0,Poland
+2,PL,202109,217.3,Poland
+2,PL,202110,181.6,Poland
+2,PL,202111,186.3,Poland
+2,PL,202112,166.4,Poland
+2,PL,202201,180.3,Poland
+2,PL,202202,179.5,Poland
+2,PL,202203,228.6,Poland
+2,PL,202204,203.4,Poland
+2,PL,202205,204.5,Poland
+2,PL,202206,227.9,Poland
+2,PL,202207,246.1,Poland
+2,PL,202208,199.8,Poland
+2,PL,202209,224.6,Poland
+2,PL,202210,199.8,Poland
+2,PL,202211,207.9,Poland
+2,PL,202212,201.7,Poland
+2,PL,202301,179.3,Poland
+2,PL,202302,170.9,Poland
+2,PL,202303,298.9,Poland
+2,PL,202304,195.7,Poland
+2,PL,202305,225.0,Poland
+2,PL,202306,225.8,Poland
+2,PL,202307,220.0,Poland
+2,PL,202308,238.5,Poland
+2,PL,202309,218.3,Poland
+2,PL,202310,290.2,Poland
+2,PL,202311,202.0,Poland
+2,PL,202312,152.8,Poland
+2,PL,202401,183.1,Poland
+2,PL,202402,175.6,Poland
+2,PL,202403,178.4,Poland
+2,PL,202404,201.6,Poland
+2,PL,202405,202.6,Poland
+2,PL,202406,176.9,Poland
+2,PL,202407,297.7,Poland
+2,PL,202408,209.3,Poland
+2,PL,202409,185.4,Poland
+2,PL,202410,227.4,Poland
+2,PL,202411,252.7,Poland
+2,PL,202412,170.5,Poland
+2,PL,202501,169.4,Poland
+2,PL,202502,232.9,Poland
+2,PL,202503,239.1,Poland
+2,PL,202504,281.6,Poland
+2,PL,202505,236.5,Poland
+2,PL,202506,203.7,Poland
+2,PL,202507,214.2,Poland
+2,PL,202508,262.0,Poland
+2,PL,202509,280.9,Poland
+2,PL,202510,272.6,Poland
+2,PL,202511,203.6,Poland
+2,PL,202512,220.6,Poland
+2,RU,201501,191.4,Russia
+2,RU,201502,239.6,Russia
+2,RU,201503,258.3,Russia
+2,RU,201504,260.3,Russia
+2,RU,201505,253.8,Russia
+2,RU,201506,307.3,Russia
+2,RU,201507,307.2,Russia
+2,RU,201508,257.6,Russia
+2,RU,201509,271.3,Russia
+2,RU,201510,257.7,Russia
+2,RU,201511,252.1,Russia
+2,RU,201512,300.2,Russia
+2,RU,201601,155.7,Russia
+2,RU,201602,195.4,Russia
+2,RU,201603,242.5,Russia
+2,RU,201604,250.8,Russia
+2,RU,201605,238.2,Russia
+2,RU,201606,265.5,Russia
+2,RU,201607,243.1,Russia
+2,RU,201608,260.6,Russia
+2,RU,201609,262.6,Russia
+2,RU,201610,282.3,Russia
+2,RU,201611,282.7,Russia
+2,RU,201612,298.1,Russia
+2,RU,201701,231.3,Russia
+2,RU,201702,241.7,Russia
+2,RU,201703,287.0,Russia
+2,RU,201704,261.4,Russia
+2,RU,201705,277.5,Russia
+2,RU,201706,313.5,Russia
+2,RU,201707,296.2,Russia
+2,RU,201708,309.0,Russia
+2,RU,201709,287.9,Russia
+2,RU,201710,301.5,Russia
+2,RU,201711,325.0,Russia
+2,RU,201712,286.7,Russia
+2,RU,201801,233.4,Russia
+2,RU,201802,243.0,Russia
+2,RU,201803,279.8,Russia
+2,RU,201804,276.1,Russia
+2,RU,201805,284.2,Russia
+2,RU,201806,287.1,Russia
+2,RU,201807,263.3,Russia
+2,RU,201808,262.2,Russia
+2,RU,201809,260.2,Russia
+2,RU,201810,299.8,Russia
+2,RU,201811,343.1,Russia
+2,RU,201812,294.7,Russia
+2,RU,201901,226.2,Russia
+2,RU,201902,245.9,Russia
+2,RU,201903,285.9,Russia
+2,RU,201904,309.9,Russia
+2,RU,201905,397.0,Russia
+2,RU,201906,293.4,Russia
+2,RU,201907,317.2,Russia
+2,RU,201908,382.9,Russia
+2,RU,201909,305.4,Russia
+2,RU,201910,314.0,Russia
+2,RU,201911,286.2,Russia
+2,RU,201912,288.1,Russia
+2,RU,202001,219.8,Russia
+2,RU,202002,243.6,Russia
+2,RU,202003,275.8,Russia
+2,RU,202004,235.5,Russia
+2,RU,202005,202.3,Russia
+2,RU,202006,250.2,Russia
+2,RU,202007,272.3,Russia
+2,RU,202008,267.5,Russia
+2,RU,202009,238.1,Russia
+2,RU,202010,281.6,Russia
+2,RU,202011,299.4,Russia
+2,RU,202012,261.5,Russia
+2,RU,202101,220.2,Russia
+2,RU,202102,268.9,Russia
+2,RU,202103,317.7,Russia
+2,RU,202104,347.4,Russia
+2,RU,202105,308.3,Russia
+2,RU,202106,329.6,Russia
+2,RU,202107,327.4,Russia
+2,RU,202108,278.0,Russia
+2,RU,202109,335.3,Russia
+2,RU,202110,305.9,Russia
+2,RU,202111,344.8,Russia
+2,RU,202112,355.1,Russia
+2,RU,202201,311.7,Russia
+2,RU,202202,324.6,Russia
+2,RU,202203,184.0,Russia
+2,RU,202204,141.8,Russia
+2,RU,202205,176.6,Russia
+2,RU,202206,243.2,Russia
+2,RU,202207,96.3,Russia
+2,RU,202208,84.8,Russia
+2,RU,202209,80.8,Russia
+2,RU,202210,70.9,Russia
+2,RU,202211,197.7,Russia
+2,RU,202212,177.4,Russia
+2,RU,202301,47.5,Russia
+2,RU,202302,88.4,Russia
+2,RU,202303,53.8,Russia
+2,RU,202304,27.1,Russia
+2,RU,202305,75.6,Russia
+2,RU,202306,27.6,Russia
+2,RU,202307,21.1,Russia
+2,RU,202308,60.7,Russia
+2,RU,202309,78.0,Russia
+2,RU,202310,21.8,Russia
+2,RU,202311,25.3,Russia
+2,RU,202312,134.8,Russia
+2,RU,202401,24.6,Russia
+2,RU,202402,41.7,Russia
+2,RU,202403,11.3,Russia
+2,RU,202404,73.0,Russia
+2,RU,202405,24.9,Russia
+2,RU,202406,13.0,Russia
+2,RU,202407,39.6,Russia
+2,RU,202408,14.5,Russia
+2,RU,202409,31.5,Russia
+2,RU,202410,14.3,Russia
+2,RU,202411,37.7,Russia
+2,RU,202412,31.9,Russia
+2,RU,202501,10.8,Russia
+2,RU,202502,44.9,Russia
+2,RU,202503,8.6,Russia
+2,RU,202504,39.5,Russia
+2,RU,202505,8.1,Russia
+2,RU,202506,38.0,Russia
+2,RU,202507,8.6,Russia
+2,RU,202508,8.9,Russia
+2,RU,202509,48.6,Russia
+2,RU,202510,43.5,Russia
+2,RU,202511,5.0,Russia
+2,RU,202512,38.3,Russia
+2,SE,201501,389.1,Sweden
+2,SE,201502,444.1,Sweden
+2,SE,201503,475.5,Sweden
+2,SE,201504,439.2,Sweden
+2,SE,201505,417.4,Sweden
+2,SE,201506,446.0,Sweden
+2,SE,201507,365.6,Sweden
+2,SE,201508,478.5,Sweden
+2,SE,201509,528.8,Sweden
+2,SE,201510,613.0,Sweden
+2,SE,201511,475.3,Sweden
+2,SE,201512,450.5,Sweden
+2,SE,201601,387.3,Sweden
+2,SE,201602,425.3,Sweden
+2,SE,201603,464.8,Sweden
+2,SE,201604,494.8,Sweden
+2,SE,201605,515.1,Sweden
+2,SE,201606,491.2,Sweden
+2,SE,201607,356.2,Sweden
+2,SE,201608,444.9,Sweden
+2,SE,201609,504.9,Sweden
+2,SE,201610,516.2,Sweden
+2,SE,201611,496.6,Sweden
+2,SE,201612,465.6,Sweden
+2,SE,201701,476.6,Sweden
+2,SE,201702,494.0,Sweden
+2,SE,201703,544.5,Sweden
+2,SE,201704,508.5,Sweden
+2,SE,201705,535.0,Sweden
+2,SE,201706,522.7,Sweden
+2,SE,201707,398.0,Sweden
+2,SE,201708,493.4,Sweden
+2,SE,201709,538.1,Sweden
+2,SE,201710,585.6,Sweden
+2,SE,201711,563.9,Sweden
+2,SE,201712,488.0,Sweden
+2,SE,201801,519.8,Sweden
+2,SE,201802,511.4,Sweden
+2,SE,201803,516.2,Sweden
+2,SE,201804,541.8,Sweden
+2,SE,201805,584.9,Sweden
+2,SE,201806,561.5,Sweden
+2,SE,201807,494.7,Sweden
+2,SE,201808,525.0,Sweden
+2,SE,201809,562.0,Sweden
+2,SE,201810,631.7,Sweden
+2,SE,201811,624.6,Sweden
+2,SE,201812,523.6,Sweden
+2,SE,201901,564.8,Sweden
+2,SE,201902,506.2,Sweden
+2,SE,201903,573.8,Sweden
+2,SE,201904,590.2,Sweden
+2,SE,201905,635.9,Sweden
+2,SE,201906,535.1,Sweden
+2,SE,201907,437.6,Sweden
+2,SE,201908,569.9,Sweden
+2,SE,201909,579.3,Sweden
+2,SE,201910,610.3,Sweden
+2,SE,201911,589.4,Sweden
+2,SE,201912,556.0,Sweden
+2,SE,202001,539.6,Sweden
+2,SE,202002,449.5,Sweden
+2,SE,202003,554.6,Sweden
+2,SE,202004,486.2,Sweden
+2,SE,202005,501.5,Sweden
+2,SE,202006,485.2,Sweden
+2,SE,202007,413.8,Sweden
+2,SE,202008,511.3,Sweden
+2,SE,202009,547.0,Sweden
+2,SE,202010,532.5,Sweden
+2,SE,202011,528.1,Sweden
+2,SE,202012,497.9,Sweden
+2,SE,202101,500.5,Sweden
+2,SE,202102,502.9,Sweden
+2,SE,202103,601.1,Sweden
+2,SE,202104,578.5,Sweden
+2,SE,202105,538.8,Sweden
+2,SE,202106,567.0,Sweden
+2,SE,202107,482.2,Sweden
+2,SE,202108,608.3,Sweden
+2,SE,202109,679.2,Sweden
+2,SE,202110,656.8,Sweden
+2,SE,202111,754.6,Sweden
+2,SE,202112,645.4,Sweden
+2,SE,202201,681.5,Sweden
+2,SE,202202,673.1,Sweden
+2,SE,202203,800.3,Sweden
+2,SE,202204,714.5,Sweden
+2,SE,202205,775.7,Sweden
+2,SE,202206,827.6,Sweden
+2,SE,202207,629.1,Sweden
+2,SE,202208,736.1,Sweden
+2,SE,202209,788.8,Sweden
+2,SE,202210,783.8,Sweden
+2,SE,202211,756.3,Sweden
+2,SE,202212,712.6,Sweden
+2,SE,202301,695.3,Sweden
+2,SE,202302,573.4,Sweden
+2,SE,202303,778.4,Sweden
+2,SE,202304,708.7,Sweden
+2,SE,202305,653.8,Sweden
+2,SE,202306,670.1,Sweden
+2,SE,202307,510.5,Sweden
+2,SE,202308,678.5,Sweden
+2,SE,202309,781.5,Sweden
+2,SE,202310,750.0,Sweden
+2,SE,202311,687.4,Sweden
+2,SE,202312,657.5,Sweden
+2,SE,202401,663.3,Sweden
+2,SE,202402,542.2,Sweden
+2,SE,202403,627.9,Sweden
+2,SE,202404,676.9,Sweden
+2,SE,202405,685.6,Sweden
+2,SE,202406,620.4,Sweden
+2,SE,202407,600.2,Sweden
+2,SE,202408,696.3,Sweden
+2,SE,202409,682.7,Sweden
+2,SE,202410,806.6,Sweden
+2,SE,202411,706.0,Sweden
+2,SE,202412,838.0,Sweden
+2,SE,202501,658.9,Sweden
+2,SE,202502,663.3,Sweden
+2,SE,202503,727.0,Sweden
+2,SE,202504,767.4,Sweden
+2,SE,202505,758.6,Sweden
+2,SE,202506,759.8,Sweden
+2,SE,202507,568.2,Sweden
+2,SE,202508,648.6,Sweden
+2,SE,202509,782.0,Sweden
+2,SE,202510,836.3,Sweden
+2,SE,202511,702.9,Sweden
+2,SE,202512,691.9,Sweden
+2,US,201501,260.7,United States
+2,US,201502,328.6,United States
+2,US,201503,329.0,United States
+2,US,201504,347.3,United States
+2,US,201505,320.8,United States
+2,US,201506,335.7,United States
+2,US,201507,363.8,United States
+2,US,201508,309.1,United States
+2,US,201509,313.8,United States
+2,US,201510,311.6,United States
+2,US,201511,241.3,United States
+2,US,201512,300.7,United States
+2,US,201601,246.2,United States
+2,US,201602,313.7,United States
+2,US,201603,300.9,United States
+2,US,201604,296.5,United States
+2,US,201605,307.0,United States
+2,US,201606,337.6,United States
+2,US,201607,354.2,United States
+2,US,201608,322.3,United States
+2,US,201609,383.2,United States
+2,US,201610,345.7,United States
+2,US,201611,378.5,United States
+2,US,201612,337.0,United States
+2,US,201701,303.2,United States
+2,US,201702,282.6,United States
+2,US,201703,381.9,United States
+2,US,201704,355.9,United States
+2,US,201705,398.3,United States
+2,US,201706,350.9,United States
+2,US,201707,329.4,United States
+2,US,201708,295.0,United States
+2,US,201709,343.5,United States
+2,US,201710,327.9,United States
+2,US,201711,381.1,United States
+2,US,201712,316.6,United States
+2,US,201801,368.7,United States
+2,US,201802,333.4,United States
+2,US,201803,363.0,United States
+2,US,201804,295.7,United States
+2,US,201805,361.1,United States
+2,US,201806,368.3,United States
+2,US,201807,338.9,United States
+2,US,201808,462.6,United States
+2,US,201809,361.1,United States
+2,US,201810,376.5,United States
+2,US,201811,337.0,United States
+2,US,201812,348.8,United States
+2,US,201901,411.7,United States
+2,US,201902,404.1,United States
+2,US,201903,405.3,United States
+2,US,201904,448.0,United States
+2,US,201905,410.6,United States
+2,US,201906,406.4,United States
+2,US,201907,388.5,United States
+2,US,201908,338.8,United States
+2,US,201909,433.0,United States
+2,US,201910,383.1,United States
+2,US,201911,448.3,United States
+2,US,201912,333.2,United States
+2,US,202001,357.0,United States
+2,US,202002,345.1,United States
+2,US,202003,360.7,United States
+2,US,202004,322.1,United States
+2,US,202005,225.1,United States
+2,US,202006,299.0,United States
+2,US,202007,240.9,United States
+2,US,202008,403.1,United States
+2,US,202009,320.4,United States
+2,US,202010,369.3,United States
+2,US,202011,332.5,United States
+2,US,202012,1300.8,United States
+2,US,202101,334.7,United States
+2,US,202102,328.5,United States
+2,US,202103,428.4,United States
+2,US,202104,315.0,United States
+2,US,202105,357.8,United States
+2,US,202106,349.9,United States
+2,US,202107,405.1,United States
+2,US,202108,348.2,United States
+2,US,202109,413.9,United States
+2,US,202110,430.5,United States
+2,US,202111,451.7,United States
+2,US,202112,494.7,United States
+2,US,202201,430.6,United States
+2,US,202202,409.1,United States
+2,US,202203,540.8,United States
+2,US,202204,437.5,United States
+2,US,202205,654.2,United States
+2,US,202206,534.3,United States
+2,US,202207,646.2,United States
+2,US,202208,591.6,United States
+2,US,202209,652.8,United States
+2,US,202210,705.7,United States
+2,US,202211,1596.5,United States
+2,US,202212,583.1,United States
+2,US,202301,510.2,United States
+2,US,202302,474.2,United States
+2,US,202303,525.9,United States
+2,US,202304,515.3,United States
+2,US,202305,562.4,United States
+2,US,202306,487.9,United States
+2,US,202307,531.9,United States
+2,US,202308,560.8,United States
+2,US,202309,689.7,United States
+2,US,202310,640.8,United States
+2,US,202311,2475.4,United States
+2,US,202312,518.7,United States
+2,US,202401,560.3,United States
+2,US,202402,516.7,United States
+2,US,202403,338.4,United States
+2,US,202404,559.4,United States
+2,US,202405,581.7,United States
+2,US,202406,635.2,United States
+2,US,202407,760.1,United States
+2,US,202408,520.4,United States
+2,US,202409,579.0,United States
+2,US,202410,606.0,United States
+2,US,202411,599.6,United States
+2,US,202412,693.4,United States
+2,US,202501,435.6,United States
+2,US,202502,501.8,United States
+2,US,202503,530.8,United States
+2,US,202504,413.2,United States
+2,US,202505,509.6,United States
+2,US,202506,616.7,United States
+2,US,202507,2220.4,United States
+2,US,202508,308.1,United States
+2,US,202509,408.3,United States
+2,US,202510,777.8,United States
+2,US,202511,459.8,United States
+2,US,202512,517.5,United States

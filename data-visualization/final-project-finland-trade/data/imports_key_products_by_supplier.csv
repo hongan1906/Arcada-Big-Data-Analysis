@@ -1,0 +1,958 @@
+sitc,code,year,meur,country,product
+333,AA,2015,3603.44,All countries together,Crude oil
+333,AA,2016,3427.46,All countries together,Crude oil
+333,AA,2017,4357.73,All countries together,Crude oil
+333,AA,2018,5516.92,All countries together,Crude oil
+333,AA,2019,5183.11,All countries together,Crude oil
+333,AA,2020,3003.42,All countries together,Crude oil
+333,AA,2021,3621.81,All countries together,Crude oil
+333,AA,2022,6975.09,All countries together,Crude oil
+333,AA,2023,5914.34,All countries together,Crude oil
+333,AA,2024,5035.06,All countries together,Crude oil
+333,AA,2025,4986.11,All countries together,Crude oil
+333,DK,2015,209.88,Denmark,Crude oil
+333,DK,2016,70.85,Denmark,Crude oil
+333,DK,2017,90.84,Denmark,Crude oil
+333,DK,2018,120.84,Denmark,Crude oil
+333,DK,2019,78.11,Denmark,Crude oil
+333,DK,2020,25.69,Denmark,Crude oil
+333,DK,2021,44.29,Denmark,Crude oil
+333,DK,2022,71.02,Denmark,Crude oil
+333,DK,2023,,Denmark,Crude oil
+333,DK,2024,58.28,Denmark,Crude oil
+333,DK,2025,195.07,Denmark,Crude oil
+333,GB,2015,,United Kingdom,Crude oil
+333,GB,2016,,United Kingdom,Crude oil
+333,GB,2017,,United Kingdom,Crude oil
+333,GB,2018,,United Kingdom,Crude oil
+333,GB,2019,0.0,United Kingdom,Crude oil
+333,GB,2020,90.54,United Kingdom,Crude oil
+333,GB,2021,0.0,United Kingdom,Crude oil
+333,GB,2022,597.25,United Kingdom,Crude oil
+333,GB,2023,459.52,United Kingdom,Crude oil
+333,GB,2024,582.9,United Kingdom,Crude oil
+333,GB,2025,179.23,United Kingdom,Crude oil
+333,GY,2015,,Guyana,Crude oil
+333,GY,2016,,Guyana,Crude oil
+333,GY,2017,,Guyana,Crude oil
+333,GY,2018,,Guyana,Crude oil
+333,GY,2019,,Guyana,Crude oil
+333,GY,2020,,Guyana,Crude oil
+333,GY,2021,,Guyana,Crude oil
+333,GY,2022,,Guyana,Crude oil
+333,GY,2023,47.54,Guyana,Crude oil
+333,GY,2024,145.12,Guyana,Crude oil
+333,GY,2025,88.47,Guyana,Crude oil
+333,KZ,2015,137.75,Kazakhstan,Crude oil
+333,KZ,2016,87.67,Kazakhstan,Crude oil
+333,KZ,2017,63.76,Kazakhstan,Crude oil
+333,KZ,2018,99.27,Kazakhstan,Crude oil
+333,KZ,2019,,Kazakhstan,Crude oil
+333,KZ,2020,,Kazakhstan,Crude oil
+333,KZ,2021,,Kazakhstan,Crude oil
+333,KZ,2022,0.26,Kazakhstan,Crude oil
+333,KZ,2023,,Kazakhstan,Crude oil
+333,KZ,2024,,Kazakhstan,Crude oil
+333,KZ,2025,,Kazakhstan,Crude oil
+333,NO,2015,231.19,Norway,Crude oil
+333,NO,2016,296.03,Norway,Crude oil
+333,NO,2017,574.73,Norway,Crude oil
+333,NO,2018,926.32,Norway,Crude oil
+333,NO,2019,593.74,Norway,Crude oil
+333,NO,2020,562.66,Norway,Crude oil
+333,NO,2021,660.91,Norway,Crude oil
+333,NO,2022,4912.52,Norway,Crude oil
+333,NO,2023,4653.96,Norway,Crude oil
+333,NO,2024,3865.85,Norway,Crude oil
+333,NO,2025,3955.33,Norway,Crude oil
+333,RU,2015,2919.92,Russia,Crude oil
+333,RU,2016,2972.88,Russia,Crude oil
+333,RU,2017,3592.77,Russia,Crude oil
+333,RU,2018,4370.49,Russia,Crude oil
+333,RU,2019,4511.24,Russia,Crude oil
+333,RU,2020,2324.53,Russia,Crude oil
+333,RU,2021,2882.66,Russia,Crude oil
+333,RU,2022,970.22,Russia,Crude oil
+333,RU,2023,,Russia,Crude oil
+333,RU,2024,,Russia,Crude oil
+333,RU,2025,,Russia,Crude oil
+333,US,2015,0.0,United States,Crude oil
+333,US,2016,0.0,United States,Crude oil
+333,US,2017,,United States,Crude oil
+333,US,2018,0.0,United States,Crude oil
+333,US,2019,0.0,United States,Crude oil
+333,US,2020,0.0,United States,Crude oil
+333,US,2021,33.91,United States,Crude oil
+333,US,2022,423.79,United States,Crude oil
+333,US,2023,708.7,United States,Crude oil
+333,US,2024,382.92,United States,Crude oil
+333,US,2025,512.58,United States,Crude oil
+284,AA,2015,437.81,All countries together,Nickel ore
+284,AA,2016,554.56,All countries together,Nickel ore
+284,AA,2017,669.84,All countries together,Nickel ore
+284,AA,2018,894.36,All countries together,Nickel ore
+284,AA,2019,1010.24,All countries together,Nickel ore
+284,AA,2020,1120.31,All countries together,Nickel ore
+284,AA,2021,1377.03,All countries together,Nickel ore
+284,AA,2022,2052.13,All countries together,Nickel ore
+284,AA,2023,1244.55,All countries together,Nickel ore
+284,AA,2024,916.41,All countries together,Nickel ore
+284,AA,2025,1005.24,All countries together,Nickel ore
+284,AU,2015,44.32,Australia,Nickel ore
+284,AU,2016,16.78,Australia,Nickel ore
+284,AU,2017,,Australia,Nickel ore
+284,AU,2018,14.6,Australia,Nickel ore
+284,AU,2019,0.0,Australia,Nickel ore
+284,AU,2020,,Australia,Nickel ore
+284,AU,2021,0.53,Australia,Nickel ore
+284,AU,2022,,Australia,Nickel ore
+284,AU,2023,9.83,Australia,Nickel ore
+284,AU,2024,0.11,Australia,Nickel ore
+284,AU,2025,0.0,Australia,Nickel ore
+284,BR,2015,27.6,Brazil,Nickel ore
+284,BR,2016,,Brazil,Nickel ore
+284,BR,2017,,Brazil,Nickel ore
+284,BR,2018,,Brazil,Nickel ore
+284,BR,2019,,Brazil,Nickel ore
+284,BR,2020,,Brazil,Nickel ore
+284,BR,2021,45.61,Brazil,Nickel ore
+284,BR,2022,130.59,Brazil,Nickel ore
+284,BR,2023,137.51,Brazil,Nickel ore
+284,BR,2024,68.3,Brazil,Nickel ore
+284,BR,2025,107.5,Brazil,Nickel ore
+284,BW,2015,35.48,Botswana,Nickel ore
+284,BW,2016,125.37,Botswana,Nickel ore
+284,BW,2017,,Botswana,Nickel ore
+284,BW,2018,,Botswana,Nickel ore
+284,BW,2019,,Botswana,Nickel ore
+284,BW,2020,,Botswana,Nickel ore
+284,BW,2021,,Botswana,Nickel ore
+284,BW,2022,,Botswana,Nickel ore
+284,BW,2023,,Botswana,Nickel ore
+284,BW,2024,,Botswana,Nickel ore
+284,BW,2025,,Botswana,Nickel ore
+284,CA,2015,159.65,Canada,Nickel ore
+284,CA,2016,77.57,Canada,Nickel ore
+284,CA,2017,44.91,Canada,Nickel ore
+284,CA,2018,114.52,Canada,Nickel ore
+284,CA,2019,177.78,Canada,Nickel ore
+284,CA,2020,128.84,Canada,Nickel ore
+284,CA,2021,111.94,Canada,Nickel ore
+284,CA,2022,170.07,Canada,Nickel ore
+284,CA,2023,42.87,Canada,Nickel ore
+284,CA,2024,100.75,Canada,Nickel ore
+284,CA,2025,143.36,Canada,Nickel ore
+284,RU,2015,10.13,Russia,Nickel ore
+284,RU,2016,227.63,Russia,Nickel ore
+284,RU,2017,545.23,Russia,Nickel ore
+284,RU,2018,731.34,Russia,Nickel ore
+284,RU,2019,803.87,Russia,Nickel ore
+284,RU,2020,941.04,Russia,Nickel ore
+284,RU,2021,1177.38,Russia,Nickel ore
+284,RU,2022,1741.45,Russia,Nickel ore
+284,RU,2023,1021.13,Russia,Nickel ore
+284,RU,2024,636.22,Russia,Nickel ore
+284,RU,2025,693.17,Russia,Nickel ore
+284,US,2015,22.51,United States,Nickel ore
+284,US,2016,26.95,United States,Nickel ore
+284,US,2017,44.02,United States,Nickel ore
+284,US,2018,12.08,United States,Nickel ore
+284,US,2019,,United States,Nickel ore
+284,US,2020,0.0,United States,Nickel ore
+284,US,2021,0.0,United States,Nickel ore
+284,US,2022,0.06,United States,Nickel ore
+284,US,2023,0.0,United States,Nickel ore
+284,US,2024,0.0,United States,Nickel ore
+284,US,2025,0.4,United States,Nickel ore
+284,ZA,2015,135.69,South Africa,Nickel ore
+284,ZA,2016,75.65,South Africa,Nickel ore
+284,ZA,2017,34.6,South Africa,Nickel ore
+284,ZA,2018,20.34,South Africa,Nickel ore
+284,ZA,2019,27.34,South Africa,Nickel ore
+284,ZA,2020,48.68,South Africa,Nickel ore
+284,ZA,2021,29.5,South Africa,Nickel ore
+284,ZA,2022,5.17,South Africa,Nickel ore
+284,ZA,2023,31.72,South Africa,Nickel ore
+284,ZA,2024,52.63,South Africa,Nickel ore
+284,ZA,2025,18.28,South Africa,Nickel ore
+284,ZM,2015,,Zambia,Nickel ore
+284,ZM,2016,,Zambia,Nickel ore
+284,ZM,2017,,Zambia,Nickel ore
+284,ZM,2018,,Zambia,Nickel ore
+284,ZM,2019,,Zambia,Nickel ore
+284,ZM,2020,,Zambia,Nickel ore
+284,ZM,2021,,Zambia,Nickel ore
+284,ZM,2022,2.15,Zambia,Nickel ore
+284,ZM,2023,,Zambia,Nickel ore
+284,ZM,2024,56.27,Zambia,Nickel ore
+284,ZM,2025,40.22,Zambia,Nickel ore
+343,AA,2015,526.09,All countries together,Natural gas
+343,AA,2016,386.27,All countries together,Natural gas
+343,AA,2017,456.71,All countries together,Natural gas
+343,AA,2018,601.8,All countries together,Natural gas
+343,AA,2019,562.76,All countries together,Natural gas
+343,AA,2020,396.11,All countries together,Natural gas
+343,AA,2021,1014.65,All countries together,Natural gas
+343,AA,2022,1552.29,All countries together,Natural gas
+343,AA,2023,934.01,All countries together,Natural gas
+343,AA,2024,884.19,All countries together,Natural gas
+343,AA,2025,707.99,All countries together,Natural gas
+343,DZ,2015,,Algeria,Natural gas
+343,DZ,2016,,Algeria,Natural gas
+343,DZ,2017,,Algeria,Natural gas
+343,DZ,2018,,Algeria,Natural gas
+343,DZ,2019,,Algeria,Natural gas
+343,DZ,2020,,Algeria,Natural gas
+343,DZ,2021,,Algeria,Natural gas
+343,DZ,2022,,Algeria,Natural gas
+343,DZ,2023,27.78,Algeria,Natural gas
+343,DZ,2024,,Algeria,Natural gas
+343,DZ,2025,,Algeria,Natural gas
+343,EE,2015,,Estonia,Natural gas
+343,EE,2016,,Estonia,Natural gas
+343,EE,2017,,Estonia,Natural gas
+343,EE,2018,,Estonia,Natural gas
+343,EE,2019,,Estonia,Natural gas
+343,EE,2020,117.17,Estonia,Natural gas
+343,EE,2021,224.84,Estonia,Natural gas
+343,EE,2022,832.14,Estonia,Natural gas
+343,EE,2023,236.39,Estonia,Natural gas
+343,EE,2024,56.25,Estonia,Natural gas
+343,EE,2025,255.41,Estonia,Natural gas
+343,EG,2015,,Egypt,Natural gas
+343,EG,2016,,Egypt,Natural gas
+343,EG,2017,,Egypt,Natural gas
+343,EG,2018,,Egypt,Natural gas
+343,EG,2019,,Egypt,Natural gas
+343,EG,2020,,Egypt,Natural gas
+343,EG,2021,,Egypt,Natural gas
+343,EG,2022,33.21,Egypt,Natural gas
+343,EG,2023,,Egypt,Natural gas
+343,EG,2024,,Egypt,Natural gas
+343,EG,2025,,Egypt,Natural gas
+343,LT,2015,,Lithuania,Natural gas
+343,LT,2016,,Lithuania,Natural gas
+343,LT,2017,,Lithuania,Natural gas
+343,LT,2018,,Lithuania,Natural gas
+343,LT,2019,3.09,Lithuania,Natural gas
+343,LT,2020,6.28,Lithuania,Natural gas
+343,LT,2021,28.12,Lithuania,Natural gas
+343,LT,2022,6.2,Lithuania,Natural gas
+343,LT,2023,9.45,Lithuania,Natural gas
+343,LT,2024,32.39,Lithuania,Natural gas
+343,LT,2025,,Lithuania,Natural gas
+343,NL,2015,,Netherlands,Natural gas
+343,NL,2016,,Netherlands,Natural gas
+343,NL,2017,,Netherlands,Natural gas
+343,NL,2018,9.9,Netherlands,Natural gas
+343,NL,2019,2.16,Netherlands,Natural gas
+343,NL,2020,,Netherlands,Natural gas
+343,NL,2021,,Netherlands,Natural gas
+343,NL,2022,32.36,Netherlands,Natural gas
+343,NL,2023,30.18,Netherlands,Natural gas
+343,NL,2024,6.06,Netherlands,Natural gas
+343,NL,2025,2.01,Netherlands,Natural gas
+343,NO,2015,,Norway,Natural gas
+343,NO,2016,1.95,Norway,Natural gas
+343,NO,2017,17.68,Norway,Natural gas
+343,NO,2018,14.19,Norway,Natural gas
+343,NO,2019,17.42,Norway,Natural gas
+343,NO,2020,2.2,Norway,Natural gas
+343,NO,2021,2.7,Norway,Natural gas
+343,NO,2022,7.92,Norway,Natural gas
+343,NO,2023,126.65,Norway,Natural gas
+343,NO,2024,509.74,Norway,Natural gas
+343,NO,2025,144.9,Norway,Natural gas
+343,RU,2015,526.09,Russia,Natural gas
+343,RU,2016,381.77,Russia,Natural gas
+343,RU,2017,435.68,Russia,Natural gas
+343,RU,2018,577.71,Russia,Natural gas
+343,RU,2019,540.09,Russia,Natural gas
+343,RU,2020,270.46,Russia,Natural gas
+343,RU,2021,758.99,Russia,Natural gas
+343,RU,2022,640.41,Russia,Natural gas
+343,RU,2023,57.35,Russia,Natural gas
+343,RU,2024,44.35,Russia,Natural gas
+343,RU,2025,,Russia,Natural gas
+343,US,2015,,United States,Natural gas
+343,US,2016,,United States,Natural gas
+343,US,2017,,United States,Natural gas
+343,US,2018,,United States,Natural gas
+343,US,2019,,United States,Natural gas
+343,US,2020,,United States,Natural gas
+343,US,2021,,United States,Natural gas
+343,US,2022,,United States,Natural gas
+343,US,2023,423.63,United States,Natural gas
+343,US,2024,225.99,United States,Natural gas
+343,US,2025,290.48,United States,Natural gas
+334,AA,2015,2199.03,All countries together,Refined oil products
+334,AA,2016,2002.18,All countries together,Refined oil products
+334,AA,2017,2139.08,All countries together,Refined oil products
+334,AA,2018,2352.22,All countries together,Refined oil products
+334,AA,2019,2483.11,All countries together,Refined oil products
+334,AA,2020,1791.44,All countries together,Refined oil products
+334,AA,2021,2618.71,All countries together,Refined oil products
+334,AA,2022,4755.6,All countries together,Refined oil products
+334,AA,2023,3024.61,All countries together,Refined oil products
+334,AA,2024,3049.02,All countries together,Refined oil products
+334,AA,2025,2796.81,All countries together,Refined oil products
+334,BE,2015,34.22,Belgium,Refined oil products
+334,BE,2016,25.04,Belgium,Refined oil products
+334,BE,2017,39.76,Belgium,Refined oil products
+334,BE,2018,123.5,Belgium,Refined oil products
+334,BE,2019,177.24,Belgium,Refined oil products
+334,BE,2020,80.85,Belgium,Refined oil products
+334,BE,2021,47.35,Belgium,Refined oil products
+334,BE,2022,59.38,Belgium,Refined oil products
+334,BE,2023,137.45,Belgium,Refined oil products
+334,BE,2024,238.99,Belgium,Refined oil products
+334,BE,2025,290.49,Belgium,Refined oil products
+334,CA,2015,17.34,Canada,Refined oil products
+334,CA,2016,47.85,Canada,Refined oil products
+334,CA,2017,18.84,Canada,Refined oil products
+334,CA,2018,2.88,Canada,Refined oil products
+334,CA,2019,24.71,Canada,Refined oil products
+334,CA,2020,2.67,Canada,Refined oil products
+334,CA,2021,2.91,Canada,Refined oil products
+334,CA,2022,2.12,Canada,Refined oil products
+334,CA,2023,0.8,Canada,Refined oil products
+334,CA,2024,63.98,Canada,Refined oil products
+334,CA,2025,33.92,Canada,Refined oil products
+334,CN,2015,0.34,China,Refined oil products
+334,CN,2016,0.28,China,Refined oil products
+334,CN,2017,0.22,China,Refined oil products
+334,CN,2018,0.17,China,Refined oil products
+334,CN,2019,0.19,China,Refined oil products
+334,CN,2020,0.25,China,Refined oil products
+334,CN,2021,0.22,China,Refined oil products
+334,CN,2022,232.69,China,Refined oil products
+334,CN,2023,165.97,China,Refined oil products
+334,CN,2024,0.39,China,Refined oil products
+334,CN,2025,0.24,China,Refined oil products
+334,DE,2015,32.69,Germany,Refined oil products
+334,DE,2016,49.55,Germany,Refined oil products
+334,DE,2017,55.28,Germany,Refined oil products
+334,DE,2018,59.07,Germany,Refined oil products
+334,DE,2019,60.79,Germany,Refined oil products
+334,DE,2020,49.2,Germany,Refined oil products
+334,DE,2021,43.96,Germany,Refined oil products
+334,DE,2022,82.34,Germany,Refined oil products
+334,DE,2023,57.41,Germany,Refined oil products
+334,DE,2024,43.85,Germany,Refined oil products
+334,DE,2025,58.85,Germany,Refined oil products
+334,DK,2015,59.18,Denmark,Refined oil products
+334,DK,2016,13.33,Denmark,Refined oil products
+334,DK,2017,19.09,Denmark,Refined oil products
+334,DK,2018,62.78,Denmark,Refined oil products
+334,DK,2019,33.56,Denmark,Refined oil products
+334,DK,2020,61.87,Denmark,Refined oil products
+334,DK,2021,32.97,Denmark,Refined oil products
+334,DK,2022,20.06,Denmark,Refined oil products
+334,DK,2023,43.16,Denmark,Refined oil products
+334,DK,2024,63.31,Denmark,Refined oil products
+334,DK,2025,85.54,Denmark,Refined oil products
+334,FR,2015,25.92,France,Refined oil products
+334,FR,2016,36.27,France,Refined oil products
+334,FR,2017,25.29,France,Refined oil products
+334,FR,2018,32.36,France,Refined oil products
+334,FR,2019,27.68,France,Refined oil products
+334,FR,2020,25.42,France,Refined oil products
+334,FR,2021,33.93,France,Refined oil products
+334,FR,2022,24.6,France,Refined oil products
+334,FR,2023,66.45,France,Refined oil products
+334,FR,2024,24.72,France,Refined oil products
+334,FR,2025,23.51,France,Refined oil products
+334,NL,2015,426.93,Netherlands,Refined oil products
+334,NL,2016,187.51,Netherlands,Refined oil products
+334,NL,2017,257.14,Netherlands,Refined oil products
+334,NL,2018,183.96,Netherlands,Refined oil products
+334,NL,2019,331.49,Netherlands,Refined oil products
+334,NL,2020,260.19,Netherlands,Refined oil products
+334,NL,2021,431.42,Netherlands,Refined oil products
+334,NL,2022,483.18,Netherlands,Refined oil products
+334,NL,2023,330.04,Netherlands,Refined oil products
+334,NL,2024,235.86,Netherlands,Refined oil products
+334,NL,2025,275.33,Netherlands,Refined oil products
+334,PL,2015,19.2,Poland,Refined oil products
+334,PL,2016,7.06,Poland,Refined oil products
+334,PL,2017,1.79,Poland,Refined oil products
+334,PL,2018,26.82,Poland,Refined oil products
+334,PL,2019,22.52,Poland,Refined oil products
+334,PL,2020,11.08,Poland,Refined oil products
+334,PL,2021,24.14,Poland,Refined oil products
+334,PL,2022,44.03,Poland,Refined oil products
+334,PL,2023,195.93,Poland,Refined oil products
+334,PL,2024,123.37,Poland,Refined oil products
+334,PL,2025,157.94,Poland,Refined oil products
+334,PT,2015,,Portugal,Refined oil products
+334,PT,2016,,Portugal,Refined oil products
+334,PT,2017,0.0,Portugal,Refined oil products
+334,PT,2018,,Portugal,Refined oil products
+334,PT,2019,0.0,Portugal,Refined oil products
+334,PT,2020,0.0,Portugal,Refined oil products
+334,PT,2021,0.0,Portugal,Refined oil products
+334,PT,2022,,Portugal,Refined oil products
+334,PT,2023,,Portugal,Refined oil products
+334,PT,2024,112.93,Portugal,Refined oil products
+334,PT,2025,,Portugal,Refined oil products
+334,QA,2015,5.78,Qatar,Refined oil products
+334,QA,2016,10.07,Qatar,Refined oil products
+334,QA,2017,18.08,Qatar,Refined oil products
+334,QA,2018,13.34,Qatar,Refined oil products
+334,QA,2019,,Qatar,Refined oil products
+334,QA,2020,,Qatar,Refined oil products
+334,QA,2021,10.94,Qatar,Refined oil products
+334,QA,2022,146.45,Qatar,Refined oil products
+334,QA,2023,123.2,Qatar,Refined oil products
+334,QA,2024,165.47,Qatar,Refined oil products
+334,QA,2025,186.87,Qatar,Refined oil products
+334,RU,2015,582.16,Russia,Refined oil products
+334,RU,2016,613.08,Russia,Refined oil products
+334,RU,2017,548.45,Russia,Refined oil products
+334,RU,2018,581.85,Russia,Refined oil products
+334,RU,2019,682.01,Russia,Refined oil products
+334,RU,2020,450.37,Russia,Refined oil products
+334,RU,2021,635.54,Russia,Refined oil products
+334,RU,2022,973.56,Russia,Refined oil products
+334,RU,2023,13.1,Russia,Refined oil products
+334,RU,2024,,Russia,Refined oil products
+334,RU,2025,6.88,Russia,Refined oil products
+334,SE,2015,761.35,Sweden,Refined oil products
+334,SE,2016,777.96,Sweden,Refined oil products
+334,SE,2017,966.26,Sweden,Refined oil products
+334,SE,2018,1092.42,Sweden,Refined oil products
+334,SE,2019,986.09,Sweden,Refined oil products
+334,SE,2020,715.09,Sweden,Refined oil products
+334,SE,2021,1169.03,Sweden,Refined oil products
+334,SE,2022,2223.4,Sweden,Refined oil products
+334,SE,2023,1591.3,Sweden,Refined oil products
+334,SE,2024,1498.36,Sweden,Refined oil products
+334,SE,2025,1400.85,Sweden,Refined oil products
+334,SG,2015,30.65,Singapore,Refined oil products
+334,SG,2016,34.05,Singapore,Refined oil products
+334,SG,2017,81.2,Singapore,Refined oil products
+334,SG,2018,98.68,Singapore,Refined oil products
+334,SG,2019,33.11,Singapore,Refined oil products
+334,SG,2020,34.91,Singapore,Refined oil products
+334,SG,2021,135.58,Singapore,Refined oil products
+334,SG,2022,158.09,Singapore,Refined oil products
+334,SG,2023,152.0,Singapore,Refined oil products
+334,SG,2024,11.78,Singapore,Refined oil products
+334,SG,2025,106.2,Singapore,Refined oil products
+334,US,2015,56.87,United States,Refined oil products
+334,US,2016,77.19,United States,Refined oil products
+334,US,2017,53.32,United States,Refined oil products
+334,US,2018,5.17,United States,Refined oil products
+334,US,2019,32.82,United States,Refined oil products
+334,US,2020,48.18,United States,Refined oil products
+334,US,2021,7.31,United States,Refined oil products
+334,US,2022,108.64,United States,Refined oil products
+334,US,2023,49.43,United States,Refined oil products
+334,US,2024,141.75,United States,Refined oil products
+334,US,2025,66.68,United States,Refined oil products
+351,AA,2015,635.65,All countries together,Electricity
+351,AA,2016,690.04,All countries together,Electricity
+351,AA,2017,718.31,All countries together,Electricity
+351,AA,2018,1024.37,All countries together,Electricity
+351,AA,2019,1072.12,All countries together,Electricity
+351,AA,2020,625.18,All countries together,Electricity
+351,AA,2021,1729.75,All countries together,Electricity
+351,AA,2022,3005.01,All countries together,Electricity
+351,AA,2023,547.56,All countries together,Electricity
+351,AA,2024,373.34,All countries together,Electricity
+351,AA,2025,400.9,All countries together,Electricity
+351,EE,2015,1.69,Estonia,Electricity
+351,EE,2016,28.68,Estonia,Electricity
+351,EE,2017,30.52,Estonia,Electricity
+351,EE,2018,41.82,Estonia,Electricity
+351,EE,2019,14.39,Estonia,Electricity
+351,EE,2020,1.96,Estonia,Electricity
+351,EE,2021,5.46,Estonia,Electricity
+351,EE,2022,8.01,Estonia,Electricity
+351,EE,2023,6.32,Estonia,Electricity
+351,EE,2024,38.29,Estonia,Electricity
+351,EE,2025,7.13,Estonia,Electricity
+351,NO,2015,4.19,Norway,Electricity
+351,NO,2016,6.59,Norway,Electricity
+351,NO,2017,9.86,Norway,Electricity
+351,NO,2018,9.44,Norway,Electricity
+351,NO,2019,11.34,Norway,Electricity
+351,NO,2020,9.09,Norway,Electricity
+351,NO,2021,22.25,Norway,Electricity
+351,NO,2022,71.17,Norway,Electricity
+351,NO,2023,11.97,Norway,Electricity
+351,NO,2024,5.73,Norway,Electricity
+351,NO,2025,3.03,Norway,Electricity
+351,RU,2015,94.22,Russia,Electricity
+351,RU,2016,143.07,Russia,Electricity
+351,RU,2017,143.19,Russia,Electricity
+351,RU,2018,301.66,Russia,Electricity
+351,RU,2019,306.52,Russia,Electricity
+351,RU,2020,93.04,Russia,Electricity
+351,RU,2021,562.83,Russia,Electricity
+351,RU,2022,331.76,Russia,Electricity
+351,RU,2023,,Russia,Electricity
+351,RU,2024,,Russia,Electricity
+351,RU,2025,,Russia,Electricity
+351,SE,2015,535.55,Sweden,Electricity
+351,SE,2016,511.71,Sweden,Electricity
+351,SE,2017,534.74,Sweden,Electricity
+351,SE,2018,671.45,Sweden,Electricity
+351,SE,2019,739.86,Sweden,Electricity
+351,SE,2020,521.09,Sweden,Electricity
+351,SE,2021,1139.2,Sweden,Electricity
+351,SE,2022,2594.07,Sweden,Electricity
+351,SE,2023,529.28,Sweden,Electricity
+351,SE,2024,329.32,Sweden,Electricity
+351,SE,2025,390.74,Sweden,Electricity
+281,AA,2015,264.77,All countries together,Iron ore
+281,AA,2016,227.79,All countries together,Iron ore
+281,AA,2017,263.24,All countries together,Iron ore
+281,AA,2018,334.07,All countries together,Iron ore
+281,AA,2019,307.26,All countries together,Iron ore
+281,AA,2020,275.54,All countries together,Iron ore
+281,AA,2021,655.83,All countries together,Iron ore
+281,AA,2022,511.68,All countries together,Iron ore
+281,AA,2023,404.89,All countries together,Iron ore
+281,AA,2024,403.97,All countries together,Iron ore
+281,AA,2025,335.21,All countries together,Iron ore
+281,IN,2015,,India,Iron ore
+281,IN,2016,,India,Iron ore
+281,IN,2017,,India,Iron ore
+281,IN,2018,,India,Iron ore
+281,IN,2019,,India,Iron ore
+281,IN,2020,,India,Iron ore
+281,IN,2021,,India,Iron ore
+281,IN,2022,30.36,India,Iron ore
+281,IN,2023,0.0,India,Iron ore
+281,IN,2024,0.0,India,Iron ore
+281,IN,2025,0.0,India,Iron ore
+281,RU,2015,48.02,Russia,Iron ore
+281,RU,2016,78.37,Russia,Iron ore
+281,RU,2017,104.58,Russia,Iron ore
+281,RU,2018,106.51,Russia,Iron ore
+281,RU,2019,83.99,Russia,Iron ore
+281,RU,2020,76.47,Russia,Iron ore
+281,RU,2021,200.18,Russia,Iron ore
+281,RU,2022,6.13,Russia,Iron ore
+281,RU,2023,,Russia,Iron ore
+281,RU,2024,0.36,Russia,Iron ore
+281,RU,2025,,Russia,Iron ore
+281,SE,2015,216.74,Sweden,Iron ore
+281,SE,2016,144.02,Sweden,Iron ore
+281,SE,2017,158.65,Sweden,Iron ore
+281,SE,2018,227.53,Sweden,Iron ore
+281,SE,2019,223.24,Sweden,Iron ore
+281,SE,2020,199.06,Sweden,Iron ore
+281,SE,2021,455.58,Sweden,Iron ore
+281,SE,2022,425.25,Sweden,Iron ore
+281,SE,2023,374.7,Sweden,Iron ore
+281,SE,2024,344.02,Sweden,Iron ore
+281,SE,2025,284.19,Sweden,Iron ore
+281,UA,2015,0.01,Ukraine,Iron ore
+281,UA,2016,,Ukraine,Iron ore
+281,UA,2017,0.0,Ukraine,Iron ore
+281,UA,2018,0.0,Ukraine,Iron ore
+281,UA,2019,0.0,Ukraine,Iron ore
+281,UA,2020,0.0,Ukraine,Iron ore
+281,UA,2021,0.0,Ukraine,Iron ore
+281,UA,2022,0.0,Ukraine,Iron ore
+281,UA,2023,25.24,Ukraine,Iron ore
+281,UA,2024,50.91,Ukraine,Iron ore
+281,UA,2025,43.76,Ukraine,Iron ore
+281,US,2015,,United States,Iron ore
+281,US,2016,,United States,Iron ore
+281,US,2017,0.0,United States,Iron ore
+281,US,2018,0.0,United States,Iron ore
+281,US,2019,0.0,United States,Iron ore
+281,US,2020,0.0,United States,Iron ore
+281,US,2021,,United States,Iron ore
+281,US,2022,49.92,United States,Iron ore
+281,US,2023,4.94,United States,Iron ore
+281,US,2024,8.16,United States,Iron ore
+281,US,2025,7.23,United States,Iron ore
+281,ZA,2015,0.0,South Africa,Iron ore
+281,ZA,2016,5.38,South Africa,Iron ore
+281,ZA,2017,,South Africa,Iron ore
+281,ZA,2018,,South Africa,Iron ore
+281,ZA,2019,,South Africa,Iron ore
+281,ZA,2020,,South Africa,Iron ore
+281,ZA,2021,0.0,South Africa,Iron ore
+281,ZA,2022,0.0,South Africa,Iron ore
+281,ZA,2023,,South Africa,Iron ore
+281,ZA,2024,,South Africa,Iron ore
+281,ZA,2025,,South Africa,Iron ore
+247,AA,2015,247.84,All countries together,Roundwood
+247,AA,2016,238.45,All countries together,Roundwood
+247,AA,2017,212.94,All countries together,Roundwood
+247,AA,2018,388.06,All countries together,Roundwood
+247,AA,2019,317.62,All countries together,Roundwood
+247,AA,2020,284.12,All countries together,Roundwood
+247,AA,2021,286.69,All countries together,Roundwood
+247,AA,2022,237.05,All countries together,Roundwood
+247,AA,2023,203.4,All countries together,Roundwood
+247,AA,2024,235.27,All countries together,Roundwood
+247,AA,2025,208.43,All countries together,Roundwood
+247,EE,2015,23.5,Estonia,Roundwood
+247,EE,2016,21.78,Estonia,Roundwood
+247,EE,2017,19.73,Estonia,Roundwood
+247,EE,2018,58.54,Estonia,Roundwood
+247,EE,2019,47.0,Estonia,Roundwood
+247,EE,2020,30.99,Estonia,Roundwood
+247,EE,2021,43.02,Estonia,Roundwood
+247,EE,2022,73.7,Estonia,Roundwood
+247,EE,2023,80.67,Estonia,Roundwood
+247,EE,2024,74.98,Estonia,Roundwood
+247,EE,2025,74.84,Estonia,Roundwood
+247,LT,2015,0.78,Lithuania,Roundwood
+247,LT,2016,,Lithuania,Roundwood
+247,LT,2017,0.01,Lithuania,Roundwood
+247,LT,2018,6.55,Lithuania,Roundwood
+247,LT,2019,3.08,Lithuania,Roundwood
+247,LT,2020,2.88,Lithuania,Roundwood
+247,LT,2021,2.82,Lithuania,Roundwood
+247,LT,2022,6.24,Lithuania,Roundwood
+247,LT,2023,10.13,Lithuania,Roundwood
+247,LT,2024,12.19,Lithuania,Roundwood
+247,LT,2025,9.61,Lithuania,Roundwood
+247,LV,2015,11.81,Latvia,Roundwood
+247,LV,2016,8.85,Latvia,Roundwood
+247,LV,2017,7.19,Latvia,Roundwood
+247,LV,2018,37.59,Latvia,Roundwood
+247,LV,2019,33.0,Latvia,Roundwood
+247,LV,2020,32.06,Latvia,Roundwood
+247,LV,2021,31.35,Latvia,Roundwood
+247,LV,2022,70.12,Latvia,Roundwood
+247,LV,2023,60.74,Latvia,Roundwood
+247,LV,2024,92.99,Latvia,Roundwood
+247,LV,2025,60.55,Latvia,Roundwood
+247,NO,2015,,Norway,Roundwood
+247,NO,2016,0.02,Norway,Roundwood
+247,NO,2017,1.65,Norway,Roundwood
+247,NO,2018,0.39,Norway,Roundwood
+247,NO,2019,0.12,Norway,Roundwood
+247,NO,2020,0.29,Norway,Roundwood
+247,NO,2021,0.23,Norway,Roundwood
+247,NO,2022,2.6,Norway,Roundwood
+247,NO,2023,2.75,Norway,Roundwood
+247,NO,2024,5.83,Norway,Roundwood
+247,NO,2025,5.96,Norway,Roundwood
+247,PL,2015,,Poland,Roundwood
+247,PL,2016,0.02,Poland,Roundwood
+247,PL,2017,0.03,Poland,Roundwood
+247,PL,2018,27.33,Poland,Roundwood
+247,PL,2019,11.77,Poland,Roundwood
+247,PL,2020,0.02,Poland,Roundwood
+247,PL,2021,,Poland,Roundwood
+247,PL,2022,0.0,Poland,Roundwood
+247,PL,2023,2.98,Poland,Roundwood
+247,PL,2024,6.37,Poland,Roundwood
+247,PL,2025,2.51,Poland,Roundwood
+247,RU,2015,202.9,Russia,Roundwood
+247,RU,2016,202.21,Russia,Roundwood
+247,RU,2017,177.97,Russia,Roundwood
+247,RU,2018,247.78,Russia,Roundwood
+247,RU,2019,211.97,Russia,Roundwood
+247,RU,2020,205.39,Russia,Roundwood
+247,RU,2021,198.56,Russia,Roundwood
+247,RU,2022,23.82,Russia,Roundwood
+247,RU,2023,,Russia,Roundwood
+247,RU,2024,,Russia,Roundwood
+247,RU,2025,,Russia,Roundwood
+247,SE,2015,8.67,Sweden,Roundwood
+247,SE,2016,5.56,Sweden,Roundwood
+247,SE,2017,6.0,Sweden,Roundwood
+247,SE,2018,8.34,Sweden,Roundwood
+247,SE,2019,8.98,Sweden,Roundwood
+247,SE,2020,12.17,Sweden,Roundwood
+247,SE,2021,10.47,Sweden,Roundwood
+247,SE,2022,40.31,Sweden,Roundwood
+247,SE,2023,46.0,Sweden,Roundwood
+247,SE,2024,42.29,Sweden,Roundwood
+247,SE,2025,52.78,Sweden,Roundwood
+247,UY,2015,0.0,Uruguay,Roundwood
+247,UY,2016,,Uruguay,Roundwood
+247,UY,2017,,Uruguay,Roundwood
+247,UY,2018,,Uruguay,Roundwood
+247,UY,2019,,Uruguay,Roundwood
+247,UY,2020,0.0,Uruguay,Roundwood
+247,UY,2021,,Uruguay,Roundwood
+247,UY,2022,16.83,Uruguay,Roundwood
+247,UY,2023,0.0,Uruguay,Roundwood
+247,UY,2024,0.01,Uruguay,Roundwood
+247,UY,2025,0.01,Uruguay,Roundwood
+562,AA,2015,178.52,All countries together,Fertilisers
+562,AA,2016,157.45,All countries together,Fertilisers
+562,AA,2017,149.21,All countries together,Fertilisers
+562,AA,2018,163.96,All countries together,Fertilisers
+562,AA,2019,178.7,All countries together,Fertilisers
+562,AA,2020,183.83,All countries together,Fertilisers
+562,AA,2021,256.61,All countries together,Fertilisers
+562,AA,2022,444.07,All countries together,Fertilisers
+562,AA,2023,294.98,All countries together,Fertilisers
+562,AA,2024,226.44,All countries together,Fertilisers
+562,AA,2025,252.22,All countries together,Fertilisers
+562,BE,2015,0.85,Belgium,Fertilisers
+562,BE,2016,1.29,Belgium,Fertilisers
+562,BE,2017,11.38,Belgium,Fertilisers
+562,BE,2018,5.63,Belgium,Fertilisers
+562,BE,2019,2.76,Belgium,Fertilisers
+562,BE,2020,1.99,Belgium,Fertilisers
+562,BE,2021,1.58,Belgium,Fertilisers
+562,BE,2022,7.2,Belgium,Fertilisers
+562,BE,2023,11.39,Belgium,Fertilisers
+562,BE,2024,7.31,Belgium,Fertilisers
+562,BE,2025,11.1,Belgium,Fertilisers
+562,CA,2015,,Canada,Fertilisers
+562,CA,2016,,Canada,Fertilisers
+562,CA,2017,,Canada,Fertilisers
+562,CA,2018,,Canada,Fertilisers
+562,CA,2019,,Canada,Fertilisers
+562,CA,2020,,Canada,Fertilisers
+562,CA,2021,0.01,Canada,Fertilisers
+562,CA,2022,29.55,Canada,Fertilisers
+562,CA,2023,54.89,Canada,Fertilisers
+562,CA,2024,43.57,Canada,Fertilisers
+562,CA,2025,49.51,Canada,Fertilisers
+562,DE,2015,20.74,Germany,Fertilisers
+562,DE,2016,16.46,Germany,Fertilisers
+562,DE,2017,12.28,Germany,Fertilisers
+562,DE,2018,17.14,Germany,Fertilisers
+562,DE,2019,17.67,Germany,Fertilisers
+562,DE,2020,14.37,Germany,Fertilisers
+562,DE,2021,25.75,Germany,Fertilisers
+562,DE,2022,64.0,Germany,Fertilisers
+562,DE,2023,37.41,Germany,Fertilisers
+562,DE,2024,28.73,Germany,Fertilisers
+562,DE,2025,34.5,Germany,Fertilisers
+562,EE,2015,19.51,Estonia,Fertilisers
+562,EE,2016,13.75,Estonia,Fertilisers
+562,EE,2017,11.41,Estonia,Fertilisers
+562,EE,2018,8.02,Estonia,Fertilisers
+562,EE,2019,9.12,Estonia,Fertilisers
+562,EE,2020,8.54,Estonia,Fertilisers
+562,EE,2021,0.43,Estonia,Fertilisers
+562,EE,2022,5.19,Estonia,Fertilisers
+562,EE,2023,1.82,Estonia,Fertilisers
+562,EE,2024,1.77,Estonia,Fertilisers
+562,EE,2025,1.42,Estonia,Fertilisers
+562,EG,2015,,Egypt,Fertilisers
+562,EG,2016,,Egypt,Fertilisers
+562,EG,2017,,Egypt,Fertilisers
+562,EG,2018,1.66,Egypt,Fertilisers
+562,EG,2019,6.44,Egypt,Fertilisers
+562,EG,2020,,Egypt,Fertilisers
+562,EG,2021,6.98,Egypt,Fertilisers
+562,EG,2022,9.53,Egypt,Fertilisers
+562,EG,2023,2.78,Egypt,Fertilisers
+562,EG,2024,0.1,Egypt,Fertilisers
+562,EG,2025,4.22,Egypt,Fertilisers
+562,ES,2015,0.15,Spain,Fertilisers
+562,ES,2016,,Spain,Fertilisers
+562,ES,2017,0.01,Spain,Fertilisers
+562,ES,2018,0.01,Spain,Fertilisers
+562,ES,2019,0.03,Spain,Fertilisers
+562,ES,2020,0.04,Spain,Fertilisers
+562,ES,2021,0.19,Spain,Fertilisers
+562,ES,2022,12.79,Spain,Fertilisers
+562,ES,2023,0.24,Spain,Fertilisers
+562,ES,2024,0.44,Spain,Fertilisers
+562,ES,2025,0.49,Spain,Fertilisers
+562,IL,2015,0.18,Israel,Fertilisers
+562,IL,2016,0.05,Israel,Fertilisers
+562,IL,2017,0.0,Israel,Fertilisers
+562,IL,2018,0.0,Israel,Fertilisers
+562,IL,2019,,Israel,Fertilisers
+562,IL,2020,0.1,Israel,Fertilisers
+562,IL,2021,0.11,Israel,Fertilisers
+562,IL,2022,23.54,Israel,Fertilisers
+562,IL,2023,38.28,Israel,Fertilisers
+562,IL,2024,32.03,Israel,Fertilisers
+562,IL,2025,39.08,Israel,Fertilisers
+562,JO,2015,,Jordan,Fertilisers
+562,JO,2016,0.0,Jordan,Fertilisers
+562,JO,2017,,Jordan,Fertilisers
+562,JO,2018,,Jordan,Fertilisers
+562,JO,2019,,Jordan,Fertilisers
+562,JO,2020,,Jordan,Fertilisers
+562,JO,2021,,Jordan,Fertilisers
+562,JO,2022,89.85,Jordan,Fertilisers
+562,JO,2023,77.93,Jordan,Fertilisers
+562,JO,2024,46.69,Jordan,Fertilisers
+562,JO,2025,45.64,Jordan,Fertilisers
+562,LT,2015,3.06,Lithuania,Fertilisers
+562,LT,2016,2.38,Lithuania,Fertilisers
+562,LT,2017,1.11,Lithuania,Fertilisers
+562,LT,2018,1.86,Lithuania,Fertilisers
+562,LT,2019,1.28,Lithuania,Fertilisers
+562,LT,2020,0.84,Lithuania,Fertilisers
+562,LT,2021,1.37,Lithuania,Fertilisers
+562,LT,2022,16.78,Lithuania,Fertilisers
+562,LT,2023,14.15,Lithuania,Fertilisers
+562,LT,2024,8.41,Lithuania,Fertilisers
+562,LT,2025,11.52,Lithuania,Fertilisers
+562,NL,2015,5.93,Netherlands,Fertilisers
+562,NL,2016,3.83,Netherlands,Fertilisers
+562,NL,2017,3.99,Netherlands,Fertilisers
+562,NL,2018,4.39,Netherlands,Fertilisers
+562,NL,2019,3.35,Netherlands,Fertilisers
+562,NL,2020,3.65,Netherlands,Fertilisers
+562,NL,2021,3.64,Netherlands,Fertilisers
+562,NL,2022,30.73,Netherlands,Fertilisers
+562,NL,2023,12.73,Netherlands,Fertilisers
+562,NL,2024,4.01,Netherlands,Fertilisers
+562,NL,2025,4.1,Netherlands,Fertilisers
+562,NO,2015,0.61,Norway,Fertilisers
+562,NO,2016,1.76,Norway,Fertilisers
+562,NO,2017,1.82,Norway,Fertilisers
+562,NO,2018,5.46,Norway,Fertilisers
+562,NO,2019,4.31,Norway,Fertilisers
+562,NO,2020,3.82,Norway,Fertilisers
+562,NO,2021,18.32,Norway,Fertilisers
+562,NO,2022,18.94,Norway,Fertilisers
+562,NO,2023,7.87,Norway,Fertilisers
+562,NO,2024,7.87,Norway,Fertilisers
+562,NO,2025,7.33,Norway,Fertilisers
+562,PL,2015,0.16,Poland,Fertilisers
+562,PL,2016,0.07,Poland,Fertilisers
+562,PL,2017,0.65,Poland,Fertilisers
+562,PL,2018,0.13,Poland,Fertilisers
+562,PL,2019,0.47,Poland,Fertilisers
+562,PL,2020,0.87,Poland,Fertilisers
+562,PL,2021,2.54,Poland,Fertilisers
+562,PL,2022,13.5,Poland,Fertilisers
+562,PL,2023,8.65,Poland,Fertilisers
+562,PL,2024,10.22,Poland,Fertilisers
+562,PL,2025,12.6,Poland,Fertilisers
+562,RU,2015,119.35,Russia,Fertilisers
+562,RU,2016,99.85,Russia,Fertilisers
+562,RU,2017,97.47,Russia,Fertilisers
+562,RU,2018,109.8,Russia,Fertilisers
+562,RU,2019,126.41,Russia,Fertilisers
+562,RU,2020,140.4,Russia,Fertilisers
+562,RU,2021,185.13,Russia,Fertilisers
+562,RU,2022,93.28,Russia,Fertilisers
+562,RU,2023,5.51,Russia,Fertilisers
+562,RU,2024,16.13,Russia,Fertilisers
+562,RU,2025,10.67,Russia,Fertilisers
+562,SE,2015,3.66,Sweden,Fertilisers
+562,SE,2016,10.25,Sweden,Fertilisers
+562,SE,2017,3.04,Sweden,Fertilisers
+562,SE,2018,3.34,Sweden,Fertilisers
+562,SE,2019,2.46,Sweden,Fertilisers
+562,SE,2020,4.6,Sweden,Fertilisers
+562,SE,2021,6.58,Sweden,Fertilisers
+562,SE,2022,9.75,Sweden,Fertilisers
+562,SE,2023,6.47,Sweden,Fertilisers
+562,SE,2024,9.1,Sweden,Fertilisers
+562,SE,2025,12.18,Sweden,Fertilisers
+321,AA,2015,276.1,All countries together,Coal
+321,AA,2016,317.41,All countries together,Coal
+321,AA,2017,464.11,All countries together,Coal
+321,AA,2018,496.06,All countries together,Coal
+321,AA,2019,336.93,All countries together,Coal
+321,AA,2020,198.36,All countries together,Coal
+321,AA,2021,285.86,All countries together,Coal
+321,AA,2022,1269.88,All countries together,Coal
+321,AA,2023,418.73,All countries together,Coal
+321,AA,2024,389.46,All countries together,Coal
+321,AA,2025,246.38,All countries together,Coal
+321,AU,2015,,Australia,Coal
+321,AU,2016,23.1,Australia,Coal
+321,AU,2017,,Australia,Coal
+321,AU,2018,26.31,Australia,Coal
+321,AU,2019,,Australia,Coal
+321,AU,2020,17.81,Australia,Coal
+321,AU,2021,8.55,Australia,Coal
+321,AU,2022,261.81,Australia,Coal
+321,AU,2023,106.73,Australia,Coal
+321,AU,2024,120.16,Australia,Coal
+321,AU,2025,60.16,Australia,Coal
+321,CA,2015,55.77,Canada,Coal
+321,CA,2016,59.68,Canada,Coal
+321,CA,2017,141.62,Canada,Coal
+321,CA,2018,120.02,Canada,Coal
+321,CA,2019,87.21,Canada,Coal
+321,CA,2020,34.29,Canada,Coal
+321,CA,2021,59.1,Canada,Coal
+321,CA,2022,176.55,Canada,Coal
+321,CA,2023,112.39,Canada,Coal
+321,CA,2024,85.05,Canada,Coal
+321,CA,2025,78.25,Canada,Coal
+321,CN,2015,,China,Coal
+321,CN,2016,,China,Coal
+321,CN,2017,,China,Coal
+321,CN,2018,,China,Coal
+321,CN,2019,,China,Coal
+321,CN,2020,,China,Coal
+321,CN,2021,,China,Coal
+321,CN,2022,12.14,China,Coal
+321,CN,2023,0.0,China,Coal
+321,CN,2024,10.86,China,Coal
+321,CN,2025,0.0,China,Coal
+321,CO,2015,0.42,Colombia,Coal
+321,CO,2016,0.32,Colombia,Coal
+321,CO,2017,,Colombia,Coal
+321,CO,2018,0.74,Colombia,Coal
+321,CO,2019,2.11,Colombia,Coal
+321,CO,2020,,Colombia,Coal
+321,CO,2021,,Colombia,Coal
+321,CO,2022,116.93,Colombia,Coal
+321,CO,2023,3.79,Colombia,Coal
+321,CO,2024,0.0,Colombia,Coal
+321,CO,2025,0.0,Colombia,Coal
+321,KZ,2015,16.24,Kazakhstan,Coal
+321,KZ,2016,14.56,Kazakhstan,Coal
+321,KZ,2017,10.65,Kazakhstan,Coal
+321,KZ,2018,,Kazakhstan,Coal
+321,KZ,2019,,Kazakhstan,Coal
+321,KZ,2020,,Kazakhstan,Coal
+321,KZ,2021,,Kazakhstan,Coal
+321,KZ,2022,34.15,Kazakhstan,Coal
+321,KZ,2023,0.24,Kazakhstan,Coal
+321,KZ,2024,5.34,Kazakhstan,Coal
+321,KZ,2025,,Kazakhstan,Coal
+321,PL,2015,5.54,Poland,Coal
+321,PL,2016,3.39,Poland,Coal
+321,PL,2017,4.87,Poland,Coal
+321,PL,2018,,Poland,Coal
+321,PL,2019,,Poland,Coal
+321,PL,2020,4.02,Poland,Coal
+321,PL,2021,6.51,Poland,Coal
+321,PL,2022,13.66,Poland,Coal
+321,PL,2023,2.08,Poland,Coal
+321,PL,2024,5.87,Poland,Coal
+321,PL,2025,7.08,Poland,Coal
+321,RU,2015,149.9,Russia,Coal
+321,RU,2016,166.73,Russia,Coal
+321,RU,2017,229.93,Russia,Coal
+321,RU,2018,248.02,Russia,Coal
+321,RU,2019,138.69,Russia,Coal
+321,RU,2020,74.61,Russia,Coal
+321,RU,2021,125.28,Russia,Coal
+321,RU,2022,154.49,Russia,Coal
+321,RU,2023,,Russia,Coal
+321,RU,2024,,Russia,Coal
+321,RU,2025,,Russia,Coal
+321,US,2015,46.23,United States,Coal
+321,US,2016,48.05,United States,Coal
+321,US,2017,73.89,United States,Coal
+321,US,2018,96.99,United States,Coal
+321,US,2019,106.59,United States,Coal
+321,US,2020,67.02,United States,Coal
+321,US,2021,84.79,United States,Coal
+321,US,2022,367.3,United States,Coal
+321,US,2023,158.57,United States,Coal
+321,US,2024,160.66,United States,Coal
+321,US,2025,99.38,United States,Coal
+321,ZA,2015,,South Africa,Coal
+321,ZA,2016,,South Africa,Coal
+321,ZA,2017,,South Africa,Coal
+321,ZA,2018,,South Africa,Coal
+321,ZA,2019,0.0,South Africa,Coal
+321,ZA,2020,,South Africa,Coal
+321,ZA,2021,,South Africa,Coal
+321,ZA,2022,96.86,South Africa,Coal
+321,ZA,2023,27.19,South Africa,Coal
+321,ZA,2024,,South Africa,Coal
+321,ZA,2025,,South Africa,Coal
