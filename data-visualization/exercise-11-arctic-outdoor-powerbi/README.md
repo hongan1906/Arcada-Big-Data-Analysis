@@ -1,6 +1,6 @@
 # Arctic Outdoor Sales – Power BI Dashboard
 
-Course assignment for **Big Data Analytics (Arcada)**: clean a raw ERP order export in Excel and build an interactive Power BI report for the management of Arctic Outdoor Oy, a fictional outdoor-gear wholesaler in Tampere.
+Exercise 11 of the **Data Visualization** course, Big Data Analytics (Arcada): clean a raw ERP order export in Excel and build an interactive Power BI report for the management of Arctic Outdoor Oy, a fictional outdoor-gear wholesaler in Tampere.
 
 ## Headline numbers (2024–2025)
 
@@ -22,6 +22,7 @@ Course assignment for **Big Data Analytics (Arcada)**: clean a raw ERP order exp
 | `data/ArcticOutdoor_Sales_CLEAN_An_Truong.xlsx` | Cleaned data: Excel table `Sales`, 17 columns, 2,249 rows |
 | `scripts/clean.py` | The cleaning rules as a reproducible pandas script |
 | `An_Truong_Answers.docx` | Answers to the tasks, plus the cleaning log |
+| `assignment/` | The assignment brief (Windows and Mac versions) |
 
 ## Report pages
 

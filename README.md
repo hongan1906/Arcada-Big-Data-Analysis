@@ -10,7 +10,7 @@ Each project lives in its own folder in this repository. This page is the index.
 | [ml-regression-classification](ml-regression-classification/) | Machine learning homework: regression, classification, normalization, Kernel PCA and K-means on four datasets. | Python, scikit-learn, Jupyter |
 | [titanic-ml-app](titanic-ml-app/) | End-to-end ML app: train a model, track runs, serve predictions in a web UI, ship containers with CI/CD. | Python, scikit-learn, MLflow, Gradio, Streamlit, Docker |
 | [air-quality-data-audit](air-quality-data-audit/) | Data quality audit of UCI air quality records: sentinel codes, unit mix-ups, duplicates, and why two report drafts disagreed. | Python, pandas, SQL |
-| [arctic-outdoor-powerbi](arctic-outdoor-powerbi/) | Power BI assignment: clean a raw ERP sales export and build a 6-page interactive report (seasonality, country and product rankings, customer mix, margin by month, management dashboard). | Excel, Power BI, DAX, PBIP/TMDL, pandas |
+| [data-visualization](data-visualization/) | Data Visualization course: final project dashboard on Finland's trade shift after 2022 (Python, Plotly, Power BI) and Exercise 11, a 6-page Power BI sales report. | Python, Plotly, Power BI, DAX |
 
 ## Themes
 
